@@ -1,9 +1,9 @@
 {
   "schema_version": "m3_1_paper_daily_report_v1",
   "release_version": "3.1.0-rc1",
-  "generated_at_utc": "2026-11-27T20:05:55.296961+00:00",
-  "trading_date": "2026-11-26",
-  "data_availability_timestamp": "2026-11-27T20:05:55.169079+00:00",
+  "generated_at_utc": "2026-11-30T10:56:59.542036+00:00",
+  "trading_date": "2026-11-30",
+  "data_availability_timestamp": "2026-11-30T10:56:59.492272+00:00",
   "configuration_sha256": "47a30f4bbd004c5f238cf97c549b4d41a10232c4cdf2a4966efecf75bf2d255a",
   "configuration_raw_sha256": "658d17894618de9dc974b8748e1b2d25ba2e8020d5fc4dc99f9855b1a835f068",
   "strategy_identifier": "G_SIMPLE_TREND_BASELINE + EXP_E_COMBINED_EXEC_INTEL",
@@ -24,7 +24,7 @@
   "regime_determination": {
     "raw_regime": "BULL_TREND",
     "confirmed_regime": "BULL_TREND",
-    "confirmation_streak_days": 7,
+    "confirmation_streak_days": 9,
     "confirmation_required_days": 3,
     "allow_new_family_e_entries": true
   },
@@ -33,147 +33,150 @@
     "target_tactical_family_e_pct": 30.0,
     "target_liquid_liquidbees_pct": 10.0,
     "target_gold_pct": 0.0,
-    "actual_core_pct": 61.47,
-    "actual_tactical_pct": 26.43,
-    "actual_liquid_pct": 0.0,
-    "actual_cash_pct": 12.1
+    "actual_core_pct": 61.31,
+    "actual_tactical_pct": 26.65,
+    "actual_liquid_pct": 7.02,
+    "actual_cash_pct": 5.02
   },
   "signals_generated": [],
   "simulated_orders_latest_session": [],
   "pending_next_session_orders": [
     {
       "kind": "CORE_REBALANCE",
-      "target_core_inr": 61267.36,
-      "signal_timestamp": "2026-11-26T15:30:00+05:30"
-    },
-    {
-      "kind": "LIQUID_SWEEP",
-      "signal_timestamp": "2026-11-26T15:30:00+05:30"
+      "target_core_inr": 61476.33,
+      "signal_timestamp": "2026-11-30T15:30:00+05:30"
     }
   ],
   "execution_summary": {
-    "total_orders_all_sessions": 6,
-    "filled_orders": 6,
+    "total_orders_all_sessions": 7,
+    "filled_orders": 7,
     "rejected_orders": 0,
     "failed_orders": 0
   },
   "transaction_costs": {
-    "cumulative_costs_inr": 96.35,
-    "cost_pct_of_gross_traded": 0.0866
+    "cumulative_costs_inr": 97.84,
+    "cost_pct_of_gross_traded": 0.0828
   },
   "portfolio_nav": {
     "initial_capital_inr": 100000.0,
-    "current_nav_inr": 99446.11,
-    "daily_pnl_inr": 189.67,
-    "daily_return_pct": 0.1911,
-    "cumulative_return_pct": -0.5539,
-    "benchmark_niftybees_nav": 100377.27,
-    "benchmark_45_55_nav": 100210.1
+    "current_nav_inr": 99946.91,
+    "daily_pnl_inr": 1304.74,
+    "daily_return_pct": 1.3227,
+    "cumulative_return_pct": -0.0531,
+    "benchmark_niftybees_nav": 100618.58,
+    "benchmark_45_55_nav": 100345.59
   },
   "risk_metrics": {
-    "as_of_date": "2026-11-26",
-    "sample_sessions": 4,
+    "as_of_date": "2026-11-30",
+    "sample_sessions": 6,
     "initial_capital_inr": 100000.0,
-    "current_nav_inr": 99446.11,
-    "daily_pnl_inr": 189.67,
-    "daily_return_pct": 0.1911,
-    "cumulative_pnl_inr": -553.89,
-    "cumulative_return_pct": -0.5539,
+    "current_nav_inr": 99946.91,
+    "daily_pnl_inr": 1304.74,
+    "daily_return_pct": 1.3227,
+    "cumulative_pnl_inr": -53.09,
+    "cumulative_return_pct": -0.0531,
     "cagr_pct": null,
-    "cagr_sample_status": "INSUFFICIENT_SAMPLE (4/60 sessions)",
+    "cagr_sample_status": "INSUFFICIENT_SAMPLE (6/60 sessions)",
     "max_drawdown_pct": 1.97,
-    "current_drawdown_pct": 0.55,
+    "current_drawdown_pct": 0.05,
     "rolling_volatility_pct": null,
     "rolling_sharpe": null,
     "rolling_sortino": null,
-    "rolling_ratios_sample_status": "INSUFFICIENT_SAMPLE (4/20 sessions)",
+    "rolling_ratios_sample_status": "INSUFFICIENT_SAMPLE (6/20 sessions)",
     "exposure_by_instrument": [
       {
         "symbol": "NIFTYBEES",
         "instrument_type": "CORE_ETF",
         "sector": "Index Core ETF",
-        "market_value_inr": 61133.31,
-        "weight_pct": 61.47
+        "market_value_inr": 61280.28,
+        "weight_pct": 61.31
+      },
+      {
+        "symbol": "LIQUIDBEES",
+        "instrument_type": "LIQUID_ETF",
+        "sector": "Liquid Cash ETF",
+        "market_value_inr": 7014.46,
+        "weight_pct": 7.02
       },
       {
         "symbol": "CASTROLIND",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Oil Gas & Consumable Fuels",
-        "market_value_inr": 6651.75,
-        "weight_pct": 6.69
+        "market_value_inr": 6603.1,
+        "weight_pct": 6.61
       },
       {
         "symbol": "GAIL",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Oil Gas & Consumable Fuels",
-        "market_value_inr": 6580.0,
-        "weight_pct": 6.62
+        "market_value_inr": 6672.05,
+        "weight_pct": 6.68
       },
       {
         "symbol": "INDIANB",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Financial Services",
-        "market_value_inr": 6531.0,
-        "weight_pct": 6.57
+        "market_value_inr": 6728.05,
+        "weight_pct": 6.73
       },
       {
         "symbol": "UNIONBANK",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Financial Services",
-        "market_value_inr": 6516.2,
-        "weight_pct": 6.55
+        "market_value_inr": 6629.35,
+        "weight_pct": 6.63
       }
     ],
     "exposure_by_sector": [
       {
-        "sector": "Oil Gas & Consumable Fuels",
-        "weight_pct": 13.31
+        "sector": "Financial Services",
+        "weight_pct": 13.36
       },
       {
-        "sector": "Financial Services",
-        "weight_pct": 13.12
+        "sector": "Oil Gas & Consumable Fuels",
+        "weight_pct": 13.28
       }
     ],
-    "core_etf_exposure_pct": 61.47,
-    "tactical_equity_exposure_pct": 26.43,
-    "equity_exposure_pct": 87.9,
+    "core_etf_exposure_pct": 61.31,
+    "tactical_equity_exposure_pct": 26.65,
+    "equity_exposure_pct": 87.96,
     "gold_exposure_pct": 0.0,
     "gold_exposure_note": "0.0% \u2014 Frozen config G_SIMPLE_TREND_BASELINE has no Gold ETF (maps 60/30/10 & 45/10/45 to NIFTYBEES / Family E / LIQUIDBEES).",
-    "liquid_allocation_pct": 0.0,
-    "cash_pct": 12.1,
-    "cash_utilisation_pct": 87.9,
-    "max_single_stock_pct": 6.69,
-    "max_sector_exposure_pct": 13.31,
-    "turnover_inr": 111217.37,
-    "turnover_x": 1.112,
-    "total_transaction_costs_inr": 96.35,
-    "cost_pct_of_gross_traded_value": 0.0866,
+    "liquid_allocation_pct": 7.02,
+    "cash_pct": 5.02,
+    "cash_utilisation_pct": 94.98,
+    "max_single_stock_pct": 6.73,
+    "max_sector_exposure_pct": 13.36,
+    "turnover_inr": 118230.99,
+    "turnover_x": 1.182,
+    "total_transaction_costs_inr": 97.84,
+    "cost_pct_of_gross_traded_value": 0.0828,
     "realized_pnl_inr": -133.62,
-    "unrealized_pnl_inr": -420.27,
+    "unrealized_pnl_inr": 78.82,
     "cum_dividends_inr": 0.0,
-    "cum_liquid_yield_inr": 0.0
+    "cum_liquid_yield_inr": 1.71
   },
   "data_quality_state": "PARTIAL_DIAGNOSTIC_ONLY",
   "reconciliation_result": {
     "passed": true,
-    "as_of_date": "2026-11-26",
-    "nav_from_assets_inr": 99446.11,
-    "nav_from_equity_inr": 99446.11,
+    "as_of_date": "2026-11-30",
+    "nav_from_assets_inr": 99946.91,
+    "nav_from_equity_inr": 99946.91,
     "reconciliation_diff_inr": 0.0,
     "nav_diff_inr": 0.0,
     "settlement_diff_inr": 0.0,
     "cost_ledger_diff_inr": 0.0,
     "dividend_ledger_diff_inr": 0.0,
-    "settled_cash_inr": 12033.85,
+    "settled_cash_inr": 5019.62,
     "unsettled_cash_inr": 0.0,
-    "core_value_inr": 61133.31,
-    "tactical_value_inr": 26278.95,
-    "liquid_value_inr": 0.0,
+    "core_value_inr": 61280.28,
+    "tactical_value_inr": 26632.55,
+    "liquid_value_inr": 7014.46,
     "realized_pnl_inr": -133.62,
-    "unrealized_pnl_inr": -420.27,
+    "unrealized_pnl_inr": 78.82,
     "cum_dividends_inr": 0.0,
-    "cum_liquid_yield_inr": 0.0,
-    "cum_costs_inr": 96.35,
+    "cum_liquid_yield_inr": 1.71,
+    "cum_costs_inr": 97.84,
     "incomplete_checkpoints": [],
     "failure_reasons": []
   },
@@ -181,19 +184,19 @@
   "safe_mode_reason": "",
   "audit_chain": {
     "valid": true,
-    "entries": 7,
-    "head_chain_sha256": "822ca23ddb0a6593e50cd9601fc5ad3a26f0ac14ca11f96e9097894c22abbd6a"
+    "entries": 9,
+    "head_chain_sha256": "29c6480e711d2e4fb4b61ce822d5a19998696aa73c90cf61fd1b93e6c71ba9c2"
   },
   "prospective_validation": {
     "prospective_start_date": "2026-11-19",
-    "completed_unseen_sessions": 4,
+    "completed_unseen_sessions": 6,
     "minimum_required_sessions": 60,
     "target_sessions": 120,
-    "progress_to_min_pct": 6.67,
-    "progress_to_target_pct": 3.33,
+    "progress_to_min_pct": 10.0,
+    "progress_to_target_pct": 5.0,
     "validation_complete": false,
     "status_label": "IN_PROGRESS_INCOMPLETE_SAMPLE",
-    "prospective_paper_trades": 6,
+    "prospective_paper_trades": 7,
     "prospective_rejected_orders": 0
   }
 }

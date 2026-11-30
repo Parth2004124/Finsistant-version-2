@@ -1,11 +1,19 @@
 {
-  "generated_at_utc": "2026-11-27T20:06:17.329063+00:00",
+  "generated_at_utc": "2026-11-30T10:57:01.136134+00:00",
   "mission": {
-    "mission_name": "80-Session Maximum-Profit Orchestrator Mock Test",
+    "mission_name": "80-Session +20% Survival Target Mock Test",
     "target_sessions": 80,
     "completed_sessions": 5,
     "remaining_sessions": 75,
     "progress_pct": 6.2,
+    "survival_target_pct": 20.0,
+    "target_nav_inr": 120000.0,
+    "expected_pace_pct": 1.25,
+    "pace_gap_pct": -1.67,
+    "survival_gap_pct": -20.42,
+    "stakes_mode": "HIGH_STAKES_PURSUIT",
+    "survival_status": "FIGHTING FOR SURVIVAL (-0.42% vs +20% mandatory target)",
+    "invested_roic_pct": null,
     "current_nav_inr": 99583.06,
     "cumulative_profit_inr": -416.94,
     "cumulative_return_pct": -0.42,
@@ -16,31 +24,42 @@
     "win_rate_pct": null,
     "profit_factor": null,
     "real_money_ready": false,
-    "gates_passed": 3,
-    "gates_total": 6,
+    "gates_passed": 2,
+    "gates_total": 7,
     "graduation_gates": {
       "sessions_80_completed": false,
-      "positive_net_profit": false,
-      "beats_niftybees_benchmark": true,
-      "profit_factor_ge_1_25": false,
+      "survival_target_20pct_profit": false,
+      "invested_roic_ge_20pct": false,
+      "beats_niftybees_by_5pct": false,
+      "profit_factor_ge_1_50": false,
       "max_drawdown_le_12pct": true,
       "reconciliation_clean": true
     },
     "live_trading_enabled": false
   },
   "weights": {
-    "w_tech": 0.45,
-    "w_fund": 0.55,
-    "min_conviction": 0.6,
+    "w_tech": 0.48,
+    "w_fund": 0.52,
+    "min_conviction": 0.6153,
     "rsi_overbought_penalty": 0.0,
-    "sector_adjustments": {},
+    "sector_adjustments": {
+      "Automobile and Auto Components": -0.0037,
+      "Chemicals": 0.0042,
+      "Fast Moving Consumer Goods": 0.003
+    },
     "stop_tighten_mult": 1.0,
-    "attack_multipliers": {},
-    "min_survival_score": 52.0,
+    "attack_multipliers": {
+      "LEVERAGE_SOLVENCY_BOMB": 1.12,
+      "TAIL_CRASH_DRAWDOWN_RISK": 1.12
+    },
+    "min_survival_score": 59.0,
     "total_rupees_invested_inr": 0.0,
     "rupee_roic_pct": null,
+    "open_mtm_deployed_inr": 23728.93,
+    "open_mtm_pnl_inr": -453.93,
+    "open_mtm_roic_pct": -1.913,
     "tca_hurdle_adder_bps": 0.0,
-    "status": "OBSERVING (0 closed trades, \u20b90 closed basis) \u2014 adversarial priors active"
+    "status": "LEARNING ACTIVE (0 passed / 0 failed \u00b7 2 open \u00b7 4\u00d71D IC \u00b7 Open MTM -1.91% on \u20b923,729)"
   },
   "weight_history": [
     {
@@ -152,6 +171,28 @@
       "min_survival_score": 52.0,
       "total_rupees_invested_inr": 0.0,
       "rupee_roic_pct": null
+    },
+    {
+      "trading_date": "2026-11-30",
+      "w_tech": 0.48,
+      "w_fund": 0.52,
+      "min_conviction": 0.6153,
+      "rsi_overbought_penalty": 0.0,
+      "sector_adjustments_json": "{\"Automobile and Auto Components\": -0.0037, \"Chemicals\": 0.0042, \"Fast Moving Consumer Goods\": 0.003}",
+      "stop_tighten_mult": 1.0,
+      "status": "LEARNING ACTIVE (0 passed / 0 failed \u00b7 2 open \u00b7 4\u00d71D IC \u00b7 Open MTM -1.91% on \u20b923,729)",
+      "matured_sessions": 4,
+      "closed_trades": 0,
+      "passed_trades": 0,
+      "failed_trades": 0,
+      "ic_tech": -0.044,
+      "ic_fund": -0.1731,
+      "note": "rupee_attr_delta=-0.001 (closed=0, open_mtm=2); ic_1d=+0.067 (ic_t=-0.044, ic_f=-0.173, n=4); open_mtm_roic=-1.91% -> nudging min_conviction; \u20b951 rupee drawdown under LEVERAGE_SOLVENCY_BOMB -> HIGH-STAKES x1.12; \u20b9108 rupee drawdown under TAIL_CRASH_DRAWDOWN_RISK -> HIGH-STAKES x1.12",
+      "recorded_at_utc": "2026-11-30T10:57:01.132873+00:00",
+      "attack_multipliers_json": "{\"LEVERAGE_SOLVENCY_BOMB\": 1.12, \"TAIL_CRASH_DRAWDOWN_RISK\": 1.12}",
+      "min_survival_score": 59.0,
+      "total_rupees_invested_inr": 0.0,
+      "rupee_roic_pct": null
     }
   ],
   "learning": {
@@ -170,6 +211,81 @@
       "shortlist": 0,
       "queued_picks": 0
     },
+    "per_session": [],
+    "horizon_1d": {
+      "horizon_trading_days": 1,
+      "matured_sessions": 4,
+      "sessions_with_both_ics": 4,
+      "mean_ic_tech": -0.044,
+      "mean_ic_fund": -0.1731,
+      "mean_excess_vs_niftybees_pct": {
+        "universe_all_eligible": 0.1114,
+        "agent_shortlist": 0.2736,
+        "queued_paper_picks": 0.7534
+      },
+      "observations": {
+        "universe": 4691,
+        "shortlist": 118,
+        "queued_picks": 3
+      }
+    },
+    "active_learning_horizon": 1,
+    "open_mtm": {
+      "count": 2,
+      "open_rupees_deployed_inr": 23728.93,
+      "open_unrealized_pnl_inr": -453.93,
+      "open_mtm_roic_pct": -1.913,
+      "rows": [
+        {
+          "position_id": "POS-20261123-INE733E01010-002",
+          "as_of_date": "2026-11-30",
+          "sec_id": "INE733E01010",
+          "symbol": "NTPC",
+          "sector": "Power",
+          "signal_date": "2026-11-20",
+          "entry_date": "2026-11-23",
+          "bars_held": 4,
+          "cost_basis_inr": 12936.58,
+          "market_value_inr": 12790.0,
+          "unrealized_pnl_inr": -146.58,
+          "return_pct": -1.133,
+          "mae_pct": -2.951,
+          "mfe_pct": 0.578,
+          "tech_conf": 0.96,
+          "fund_conf": 0.87,
+          "conviction": 0.911,
+          "rsi_14": 55.5,
+          "survival_score": 89.9,
+          "attack_ids_json": "[\"LEVERAGE_SOLVENCY_BOMB\"]",
+          "take_profit": null,
+          "recorded_at_utc": "2026-11-30T10:57:01.066040+00:00"
+        },
+        {
+          "position_id": "POS-20261123-INE917I01010-001",
+          "as_of_date": "2026-11-30",
+          "sec_id": "INE917I01010",
+          "symbol": "BAJAJ-AUTO",
+          "sector": "Automobile and Auto Components",
+          "signal_date": "2026-11-20",
+          "entry_date": "2026-11-23",
+          "bars_held": 4,
+          "cost_basis_inr": 10792.35,
+          "market_value_inr": 10485.0,
+          "unrealized_pnl_inr": -307.35,
+          "return_pct": -2.848,
+          "mae_pct": -2.918,
+          "mfe_pct": 1.117,
+          "tech_conf": 0.96,
+          "fund_conf": 0.925,
+          "conviction": 0.941,
+          "rsi_14": 63.36,
+          "survival_score": 86.08,
+          "attack_ids_json": "[\"TAIL_CRASH_DRAWDOWN_RISK\"]",
+          "take_profit": null,
+          "recorded_at_utc": "2026-11-30T10:57:01.066098+00:00"
+        }
+      ]
+    },
     "closed_trades": {
       "total_closed_trades": 0,
       "passed_trades": 0,
@@ -187,8 +303,7 @@
       "avg_loss_pct": null,
       "attack_rupee_attribution": [],
       "recent_lessons": []
-    },
-    "per_session": []
+    }
   },
   "btca": {
     "total_orders": 0,
