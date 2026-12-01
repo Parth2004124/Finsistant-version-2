@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-11-30T10:56:59.542886+00:00",
-  "as_of_date": "2026-11-30",
+  "generated_at_utc": "2026-12-01T04:06:50.017273+00:00",
+  "as_of_date": "2026-12-01",
   "engine_state": {
     "engine_state": "RUNNING",
     "safe_mode_reason": "",
@@ -30,9 +30,9 @@
   },
   "reconciliation": {
     "passed": true,
-    "as_of_date": "2026-11-30",
-    "nav_from_assets_inr": 99946.91,
-    "nav_from_equity_inr": 99946.91,
+    "as_of_date": "2026-12-01",
+    "nav_from_assets_inr": 100007.39,
+    "nav_from_equity_inr": 100007.39,
     "reconciliation_diff_inr": 0.0,
     "nav_diff_inr": 0.0,
     "settlement_diff_inr": 0.0,
@@ -40,106 +40,106 @@
     "dividend_ledger_diff_inr": 0.0,
     "settled_cash_inr": 5019.62,
     "unsettled_cash_inr": 0.0,
-    "core_value_inr": 61280.28,
-    "tactical_value_inr": 26632.55,
-    "liquid_value_inr": 7014.46,
+    "core_value_inr": 61427.25,
+    "tactical_value_inr": 26544.28,
+    "liquid_value_inr": 7016.24,
     "realized_pnl_inr": -133.62,
-    "unrealized_pnl_inr": 78.82,
+    "unrealized_pnl_inr": 137.59,
     "cum_dividends_inr": 0.0,
-    "cum_liquid_yield_inr": 1.71,
+    "cum_liquid_yield_inr": 3.43,
     "cum_costs_inr": 97.84,
     "incomplete_checkpoints": [],
     "failure_reasons": []
   },
   "risk_metrics": {
-    "as_of_date": "2026-11-30",
-    "sample_sessions": 6,
+    "as_of_date": "2026-12-01",
+    "sample_sessions": 7,
     "initial_capital_inr": 100000.0,
-    "current_nav_inr": 99946.91,
-    "daily_pnl_inr": 1304.74,
-    "daily_return_pct": 1.3227,
-    "cumulative_pnl_inr": -53.09,
-    "cumulative_return_pct": -0.0531,
+    "current_nav_inr": 100007.39,
+    "daily_pnl_inr": 60.48,
+    "daily_return_pct": 0.0605,
+    "cumulative_pnl_inr": 7.39,
+    "cumulative_return_pct": 0.0074,
     "cagr_pct": null,
-    "cagr_sample_status": "INSUFFICIENT_SAMPLE (6/60 sessions)",
+    "cagr_sample_status": "INSUFFICIENT_SAMPLE (7/60 sessions)",
     "max_drawdown_pct": 1.97,
-    "current_drawdown_pct": 0.05,
+    "current_drawdown_pct": 0.0,
     "rolling_volatility_pct": null,
     "rolling_sharpe": null,
     "rolling_sortino": null,
-    "rolling_ratios_sample_status": "INSUFFICIENT_SAMPLE (6/20 sessions)",
+    "rolling_ratios_sample_status": "INSUFFICIENT_SAMPLE (7/20 sessions)",
     "exposure_by_instrument": [
       {
         "symbol": "NIFTYBEES",
         "instrument_type": "CORE_ETF",
         "sector": "Index Core ETF",
-        "market_value_inr": 61280.28,
-        "weight_pct": 61.31
+        "market_value_inr": 61427.25,
+        "weight_pct": 61.42
       },
       {
         "symbol": "LIQUIDBEES",
         "instrument_type": "LIQUID_ETF",
         "sector": "Liquid Cash ETF",
-        "market_value_inr": 7014.46,
+        "market_value_inr": 7016.24,
         "weight_pct": 7.02
       },
       {
         "symbol": "CASTROLIND",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Oil Gas & Consumable Fuels",
-        "market_value_inr": 6603.1,
-        "weight_pct": 6.61
+        "market_value_inr": 6645.45,
+        "weight_pct": 6.64
       },
       {
         "symbol": "GAIL",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Oil Gas & Consumable Fuels",
-        "market_value_inr": 6672.05,
-        "weight_pct": 6.68
+        "market_value_inr": 6597.5,
+        "weight_pct": 6.6
       },
       {
         "symbol": "INDIANB",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Financial Services",
-        "market_value_inr": 6728.05,
-        "weight_pct": 6.73
+        "market_value_inr": 6630.75,
+        "weight_pct": 6.63
       },
       {
         "symbol": "UNIONBANK",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Financial Services",
-        "market_value_inr": 6629.35,
-        "weight_pct": 6.63
+        "market_value_inr": 6670.58,
+        "weight_pct": 6.67
       }
     ],
     "exposure_by_sector": [
       {
         "sector": "Financial Services",
-        "weight_pct": 13.36
+        "weight_pct": 13.3
       },
       {
         "sector": "Oil Gas & Consumable Fuels",
-        "weight_pct": 13.28
+        "weight_pct": 13.24
       }
     ],
-    "core_etf_exposure_pct": 61.31,
-    "tactical_equity_exposure_pct": 26.65,
-    "equity_exposure_pct": 87.96,
+    "core_etf_exposure_pct": 61.42,
+    "tactical_equity_exposure_pct": 26.54,
+    "equity_exposure_pct": 87.97,
     "gold_exposure_pct": 0.0,
     "gold_exposure_note": "0.0% \u2014 Frozen config G_SIMPLE_TREND_BASELINE has no Gold ETF (maps 60/30/10 & 45/10/45 to NIFTYBEES / Family E / LIQUIDBEES).",
     "liquid_allocation_pct": 7.02,
     "cash_pct": 5.02,
     "cash_utilisation_pct": 94.98,
-    "max_single_stock_pct": 6.73,
-    "max_sector_exposure_pct": 13.36,
+    "max_single_stock_pct": 6.67,
+    "max_sector_exposure_pct": 13.3,
     "turnover_inr": 118230.99,
     "turnover_x": 1.182,
     "total_transaction_costs_inr": 97.84,
     "cost_pct_of_gross_traded_value": 0.0828,
     "realized_pnl_inr": -133.62,
-    "unrealized_pnl_inr": 78.82,
+    "unrealized_pnl_inr": 137.59,
     "cum_dividends_inr": 0.0,
-    "cum_liquid_yield_inr": 1.71
+    "cum_liquid_yield_inr": 3.43
   },
   "open_holdings": [
     {
@@ -152,12 +152,12 @@
       "strategy_id": "G_SIMPLE_TREND_BASELINE",
       "qty": 207,
       "avg_entry_price": 294.35,
-      "last_price": 296.04,
-      "market_value_inr": 61280.28,
+      "last_price": 296.75,
+      "market_value_inr": 61427.25,
       "cost_basis_inr": 60930.45,
-      "unrealized_pnl_inr": 349.83,
+      "unrealized_pnl_inr": 496.8,
       "sl_price": 0.0,
-      "entry_date": "2026-11-30"
+      "entry_date": "2026-12-01"
     },
     {
       "position_id": "LIQUID-LIQUIDBEES",
@@ -167,14 +167,14 @@
       "sector": "Liquid Cash ETF",
       "industry": "Overnight TREPS ETF",
       "strategy_id": "G_SIMPLE_TREND_BASELINE",
-      "qty": 7.0145,
-      "avg_entry_price": 999.9573,
-      "last_price": 999.99,
-      "market_value_inr": 7014.46,
+      "qty": 7.0162,
+      "avg_entry_price": 999.7131,
+      "last_price": 1000.0,
+      "market_value_inr": 7016.24,
       "cost_basis_inr": 7014.23,
-      "unrealized_pnl_inr": -1.48,
+      "unrealized_pnl_inr": -1.41,
       "sl_price": 0.0,
-      "entry_date": "2026-11-30"
+      "entry_date": "2026-12-01"
     },
     {
       "position_id": "POS-20261123-INE172A01027-001",
@@ -189,14 +189,14 @@
       "exit_date": "",
       "qty": 35.0,
       "avg_entry_price": 190.43800857142855,
-      "last_price": 188.66,
+      "last_price": 189.87,
       "cost_basis_inr": 6673.241599999999,
       "buy_exec_notional_inr": 6665.3303,
       "buy_total_cost_inr": 10.6416,
       "sl_price": 174.4136023401857,
       "atr_entry": 6.163233165862637,
       "max_price": 191.45,
-      "bars_held": 5,
+      "bars_held": 6,
       "hold_max_days": 120,
       "be_locked": 0,
       "mae_pct": -1.2277005987235134,
@@ -206,8 +206,8 @@
       "exit_reason": "",
       "entry_regime": "BULL_TREND",
       "exit_regime": "",
-      "market_value_inr": 6603.1,
-      "unrealized_pnl_inr": -70.14
+      "market_value_inr": 6645.45,
+      "unrealized_pnl_inr": -27.79
     },
     {
       "position_id": "POS-20261123-INE129A01019-002",
@@ -222,14 +222,14 @@
       "exit_date": "",
       "qty": 35.0,
       "avg_entry_price": 191.34817142857142,
-      "last_price": 190.63,
+      "last_price": 188.5,
       "cost_basis_inr": 6705.133199999999,
       "buy_exec_notional_inr": 6697.186,
       "buy_total_cost_inr": 10.6832,
       "sl_price": 171.65653110685713,
       "atr_entry": 7.573707816043956,
       "max_price": 191.75,
-      "bars_held": 5,
+      "bars_held": 6,
       "hold_max_days": 120,
       "be_locked": 0,
       "mae_pct": -3.6782015610735574,
@@ -239,8 +239,8 @@
       "exit_reason": "",
       "entry_regime": "BULL_TREND",
       "exit_regime": "",
-      "market_value_inr": 6672.05,
-      "unrealized_pnl_inr": -33.08
+      "market_value_inr": 6597.5,
+      "unrealized_pnl_inr": -107.63
     },
     {
       "position_id": "POS-20261123-INE562A01011-003",
@@ -255,14 +255,14 @@
       "exit_date": "",
       "qty": 7.0,
       "avg_entry_price": 956.9149285714285,
-      "last_price": 961.15,
+      "last_price": 947.25,
       "cost_basis_inr": 6706.3519,
       "buy_exec_notional_inr": 6698.4045,
       "buy_total_cost_inr": 11.5519,
       "sl_price": 854.8944003767142,
       "atr_entry": 39.23866469027472,
       "max_price": 961.15,
-      "bars_held": 5,
+      "bars_held": 6,
       "hold_max_days": 120,
       "be_locked": 0,
       "mae_pct": -3.8420268587840534,
@@ -272,8 +272,8 @@
       "exit_reason": "",
       "entry_regime": "BULL_TREND",
       "exit_regime": "",
-      "market_value_inr": 6728.05,
-      "unrealized_pnl_inr": 21.7
+      "market_value_inr": 6630.75,
+      "unrealized_pnl_inr": -75.6
     },
     {
       "position_id": "POS-20261123-INE692A01016-004",
@@ -288,14 +288,14 @@
       "exit_date": "",
       "qty": 31.0,
       "avg_entry_price": 219.65400000000002,
-      "last_price": 213.85,
+      "last_price": 215.18,
       "cost_basis_inr": 6817.3521,
       "buy_exec_notional_inr": 6809.274,
       "buy_total_cost_inr": 12.542,
       "sl_price": 197.35824038400003,
       "atr_entry": 8.57529216,
       "max_price": 219.72,
-      "bars_held": 5,
+      "bars_held": 6,
       "hold_max_days": 120,
       "be_locked": 0,
       "mae_pct": -5.442195452848586,
@@ -305,15 +305,15 @@
       "exit_reason": "",
       "entry_regime": "BULL_TREND",
       "exit_regime": "",
-      "market_value_inr": 6629.35,
-      "unrealized_pnl_inr": -188.0
+      "market_value_inr": 6670.58,
+      "unrealized_pnl_inr": -146.77
     }
   ],
   "pending_next_session_orders": [
     {
       "kind": "CORE_REBALANCE",
-      "target_core_inr": 61476.33,
-      "signal_timestamp": "2026-11-30T15:30:00+05:30"
+      "target_core_inr": 61560.51,
+      "signal_timestamp": "2026-12-01T15:30:00+05:30"
     }
   ]
 }
