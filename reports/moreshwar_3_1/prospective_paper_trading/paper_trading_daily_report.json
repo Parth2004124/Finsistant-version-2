@@ -1,9 +1,9 @@
 {
   "schema_version": "m3_1_paper_daily_report_v1",
   "release_version": "3.1.0-rc1",
-  "generated_at_utc": "2026-12-02T09:12:34.112154+00:00",
+  "generated_at_utc": "2026-12-02T11:06:46.523683+00:00",
   "trading_date": "2026-12-02",
-  "data_availability_timestamp": "2026-12-02T09:12:34.074962+00:00",
+  "data_availability_timestamp": "2026-12-02T11:06:46.498916+00:00",
   "configuration_sha256": "47a30f4bbd004c5f238cf97c549b4d41a10232c4cdf2a4966efecf75bf2d255a",
   "configuration_raw_sha256": "658d17894618de9dc974b8748e1b2d25ba2e8020d5fc4dc99f9855b1a835f068",
   "strategy_identifier": "G_SIMPLE_TREND_BASELINE + EXP_E_COMBINED_EXEC_INTEL",

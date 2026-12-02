@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T09:12:34.114763+00:00",
+  "generated_at_utc": "2026-12-02T11:06:46.526885+00:00",
   "as_of_date": "2026-12-02",
   "overall_health": "HEALTHY",
   "should_enter_safe_mode": false,
@@ -14,7 +14,7 @@
       "alert_id": "ALT-F6E4D8F0B8",
       "code": "DIAGNOSTIC_INDEX_DATA_BOUNDARY",
       "severity": "INFO",
-      "timestamp": "2026-12-02T09:12:34.109258+00:00",
+      "timestamp": "2026-12-02T11:06:46.521785+00:00",
       "as_of_date": "2026-12-02",
       "affected_component": "market_data_validation",
       "observed_value": "PARTIAL_DIAGNOSTIC_ONLY",

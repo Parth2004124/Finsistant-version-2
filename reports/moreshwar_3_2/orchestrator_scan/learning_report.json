@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T09:12:45.958739+00:00",
+  "generated_at_utc": "2026-12-02T11:06:48.409018+00:00",
   "mission": {
     "mission_name": "80-Session +20% Survival Target Mock Test",
     "target_sessions": 80,
@@ -238,7 +238,7 @@
       "ic_tech": -0.0396,
       "ic_fund": -0.0945,
       "note": "rupee_attr_delta=+0.002 (closed=0, open_mtm=6); ic_blend(5D n=2, 1D n=6)=+0.034; \u20b9198 rupee drawdown under TAIL_CRASH_DRAWDOWN_RISK -> HIGH-STAKES x1.15; \u20b943 rupee drawdown under CAPITAL_DESTRUCTION_ROCE -> HIGH-STAKES x1.12",
-      "recorded_at_utc": "2026-12-02T09:12:45.954966+00:00",
+      "recorded_at_utc": "2026-12-02T11:06:48.405912+00:00",
       "attack_multipliers_json": "{\"CAPITAL_DESTRUCTION_ROCE\": 1.12, \"TAIL_CRASH_DRAWDOWN_RISK\": 1.1498}",
       "min_survival_score": 58.42,
       "total_rupees_invested_inr": 0.0,
@@ -323,7 +323,7 @@
           "survival_score": 89.9,
           "attack_ids_json": "[\"LEVERAGE_SOLVENCY_BOMB\"]",
           "take_profit": null,
-          "recorded_at_utc": "2026-12-02T09:12:45.867733+00:00"
+          "recorded_at_utc": "2026-12-02T11:06:48.331041+00:00"
         },
         {
           "position_id": "POS-20261123-INE917I01010-001",
@@ -347,7 +347,7 @@
           "survival_score": 86.08,
           "attack_ids_json": "[\"TAIL_CRASH_DRAWDOWN_RISK\"]",
           "take_profit": null,
-          "recorded_at_utc": "2026-12-02T09:12:45.867848+00:00"
+          "recorded_at_utc": "2026-12-02T11:06:48.331095+00:00"
         },
         {
           "position_id": "POS-20261201-INE050M01012-005",
@@ -371,7 +371,7 @@
           "survival_score": 75.82,
           "attack_ids_json": "[\"TAIL_CRASH_DRAWDOWN_RISK\"]",
           "take_profit": 435.7,
-          "recorded_at_utc": "2026-12-02T09:12:45.867893+00:00"
+          "recorded_at_utc": "2026-12-02T11:06:48.331117+00:00"
         },
         {
           "position_id": "POS-20261201-INE0W2G01015-004",
@@ -395,7 +395,7 @@
           "survival_score": 69.63,
           "attack_ids_json": "[\"CAPITAL_DESTRUCTION_ROCE\", \"TAIL_CRASH_DRAWDOWN_RISK\"]",
           "take_profit": 118.25,
-          "recorded_at_utc": "2026-12-02T09:12:45.867920+00:00"
+          "recorded_at_utc": "2026-12-02T11:06:48.331132+00:00"
         },
         {
           "position_id": "POS-20261201-INE511C01022-003",
@@ -419,7 +419,7 @@
           "survival_score": 93.85,
           "attack_ids_json": "[]",
           "take_profit": 574.9,
-          "recorded_at_utc": "2026-12-02T09:12:45.867943+00:00"
+          "recorded_at_utc": "2026-12-02T11:06:48.331147+00:00"
         },
         {
           "position_id": "POS-20261201-INE545U01014-002",
@@ -443,7 +443,7 @@
           "survival_score": 100.0,
           "attack_ids_json": "[]",
           "take_profit": 245.36,
-          "recorded_at_utc": "2026-12-02T09:12:45.867963+00:00"
+          "recorded_at_utc": "2026-12-02T11:06:48.331160+00:00"
         }
       ]
     },
