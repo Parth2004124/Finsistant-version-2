@@ -1,7 +1,7 @@
 {
-  "trading_date": "2026-11-30",
-  "checked_at_utc": "2026-12-01T00:12:05.377790+00:00",
-  "data_timestamp_utc": "2026-12-01T00:11:59.842185+00:00",
+  "trading_date": "2026-12-01",
+  "checked_at_utc": "2026-12-02T09:12:45.281907+00:00",
+  "data_timestamp_utc": "2026-12-02T09:12:39.765263+00:00",
   "overall_status": "PARTIAL_DIAGNOSTIC_ONLY",
   "niftybees_valid": true,
   "liquidbees_valid": true,
