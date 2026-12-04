@@ -1,9 +1,9 @@
 {
-  "status": "COMPLETED",
-  "last_checked_date": "2026-12-02",
-  "last_completed_date": "2026-12-02",
-  "last_reason": "Idempotent skip on 2026-12-02 (already completed)",
+  "status": "WAITING_FOR_DATA",
+  "last_checked_date": "2026-12-04",
+  "last_completed_date": "2026-12-03",
+  "last_reason": "Daily market data for 2026-12-04 not yet available; waiting.",
   "missed_sessions": [],
-  "updated_at_utc": "2026-12-02T11:58:01.873768+00:00",
+  "updated_at_utc": "2026-12-04T19:50:11.365367+00:00",
   "live_trading_enabled": false
 }
