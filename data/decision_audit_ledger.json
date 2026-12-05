@@ -1,7 +1,1531 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T23:09:36.643358+00:00",
+  "updated_at": "2026-12-05T04:25:29.248892+00:00",
   "records": [
+    {
+      "audit_id": "fnv2-aud-20261203-AETHER-600aee2e",
+      "signature": "600aee2e406f71e9",
+      "symbol": "AETHER",
+      "name": "Aether Industries Limited",
+      "currency": "INR",
+      "created_at": "2026-12-05T04:25:29.248782+00:00",
+      "last_seen_at": "2026-12-05T04:25:29.248782+00:00",
+      "market_date": "2026-12-03",
+      "market_timestamp": "2026-12-04T09:59:59+00:00",
+      "retrieval_timestamp": "2026-12-05T04:25:04.019264+00:00",
+      "versions": {
+        "platform_version": "Finsistant-V2.3-Audit",
+        "scoring_model": "StockSight-V2.1",
+        "quant_model": "PolyReg2-RSI14-MACD-v2",
+        "moreshwar_model": "MOVIQ-Dynamic-V2",
+        "orchestrator_model": "AgentRunner-3Bot-v2",
+        "critic_model": "gemini-2.5-flash"
+      },
+      "scores": {
+        "fundamental_total": 78,
+        "business": 40,
+        "moat": 18,
+        "management": 0,
+        "risk": 20,
+        "porters_total": 75,
+        "technical_score": 94.0,
+        "composite_score": 76.5
+      },
+      "agent_assessments": {
+        "TechBot_1": {
+          "role": "TechnicalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 94.0,
+          "summary": "Spot 1,871.80 vs 20D SMA 1,685.80 (Upward Curve, 30D Reg Target 2,360.29). RSI(14)=70.79, MACD=+66.02 vs Sig=+32.58."
+        },
+        "FundBot_1": {
+          "role": "FundamentalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 76.5,
+          "summary": "Fundamental 78/100 (Bus 40/40, Moat 18/20, Mgmt 0/20, Risk 20/20) \u00b7 Porter's 5 Forces 75/100 [GENERAL]. Premium growth multiple (P/E 99.8x) pricing in strong execution. Strong top-line expansion (26.2% YoY) & profit growth (25.6% YoY)."
+        },
+        "BearProsecutor_1": {
+          "role": "AdversarialProsecutorAgent",
+          "signal": "DEFERRED",
+          "confidence_pct": 49.2,
+          "summary": "CRO Recalibrated: DEFER / AVOID (49.2% conviction). Sized 0 shares (INR 0.00) | Entry 1,751.08 \u00b7 TP 1,896.96 / SL 1,738.78 (R:R 1:11.86)."
+        },
+        "ExecBot_1": {
+          "role": "ExecutionAgent",
+          "signal": "KILLED_BY_ADVERSARY",
+          "confidence_pct": 84.2,
+          "summary": "NO-MERCY ADVERSARIAL VETO (BUY NOW KILLED): FATAL VETO [VALUATION_EXTREME_TRAP]: AETHER trades at an unforgiving 99.8x earnings without elite (>22%) profit compounding to justify it."
+        }
+      },
+      "market_snapshot": {
+        "spot_price": 1871.8,
+        "change_pct": -2.39,
+        "rsi_14": 70.79,
+        "sma_20": 1685.8,
+        "projected_30d_target": 2360.29,
+        "regression_curve": "Upward Curve",
+        "data_source": "Yahoo Finance Live + YAHOO_LIVE_FEED"
+      },
+      "original_decision": {
+        "action": "BUY NOW",
+        "entry": 1843.24,
+        "target": 2014.86,
+        "stop_loss": 1827.86,
+        "rr_ratio": 3.26,
+        "qty": 0,
+        "conviction": 84.2
+      },
+      "critical_review": {
+        "status": "live",
+        "stance": "HIGH RISK / AVOID",
+        "risk_rating": "EXTREME",
+        "bull_case": "AETHER demonstrates robust top-line growth with Sales Growth at 26.2% and an Operating Profit Margin of 25.28%, supported by an upward polynomial regression curve and strong MACD momentum of 66.02.",
+        "objections_raised": "Despite strong operational growth, AETHER triggers a FATAL VETO due to an extreme Trailing P/E of 99.78x paired with an inadequate ROE of 10.13%, alongside an overbought RSI of 70.79.",
+        "rationale": "An unforgiving 99.8x earnings valuation without elite capital efficiency creates a severe downside trap that invalidates the standard technical breakout setup. ExecBot_1 conviction is heavily compromised, mandating a complete deferral of new long exposure until valuation compresses.",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-12-05T04:25:25.658449+00:00"
+      },
+      "final_decision": {
+        "action": "DEFER / AVOID",
+        "entry": 1751.08,
+        "target": 1896.96,
+        "stop_loss": 1738.78,
+        "rr_ratio": 11.86,
+        "qty": 0,
+        "conviction": 49.2,
+        "status": "DEFERRED",
+        "spot_vs_entry_pct": -6.45
+      },
+      "recalibration_deltas": {
+        "applied": true,
+        "entry_delta_pct": -5.0,
+        "target_delta_pct": -5.85,
+        "stop_delta_pct": -4.87,
+        "qty_delta": 0,
+        "conviction_delta": -35.0,
+        "reasons": [
+          "Applied 5.0% pullback discount to avoid chasing extended spot.",
+          "Tightened stop-loss distance by 20.0% to constrain downside MAE.",
+          "Trimmed target upside by 15.0% for conservative R:R alignment.",
+          "Zero-sized (DEFERRED) due to CRO critical objections / unfavorable risk.",
+          "Objection: Despite strong operational growth, AETHER triggers a FATAL VETO due to an extreme Trailing P/E of 99.78x paired with an inadequate ROE of 10.13%, alongside an overbought RSI of 70.79."
+        ],
+        "summary": "Applied CRO Calibration (AETHER): BUY NOW -> DEFER / AVOID | Entry \u20b91843.24 -> \u20b91751.08 | TP \u20b92014.86 -> \u20b91896.96 | SL \u20b91827.86 -> \u20b91738.78 (R:R 1:3.26 -> 1:11.86) | Qty 0 -> 0 sh (0.00x) | Conviction 84.2% -> 49.2%."
+      },
+      "outcome": {
+        "status": "DEFERRED_MONITORED",
+        "broker_executed": false,
+        "order_id": null,
+        "broker_fill_price": null,
+        "broker_timestamp": null,
+        "latest_mark_price": 1871.8,
+        "mark_date": "2026-12-03",
+        "realized_return_pct": null,
+        "unrealized_return_pct": 0.0,
+        "counterfactual_return_pct": 0.0,
+        "mfe_pct": 0.0,
+        "mae_pct": 0.0,
+        "holding_days": 0,
+        "marked_at": "2026-12-05T04:25:29.248782+00:00"
+      }
+    },
+    {
+      "audit_id": "fnv2-aud-20261203-VINATIORGA-b90efeb1",
+      "signature": "b90efeb1b0730061",
+      "symbol": "VINATIORGA",
+      "name": "Vinati Organics Limited",
+      "currency": "INR",
+      "created_at": "2026-12-05T04:25:29.248763+00:00",
+      "last_seen_at": "2026-12-05T04:25:29.248763+00:00",
+      "market_date": "2026-12-03",
+      "market_timestamp": "2026-12-04T09:59:57+00:00",
+      "retrieval_timestamp": "2026-12-05T04:25:05.466903+00:00",
+      "versions": {
+        "platform_version": "Finsistant-V2.3-Audit",
+        "scoring_model": "StockSight-V2.1",
+        "quant_model": "PolyReg2-RSI14-MACD-v2",
+        "moreshwar_model": "MOVIQ-Dynamic-V2",
+        "orchestrator_model": "AgentRunner-3Bot-v2",
+        "critic_model": "gemini-2.5-flash"
+      },
+      "scores": {
+        "fundamental_total": 53,
+        "business": 20,
+        "moat": 8,
+        "management": 5,
+        "risk": 20,
+        "porters_total": 65,
+        "technical_score": 96.0,
+        "composite_score": 59.0
+      },
+      "agent_assessments": {
+        "TechBot_1": {
+          "role": "TechnicalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 96.0,
+          "summary": "Spot 1,153.30 vs 20D SMA 1,121.52 (Upward Curve, 30D Reg Target 1,414.31). RSI(14)=56.92, MACD=+16.62 vs Sig=+11.40."
+        },
+        "FundBot_1": {
+          "role": "FundamentalAnalyst",
+          "signal": "NEUTRAL",
+          "confidence_pct": 59.0,
+          "summary": "Fundamental 53/100 (Bus 20/40, Moat 8/20, Mgmt 5/20, Risk 20/20) \u00b7 Porter's 5 Forces 65/100 [GENERAL]. Balanced valuation at P/E 28.8x. Strong top-line expansion (23.6% YoY) & profit growth (-31.8% YoY)."
+        },
+        "BearProsecutor_1": {
+          "role": "AdversarialProsecutorAgent",
+          "signal": "DEFERRED",
+          "confidence_pct": 50.0,
+          "summary": "CRO Recalibrated: DEFER / AVOID (50.0% conviction). Sized 0 shares (INR 0.00) | Entry 1,066.52 \u00b7 TP 1,150.24 / SL 1,051.67 (R:R 1:5.64)."
+        },
+        "ExecBot_1": {
+          "role": "ExecutionAgent",
+          "signal": "NEUTRAL",
+          "confidence_pct": 75.3,
+          "summary": "Quality Gate Hold (WAIT, Conv 75.3%, R:R 1:1.44, Survival 17.3): Moderate business quality threatened by slowing growth momentum."
+        }
+      },
+      "market_snapshot": {
+        "spot_price": 1153.3,
+        "change_pct": -0.38,
+        "rsi_14": 56.92,
+        "sma_20": 1121.52,
+        "projected_30d_target": 1414.31,
+        "regression_curve": "Upward Curve",
+        "data_source": "Yahoo Finance Live + YAHOO_LIVE_FEED+SCREENER_IN"
+      },
+      "original_decision": {
+        "action": "WAIT",
+        "entry": 1122.65,
+        "target": 1221.15,
+        "stop_loss": 1106.15,
+        "rr_ratio": 1.44,
+        "qty": 0,
+        "conviction": 75.3
+      },
+      "critical_review": {
+        "status": "live",
+        "stance": "HIGH RISK / AVOID",
+        "risk_rating": "HIGH",
+        "bull_case": "The asset displays a bullish technical structure with spot price at \u20b91153.30 trading above the 20D SMA of \u20b91121.52, supported by a positive MACD of 16.62 and a polynomial regression target of \u20b91414.31.",
+        "objections_raised": "Fundamental weakness is evident with a mediocre fundamental score of 53/100, severe profit growth contraction of -31.8%, and a demanding trailing P/E of 28.75x despite modest ROE of 13.3%. Furthermore, the current R:R ratio of 1:1.44 fails to meet minimum expectancy thresholds, compounded by unrefuted red flags from ExecBot_1.",
+        "rationale": "Despite clean polynomial regression trajectories and an upward technical bias, the negative earnings momentum and poor risk-reward profile override the bull case. The execution engine must defer allocation until fundamental profitability stabilizes and a more advantageous entry discount presents itself.",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-12-05T04:25:25.077051+00:00"
+      },
+      "final_decision": {
+        "action": "DEFER / AVOID",
+        "entry": 1066.52,
+        "target": 1150.24,
+        "stop_loss": 1051.67,
+        "rr_ratio": 5.64,
+        "qty": 0,
+        "conviction": 50.0,
+        "status": "DEFERRED",
+        "spot_vs_entry_pct": -7.52
+      },
+      "recalibration_deltas": {
+        "applied": true,
+        "entry_delta_pct": -5.0,
+        "target_delta_pct": -5.81,
+        "stop_delta_pct": -4.93,
+        "qty_delta": 0,
+        "conviction_delta": -25.3,
+        "reasons": [
+          "Applied 5.0% pullback discount to avoid chasing extended spot.",
+          "Tightened stop-loss distance by 10.0% to constrain downside MAE.",
+          "Trimmed target upside by 15.0% for conservative R:R alignment.",
+          "Zero-sized (DEFERRED) due to CRO critical objections / unfavorable risk.",
+          "Objection: Fundamental weakness is evident with a mediocre fundamental score of 53/100, severe profit growth contraction of -31.8%, and a demanding trailing P/E of 28.75x despite modest ROE of 13.3%. Furthermore, the current R:R ratio of 1:1.44 fails to meet minimum expectancy thresholds, compounded by unrefuted red flags from ExecBot_1."
+        ],
+        "summary": "Applied CRO Calibration (VINATIORGA): WAIT -> DEFER / AVOID | Entry \u20b91122.65 -> \u20b91066.52 | TP \u20b91221.15 -> \u20b91150.24 | SL \u20b91106.15 -> \u20b91051.67 (R:R 1:1.44 -> 1:5.64) | Qty 0 -> 0 sh (0.00x) | Conviction 75.3% -> 50.0%."
+      },
+      "outcome": {
+        "status": "DEFERRED_MONITORED",
+        "broker_executed": false,
+        "order_id": null,
+        "broker_fill_price": null,
+        "broker_timestamp": null,
+        "latest_mark_price": 1153.3,
+        "mark_date": "2026-12-03",
+        "realized_return_pct": null,
+        "unrealized_return_pct": 0.0,
+        "counterfactual_return_pct": 0.0,
+        "mfe_pct": 0.0,
+        "mae_pct": 0.0,
+        "holding_days": 0,
+        "marked_at": "2026-12-05T04:25:29.248763+00:00"
+      }
+    },
+    {
+      "audit_id": "fnv2-aud-20261204-MWL-de8df45f",
+      "signature": "de8df45fb030fcfc",
+      "symbol": "MWL",
+      "name": "Mangalam Worldwide Limited",
+      "currency": "INR",
+      "created_at": "2026-12-05T04:25:29.248739+00:00",
+      "last_seen_at": "2026-12-05T04:25:29.248739+00:00",
+      "market_date": "2026-12-04",
+      "market_timestamp": "2026-12-04T09:59:18+00:00",
+      "retrieval_timestamp": "2026-12-05T04:25:03.697280+00:00",
+      "versions": {
+        "platform_version": "Finsistant-V2.3-Audit",
+        "scoring_model": "StockSight-V2.1",
+        "quant_model": "PolyReg2-RSI14-MACD-v2",
+        "moreshwar_model": "MOVIQ-Dynamic-V2",
+        "orchestrator_model": "AgentRunner-3Bot-v2",
+        "critic_model": "gemini-2.5-flash"
+      },
+      "scores": {
+        "fundamental_total": 65,
+        "business": 27,
+        "moat": 18,
+        "management": 10,
+        "risk": 10,
+        "porters_total": 60,
+        "technical_score": 96.0,
+        "composite_score": 62.5
+      },
+      "agent_assessments": {
+        "TechBot_1": {
+          "role": "TechnicalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 96.0,
+          "summary": "Spot 41.74 vs 20D SMA 41.33 (Upward Curve, 30D Reg Target 53.43). RSI(14)=59.78, MACD=+0.74 vs Sig=+0.71."
+        },
+        "FundBot_1": {
+          "role": "FundamentalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 62.5,
+          "summary": "Fundamental 65/100 (Bus 27/40, Moat 18/20, Mgmt 10/20, Risk 10/20) \u00b7 Porter's 5 Forces 60/100 [GENERAL]. Balanced valuation at P/E 22.4x. High capital efficiency (ROE 17.8%, ROCE 14.6%) underscores durable moat."
+        },
+        "BearProsecutor_1": {
+          "role": "AdversarialProsecutorAgent",
+          "signal": "RECALIBRATED",
+          "confidence_pct": 62.3,
+          "summary": "CRO Recalibrated: CAUTIOUS ACCUMULATE (62.3% conviction). Sized 68 shares (INR 2,696.20) | Entry 39.65 \u00b7 TP 92.77 / SL 34.02 (R:R 1:9.44)."
+        },
+        "ExecBot_1": {
+          "role": "ExecutionAgent",
+          "signal": "APPROVED",
+          "confidence_pct": 77.3,
+          "summary": "OUTLASTED PROSECUTION [BUY NOW] (Survival 66.3/61.2, Conv 77.3%, Size x0.62): 109 sh (INR 4,549.66) | Target 104.24 / SL 35.48 (R:R 1:9.98)."
+        }
+      },
+      "market_snapshot": {
+        "spot_price": 41.74,
+        "change_pct": -0.55,
+        "rsi_14": 59.78,
+        "sma_20": 41.33,
+        "projected_30d_target": 53.43,
+        "regression_curve": "Upward Curve",
+        "data_source": "Yahoo Finance Live + YAHOO_LIVE_FEED"
+      },
+      "original_decision": {
+        "action": "BUY NOW",
+        "entry": 41.74,
+        "target": 104.24,
+        "stop_loss": 35.48,
+        "rr_ratio": 9.98,
+        "qty": 109,
+        "conviction": 77.3
+      },
+      "critical_review": {
+        "status": "live",
+        "stance": "CAUTIOUS ACCUMULATE",
+        "risk_rating": "HIGH",
+        "bull_case": "MWL exhibits solid fundamental momentum with a 32.4% profit growth, an ROE of 17.82%, and a healthy 30-day polynomial regression target of \u20b953.43 supported by a positive MACD crossover (+0.74 vs +0.71).",
+        "objections_raised": "The setup is undermined by a mediocre fundamental score of 65/100, compressed operating margins (OPM 8.66%), and a trailing P/E of 22.44x that outstrips its basic materials peers given low-margin risks.",
+        "rationale": "While the 1:9.98 reward-to-risk ratio is mathematically appealing, the proposed entry at \u20b937.57 demands a disciplined limit order to capture liquidity below the current spot price of \u20b941.74. We must downsize the position due to the underlying operational margin fragility and lower management/valuation scores.",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-12-05T04:25:20.734228+00:00"
+      },
+      "final_decision": {
+        "action": "CAUTIOUS ACCUMULATE",
+        "entry": 39.65,
+        "target": 92.77,
+        "stop_loss": 34.02,
+        "rr_ratio": 9.44,
+        "qty": 68,
+        "conviction": 62.3,
+        "status": "PENDING",
+        "spot_vs_entry_pct": -5.01
+      },
+      "recalibration_deltas": {
+        "applied": true,
+        "entry_delta_pct": -5.01,
+        "target_delta_pct": -11.0,
+        "stop_delta_pct": -4.11,
+        "qty_delta": -41,
+        "conviction_delta": -15.0,
+        "reasons": [
+          "Applied 5.0% pullback discount to avoid chasing extended spot.",
+          "Tightened stop-loss distance by 10.0% to constrain downside MAE.",
+          "Trimmed target upside by 15.0% for conservative R:R alignment.",
+          "Adjusted position size multiplier to 0.62x based on conviction & risk.",
+          "Objection: The setup is undermined by a mediocre fundamental score of 65/100, compressed operating margins (OPM 8.66%), and a trailing P/E of 22.44x that outstrips its basic materials peers given low-margin risks."
+        ],
+        "summary": "Applied CRO Calibration (MWL): BUY NOW -> CAUTIOUS ACCUMULATE | Entry \u20b941.74 -> \u20b939.65 | TP \u20b9104.24 -> \u20b992.77 | SL \u20b935.48 -> \u20b934.02 (R:R 1:9.98 -> 1:9.44) | Qty 109 -> 68 sh (0.62x) | Conviction 77.3% -> 62.3%."
+      },
+      "outcome": {
+        "status": "OPEN",
+        "broker_executed": false,
+        "order_id": null,
+        "broker_fill_price": null,
+        "broker_timestamp": null,
+        "latest_mark_price": 41.74,
+        "mark_date": "2026-12-04",
+        "realized_return_pct": null,
+        "unrealized_return_pct": 0.0,
+        "counterfactual_return_pct": null,
+        "mfe_pct": 0.0,
+        "mae_pct": 0.0,
+        "holding_days": 0,
+        "marked_at": "2026-12-05T04:25:29.248739+00:00"
+      }
+    },
+    {
+      "audit_id": "fnv2-aud-20261203-SANGHVIMOV-b1d93963",
+      "signature": "b1d939632b903cd1",
+      "symbol": "SANGHVIMOV",
+      "name": "Sanghvi Movers Limited",
+      "currency": "INR",
+      "created_at": "2026-12-05T04:25:29.248716+00:00",
+      "last_seen_at": "2026-12-05T04:25:29.248716+00:00",
+      "market_date": "2026-12-03",
+      "market_timestamp": "2026-12-04T10:00:00+00:00",
+      "retrieval_timestamp": "2026-12-05T04:25:03.663867+00:00",
+      "versions": {
+        "platform_version": "Finsistant-V2.3-Audit",
+        "scoring_model": "StockSight-V2.1",
+        "quant_model": "PolyReg2-RSI14-MACD-v2",
+        "moreshwar_model": "MOVIQ-Dynamic-V2",
+        "orchestrator_model": "AgentRunner-3Bot-v2",
+        "critic_model": "gemini-2.5-flash"
+      },
+      "scores": {
+        "fundamental_total": 65,
+        "business": 35,
+        "moat": 5,
+        "management": 10,
+        "risk": 15,
+        "porters_total": 70,
+        "technical_score": 94.0,
+        "composite_score": 67.5
+      },
+      "agent_assessments": {
+        "TechBot_1": {
+          "role": "TechnicalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 94.0,
+          "summary": "Spot 394.25 vs 20D SMA 379.50 (Upward Curve, 30D Reg Target 559.92). RSI(14)=71.97, MACD=+8.10 vs Sig=+2.97."
+        },
+        "FundBot_1": {
+          "role": "FundamentalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 67.5,
+          "summary": "Fundamental 65/100 (Bus 35/40, Moat 5/20, Mgmt 10/20, Risk 15/20) \u00b7 Porter's 5 Forces 70/100 [GENERAL]. Attractive valuation at P/E 16.9x with value margin of safety. Strong top-line expansion (31.9% YoY) & profit growth (11.2% YoY)."
+        },
+        "BearProsecutor_1": {
+          "role": "AdversarialProsecutorAgent",
+          "signal": "STANDBY",
+          "confidence_pct": 64.2,
+          "summary": "CRO Recalibrated: LIMIT PULLBACK (64.2% conviction). Sized 0 shares (INR 0.00) | Entry 356.33 \u00b7 TP 437.87 / SL 346.10 (R:R 1:7.97)."
+        },
+        "ExecBot_1": {
+          "role": "ExecutionAgent",
+          "signal": "KILLED_BY_ADVERSARY",
+          "confidence_pct": 79.2,
+          "summary": "NO-MERCY ADVERSARIAL VETO (BUY NOW KILLED): Survival score 60.8 < required 61.2 after 27.3 Bear Damage pts across 2 negative objections."
+        }
+      },
+      "market_snapshot": {
+        "spot_price": 394.25,
+        "change_pct": -3.71,
+        "rsi_14": 71.97,
+        "sma_20": 379.5,
+        "projected_30d_target": 559.92,
+        "regression_curve": "Upward Curve",
+        "data_source": "Yahoo Finance Live + YAHOO_LIVE_FEED"
+      },
+      "original_decision": {
+        "action": "BUY NOW",
+        "entry": 373.12,
+        "target": 461.75,
+        "stop_loss": 361.75,
+        "rr_ratio": 2.08,
+        "qty": 0,
+        "conviction": 79.2
+      },
+      "critical_review": {
+        "status": "live",
+        "stance": "WAIT FOR PULLBACK",
+        "risk_rating": "HIGH",
+        "bull_case": "The asset displays strong revenue growth of 31.9% alongside a solid operating profit margin of 23.08% and positive MACD momentum (+8.10 vs +2.97 signal).",
+        "objections_raised": "RSI is overbought at 71.97 while trading above the 20D SMA (379.50), and the fundamental survival score of 60.8 fails the 61.2 required threshold due to significant bear damage points.",
+        "rationale": "Chasing the current spot price of 394.25 exposes the position to overextension pullback risks, aggravated by mediocre moat and management sub-scores. Execution requires a disciplined limit entry discount toward support, a tighter stop-loss, and a reduced position size to protect capital against potential volatility.",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-12-05T04:25:17.649337+00:00"
+      },
+      "final_decision": {
+        "action": "LIMIT PULLBACK",
+        "entry": 356.33,
+        "target": 437.87,
+        "stop_loss": 346.1,
+        "rr_ratio": 7.97,
+        "qty": 0,
+        "conviction": 64.2,
+        "status": "PENDING",
+        "spot_vs_entry_pct": -9.62
+      },
+      "recalibration_deltas": {
+        "applied": true,
+        "entry_delta_pct": -4.5,
+        "target_delta_pct": -5.17,
+        "stop_delta_pct": -4.33,
+        "qty_delta": 0,
+        "conviction_delta": -15.0,
+        "reasons": [
+          "Applied 4.5% pullback discount to avoid chasing extended spot.",
+          "Tightened stop-loss distance by 10.0% to constrain downside MAE.",
+          "Trimmed target upside by 8.0% for conservative R:R alignment.",
+          "Adjusted position size multiplier to 0.50x based on conviction & risk.",
+          "Objection: RSI is overbought at 71.97 while trading above the 20D SMA (379.50), and the fundamental survival score of 60.8 fails the 61.2 required threshold due to significant bear damage points."
+        ],
+        "summary": "Applied CRO Calibration (SANGHVIMOV): BUY NOW -> LIMIT PULLBACK | Entry \u20b9373.12 -> \u20b9356.33 | TP \u20b9461.75 -> \u20b9437.87 | SL \u20b9361.75 -> \u20b9346.1 (R:R 1:2.08 -> 1:7.97) | Qty 0 -> 0 sh (0.50x) | Conviction 79.2% -> 64.2%."
+      },
+      "outcome": {
+        "status": "OPEN",
+        "broker_executed": false,
+        "order_id": null,
+        "broker_fill_price": null,
+        "broker_timestamp": null,
+        "latest_mark_price": 394.25,
+        "mark_date": "2026-12-03",
+        "realized_return_pct": null,
+        "unrealized_return_pct": 0.0,
+        "counterfactual_return_pct": null,
+        "mfe_pct": 0.0,
+        "mae_pct": 0.0,
+        "holding_days": 0,
+        "marked_at": "2026-12-05T04:25:29.248716+00:00"
+      }
+    },
+    {
+      "audit_id": "fnv2-aud-20261203-MMFL-f5c2ff61",
+      "signature": "f5c2ff61320226dd",
+      "symbol": "MMFL",
+      "name": "M M Forgings Limited",
+      "currency": "INR",
+      "created_at": "2026-12-05T04:25:29.248683+00:00",
+      "last_seen_at": "2026-12-05T04:25:29.248683+00:00",
+      "market_date": "2026-12-03",
+      "market_timestamp": "2026-12-04T09:59:51+00:00",
+      "retrieval_timestamp": "2026-12-05T04:25:03.626029+00:00",
+      "versions": {
+        "platform_version": "Finsistant-V2.3-Audit",
+        "scoring_model": "StockSight-V2.1",
+        "quant_model": "PolyReg2-RSI14-MACD-v2",
+        "moreshwar_model": "MOVIQ-Dynamic-V2",
+        "orchestrator_model": "AgentRunner-3Bot-v2",
+        "critic_model": "gemini-2.5-flash"
+      },
+      "scores": {
+        "fundamental_total": 78,
+        "business": 35,
+        "moat": 18,
+        "management": 10,
+        "risk": 15,
+        "porters_total": 75,
+        "technical_score": 96.0,
+        "composite_score": 76.5
+      },
+      "agent_assessments": {
+        "TechBot_1": {
+          "role": "TechnicalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 96.0,
+          "summary": "Spot 673.85 vs 20D SMA 631.79 (Upward Curve, 30D Reg Target 910.98). RSI(14)=57.46, MACD=+24.31 vs Sig=+22.72."
+        },
+        "FundBot_1": {
+          "role": "FundamentalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 76.5,
+          "summary": "Fundamental 78/100 (Bus 35/40, Moat 18/20, Mgmt 10/20, Risk 15/20) \u00b7 Porter's 5 Forces 75/100 [GENERAL]. Attractive valuation at P/E 15.7x with value margin of safety. High capital efficiency (ROE 19.4%, ROCE 15.2%) underscores durable moat. Strong top-line expansion (42.5% YoY) & profit growth (152.2% YoY)."
+        },
+        "BearProsecutor_1": {
+          "role": "AdversarialProsecutorAgent",
+          "signal": "RECALIBRATED",
+          "confidence_pct": 80.1,
+          "summary": "CRO Recalibrated: LIMIT PULLBACK (80.1% conviction). Sized 15 shares (INR 9,582.30) | Entry 638.82 \u00b7 TP 726.00 / SL 631.00 (R:R 1:11.15)."
+        },
+        "ExecBot_1": {
+          "role": "ExecutionAgent",
+          "signal": "APPROVED",
+          "confidence_pct": 85.1,
+          "summary": "OUTLASTED PROSECUTION [BUY NOW] (Survival 75.0/61.2, Conv 85.1%, Size x0.83): 18 sh (INR 12,129.30) | Target 750.35 / SL 650.35 (R:R 1:3.26)."
+        }
+      },
+      "market_snapshot": {
+        "spot_price": 673.85,
+        "change_pct": 3.22,
+        "rsi_14": 57.46,
+        "sma_20": 631.79,
+        "projected_30d_target": 910.98,
+        "regression_curve": "Upward Curve",
+        "data_source": "Yahoo Finance Live + YAHOO_LIVE_FEED"
+      },
+      "original_decision": {
+        "action": "BUY NOW",
+        "entry": 658.58,
+        "target": 750.35,
+        "stop_loss": 650.35,
+        "rr_ratio": 3.26,
+        "qty": 18,
+        "conviction": 85.1
+      },
+      "critical_review": {
+        "status": "live",
+        "stance": "CAUTIOUS ACCUMULATE",
+        "risk_rating": "MEDIUM",
+        "bull_case": "MMFL demonstrates strong fundamentals with a 78/100 score, driven by robust 42.5% sales growth, 152.2% profit growth, and a solid ROE of 19.35% at an attractive trailing P/E of 15.73x. Technically, the spot price of \u20b9673.85 trades comfortably above the 20D SMA of \u20b9631.79 within an upward polynomial regression channel.",
+        "objections_raised": "The suggested entry at \u20b9658.58 is chasing above the recent breakout while management/valuation scores linger lower at 10/20, exposing the trade to cyclical industrial headwinds. Furthermore, the tight initial stop-loss at \u20b9650.35 risks premature whipsawing given the asset's volatility.",
+        "rationale": "While the fundamental moat and growth metrics validate a long position, entering without a proper pullback exposes the trade to near-term mean reversion toward the 20D SMA. The execution engine must enforce a discount entry and a slightly widened protective stop to absorb intraday noise while downsizing the initial quantity.",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-12-05T04:25:16.363992+00:00"
+      },
+      "final_decision": {
+        "action": "LIMIT PULLBACK",
+        "entry": 638.82,
+        "target": 726.0,
+        "stop_loss": 631.0,
+        "rr_ratio": 11.15,
+        "qty": 15,
+        "conviction": 80.1,
+        "status": "PENDING",
+        "spot_vs_entry_pct": -5.2
+      },
+      "recalibration_deltas": {
+        "applied": true,
+        "entry_delta_pct": -3.0,
+        "target_delta_pct": -3.25,
+        "stop_delta_pct": -2.98,
+        "qty_delta": -3,
+        "conviction_delta": -5.0,
+        "reasons": [
+          "Applied 3.0% pullback discount to avoid chasing extended spot.",
+          "Tightened stop-loss distance by 5.0% to constrain downside MAE.",
+          "Trimmed target upside by 5.0% for conservative R:R alignment.",
+          "Adjusted position size multiplier to 0.83x based on conviction & risk.",
+          "Objection: The suggested entry at \u20b9658.58 is chasing above the recent breakout while management/valuation scores linger lower at 10/20, exposing the trade to cyclical industrial headwinds. Furthermore, the tight initial stop-loss at \u20b9650.35 risks premature whipsawing given the asset's volatility."
+        ],
+        "summary": "Applied CRO Calibration (MMFL): BUY NOW -> LIMIT PULLBACK | Entry \u20b9658.58 -> \u20b9638.82 | TP \u20b9750.35 -> \u20b9726.0 | SL \u20b9650.35 -> \u20b9631.0 (R:R 1:3.26 -> 1:11.15) | Qty 18 -> 15 sh (0.83x) | Conviction 85.1% -> 80.1%."
+      },
+      "outcome": {
+        "status": "OPEN",
+        "broker_executed": false,
+        "order_id": null,
+        "broker_fill_price": null,
+        "broker_timestamp": null,
+        "latest_mark_price": 673.85,
+        "mark_date": "2026-12-03",
+        "realized_return_pct": null,
+        "unrealized_return_pct": 0.0,
+        "counterfactual_return_pct": null,
+        "mfe_pct": 0.0,
+        "mae_pct": 0.0,
+        "holding_days": 0,
+        "marked_at": "2026-12-05T04:25:29.248683+00:00"
+      }
+    },
+    {
+      "audit_id": "fnv2-aud-20261204-SAMBHV-779929b7",
+      "signature": "779929b7b63ee735",
+      "symbol": "SAMBHV",
+      "name": "Sambhv Steel Tubes Limited",
+      "currency": "INR",
+      "created_at": "2026-12-05T04:25:29.248654+00:00",
+      "last_seen_at": "2026-12-05T04:25:29.248654+00:00",
+      "market_date": "2026-12-04",
+      "market_timestamp": "2026-12-04T10:00:02+00:00",
+      "retrieval_timestamp": "2026-12-05T04:25:03.311770+00:00",
+      "versions": {
+        "platform_version": "Finsistant-V2.3-Audit",
+        "scoring_model": "StockSight-V2.1",
+        "quant_model": "PolyReg2-RSI14-MACD-v2",
+        "moreshwar_model": "MOVIQ-Dynamic-V2",
+        "orchestrator_model": "AgentRunner-3Bot-v2",
+        "critic_model": "gemini-2.5-flash"
+      },
+      "scores": {
+        "fundamental_total": 75,
+        "business": 32,
+        "moat": 18,
+        "management": 5,
+        "risk": 20,
+        "porters_total": 80,
+        "technical_score": 96.0,
+        "composite_score": 77.5
+      },
+      "agent_assessments": {
+        "TechBot_1": {
+          "role": "TechnicalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 96.0,
+          "summary": "Spot 178.64 vs 20D SMA 169.11 (Upward Curve, 30D Reg Target 193.58). RSI(14)=64.42, MACD=+3.70 vs Sig=+2.70."
+        },
+        "FundBot_1": {
+          "role": "FundamentalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 77.5,
+          "summary": "Fundamental 75/100 (Bus 32/40, Moat 18/20, Mgmt 5/20, Risk 20/20) \u00b7 Porter's 5 Forces 80/100 [GENERAL]. Balanced valuation at P/E 26.7x. High capital efficiency (ROE 18.2%, ROCE 15.5%) underscores durable moat. Strong top-line expansion (44.1% YoY) & profit growth (99.0% YoY)."
+        },
+        "BearProsecutor_1": {
+          "role": "AdversarialProsecutorAgent",
+          "signal": "RECALIBRATED",
+          "confidence_pct": 75.7,
+          "summary": "CRO Recalibrated: LIMIT PULLBACK (75.7% conviction). Sized 36 shares (INR 6,109.56) | Entry 169.71 \u00b7 TP 243.34 / SL 149.46 (R:R 1:3.64)."
+        },
+        "ExecBot_1": {
+          "role": "ExecutionAgent",
+          "signal": "APPROVED",
+          "confidence_pct": 85.7,
+          "summary": "OUTLASTED PROSECUTION [BUY NOW] (Survival 100.0/61.2, Conv 85.7%, Size x1.00): 48 sh (INR 8,574.72) | Target 256.14 / SL 156.14 (R:R 1:3.44)."
+        }
+      },
+      "market_snapshot": {
+        "spot_price": 178.64,
+        "change_pct": 1.91,
+        "rsi_14": 64.42,
+        "sma_20": 169.11,
+        "projected_30d_target": 193.58,
+        "regression_curve": "Upward Curve",
+        "data_source": "Yahoo Finance Live + YAHOO_LIVE_FEED"
+      },
+      "original_decision": {
+        "action": "BUY NOW",
+        "entry": 178.64,
+        "target": 256.14,
+        "stop_loss": 156.14,
+        "rr_ratio": 3.44,
+        "qty": 48,
+        "conviction": 85.7
+      },
+      "critical_review": {
+        "status": "live",
+        "stance": "CAUTIOUS ACCUMULATE",
+        "risk_rating": "MEDIUM",
+        "bull_case": "Exceptional top-line expansion with a 44.1% sales growth rate and 99.0% profit growth, supported by an upward polynomial regression curve and robust 30D quantitative target of \u20b9193.58.",
+        "objections_raised": "Management and valuation sub-score of 5/20 introduces structural governance or pricing risks, while a trailing P/E of 26.74x combined with thin operating margins (OPM 10.2%) leaves little room for execution error.",
+        "rationale": "Although fundamental growth metrics and technical momentum remain compelling, the high spot price relative to the suggested entry of \u20b9164.01 and weak management/valuation scores demand a disciplined pullback entry. We mandate a limit discount and strict size scaling to mitigate chasing risk while preserving the 1:3.44 R:R profile.",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-12-05T04:25:16.309461+00:00"
+      },
+      "final_decision": {
+        "action": "LIMIT PULLBACK",
+        "entry": 169.71,
+        "target": 243.34,
+        "stop_loss": 149.46,
+        "rr_ratio": 3.64,
+        "qty": 36,
+        "conviction": 75.7,
+        "status": "PENDING",
+        "spot_vs_entry_pct": -5.0
+      },
+      "recalibration_deltas": {
+        "applied": true,
+        "entry_delta_pct": -5.0,
+        "target_delta_pct": -5.0,
+        "stop_delta_pct": -4.28,
+        "qty_delta": -12,
+        "conviction_delta": -10.0,
+        "reasons": [
+          "Applied 5.0% pullback discount to avoid chasing extended spot.",
+          "Tightened stop-loss distance by 10.0% to constrain downside MAE.",
+          "Trimmed target upside by 5.0% for conservative R:R alignment.",
+          "Adjusted position size multiplier to 0.75x based on conviction & risk.",
+          "Objection: Management and valuation sub-score of 5/20 introduces structural governance or pricing risks, while a trailing P/E of 26.74x combined with thin operating margins (OPM 10.2%) leaves little room for execution error."
+        ],
+        "summary": "Applied CRO Calibration (SAMBHV): BUY NOW -> LIMIT PULLBACK | Entry \u20b9178.64 -> \u20b9169.71 | TP \u20b9256.14 -> \u20b9243.34 | SL \u20b9156.14 -> \u20b9149.46 (R:R 1:3.44 -> 1:3.64) | Qty 48 -> 36 sh (0.75x) | Conviction 85.7% -> 75.7%."
+      },
+      "outcome": {
+        "status": "OPEN",
+        "broker_executed": false,
+        "order_id": null,
+        "broker_fill_price": null,
+        "broker_timestamp": null,
+        "latest_mark_price": 178.64,
+        "mark_date": "2026-12-04",
+        "realized_return_pct": null,
+        "unrealized_return_pct": 0.0,
+        "counterfactual_return_pct": null,
+        "mfe_pct": 0.0,
+        "mae_pct": 0.0,
+        "holding_days": 0,
+        "marked_at": "2026-12-05T04:25:29.248654+00:00"
+      }
+    },
+    {
+      "audit_id": "fnv2-aud-20261204-NAVINFLUOR-6ca65893",
+      "signature": "6ca658939199085b",
+      "symbol": "NAVINFLUOR",
+      "name": "Navin Fluorine International Limited",
+      "currency": "INR",
+      "created_at": "2026-12-05T04:25:29.248629+00:00",
+      "last_seen_at": "2026-12-05T04:25:29.248629+00:00",
+      "market_date": "2026-12-04",
+      "market_timestamp": "2026-12-04T09:58:44+00:00",
+      "retrieval_timestamp": "2026-12-05T04:25:03.265555+00:00",
+      "versions": {
+        "platform_version": "Finsistant-V2.3-Audit",
+        "scoring_model": "StockSight-V2.1",
+        "quant_model": "PolyReg2-RSI14-MACD-v2",
+        "moreshwar_model": "MOVIQ-Dynamic-V2",
+        "orchestrator_model": "AgentRunner-3Bot-v2",
+        "critic_model": "gemini-2.5-flash"
+      },
+      "scores": {
+        "fundamental_total": 80,
+        "business": 40,
+        "moat": 20,
+        "management": 0,
+        "risk": 20,
+        "porters_total": 95,
+        "technical_score": 96.0,
+        "composite_score": 87.5
+      },
+      "agent_assessments": {
+        "TechBot_1": {
+          "role": "TechnicalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 96.0,
+          "summary": "Spot 10,699.00 vs 20D SMA 10,054.65 (Upward Curve, 30D Reg Target 13,637.11). RSI(14)=64.38, MACD=+528.58 vs Sig=+498.09."
+        },
+        "FundBot_1": {
+          "role": "FundamentalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 87.5,
+          "summary": "Fundamental 80/100 (Bus 40/40, Moat 20/20, Mgmt 0/20, Risk 20/20) \u00b7 Porter's 5 Forces 95/100 [GENERAL]. Premium growth multiple (P/E 60.3x) pricing in strong execution. High capital efficiency (ROE 22.6%, ROCE 19.6%) underscores durable moat. Strong top-line expansion (57.0% YoY) & profit growth (80.6% YoY)."
+        },
+        "BearProsecutor_1": {
+          "role": "AdversarialProsecutorAgent",
+          "signal": "RECALIBRATED",
+          "confidence_pct": 83.7,
+          "summary": "CRO Recalibrated: CAUTIOUS ACCUMULATE (83.7% conviction). Sized 1 shares (INR 10,538.51) | Entry 10,538.51 \u00b7 TP 11,427.95 / SL 10,418.14 (R:R 1:7.39)."
+        },
+        "ExecBot_1": {
+          "role": "ExecutionAgent",
+          "signal": "APPROVED",
+          "confidence_pct": 91.2,
+          "summary": "OUTLASTED PROSECUTION [BUY NOW] (Survival 83.6/61.2, Conv 91.2%, Size x1.00): 1 sh (INR 10,699.00) | Target 11,635.25 / SL 10,565.25 (R:R 1:7.0)."
+        }
+      },
+      "market_snapshot": {
+        "spot_price": 10699.0,
+        "change_pct": -0.8,
+        "rsi_14": 64.38,
+        "sma_20": 10054.65,
+        "projected_30d_target": 13637.11,
+        "regression_curve": "Upward Curve",
+        "data_source": "Yahoo Finance Live + YAHOO_LIVE_FEED"
+      },
+      "original_decision": {
+        "action": "BUY NOW",
+        "entry": 10699.0,
+        "target": 11635.25,
+        "stop_loss": 10565.25,
+        "rr_ratio": 7.0,
+        "qty": 1,
+        "conviction": 91.2
+      },
+      "critical_review": {
+        "status": "live",
+        "stance": "CAUTIOUS ACCUMULATE",
+        "risk_rating": "MEDIUM",
+        "bull_case": "Navin Fluorine displays solid momentum with spot trading well above its 20D SMA of \u20b910,054.65, backed by robust sales growth of 57.0% and a high Porter's Moat score of 95/100.",
+        "objections_raised": "Despite strong fundamentals, a trailing P/E of 60.32x signals elevated valuation risk, while management/valuation scoring zero out of twenty highlights pricing vulnerabilities.",
+        "rationale": "Given the rich valuation and RSI at 64.38 approaching overbought thresholds, we require a disciplined limit entry on a pullback to avoid chasing short-term extension, while tightening risk metrics to protect capital.",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-12-05T04:25:13.897443+00:00"
+      },
+      "final_decision": {
+        "action": "CAUTIOUS ACCUMULATE",
+        "entry": 10538.51,
+        "target": 11427.95,
+        "stop_loss": 10418.14,
+        "rr_ratio": 7.39,
+        "qty": 1,
+        "conviction": 83.7,
+        "status": "PENDING",
+        "spot_vs_entry_pct": -1.5
+      },
+      "recalibration_deltas": {
+        "applied": true,
+        "entry_delta_pct": -1.5,
+        "target_delta_pct": -1.78,
+        "stop_delta_pct": -1.39,
+        "qty_delta": 0,
+        "conviction_delta": -7.5,
+        "reasons": [
+          "Applied 1.5% pullback discount to avoid chasing extended spot.",
+          "Tightened stop-loss distance by 10.0% to constrain downside MAE.",
+          "Trimmed target upside by 5.0% for conservative R:R alignment.",
+          "Adjusted position size multiplier to 0.75x based on conviction & risk.",
+          "Objection: Despite strong fundamentals, a trailing P/E of 60.32x signals elevated valuation risk, while management/valuation scoring zero out of twenty highlights pricing vulnerabilities."
+        ],
+        "summary": "Applied CRO Calibration (NAVINFLUOR): BUY NOW -> CAUTIOUS ACCUMULATE | Entry \u20b910699.0 -> \u20b910538.51 | TP \u20b911635.25 -> \u20b911427.95 | SL \u20b910565.25 -> \u20b910418.14 (R:R 1:7.0 -> 1:7.39) | Qty 1 -> 1 sh (0.75x) | Conviction 91.2% -> 83.7%."
+      },
+      "outcome": {
+        "status": "OPEN",
+        "broker_executed": false,
+        "order_id": null,
+        "broker_fill_price": null,
+        "broker_timestamp": null,
+        "latest_mark_price": 10699.0,
+        "mark_date": "2026-12-04",
+        "realized_return_pct": null,
+        "unrealized_return_pct": 0.0,
+        "counterfactual_return_pct": null,
+        "mfe_pct": 0.0,
+        "mae_pct": 0.0,
+        "holding_days": 0,
+        "marked_at": "2026-12-05T04:25:29.248629+00:00"
+      }
+    },
+    {
+      "audit_id": "fnv2-aud-20261203-JAYBARMARU-b4aa8209",
+      "signature": "b4aa8209dffcdfb7",
+      "symbol": "JAYBARMARU",
+      "name": "Jay Bharat Maruti Limited",
+      "currency": "INR",
+      "created_at": "2026-12-05T04:25:29.248601+00:00",
+      "last_seen_at": "2026-12-05T04:25:29.248601+00:00",
+      "market_date": "2026-12-03",
+      "market_timestamp": "2026-12-04T10:00:03+00:00",
+      "retrieval_timestamp": "2026-12-05T04:25:03.260293+00:00",
+      "versions": {
+        "platform_version": "Finsistant-V2.3-Audit",
+        "scoring_model": "StockSight-V2.1",
+        "quant_model": "PolyReg2-RSI14-MACD-v2",
+        "moreshwar_model": "MOVIQ-Dynamic-V2",
+        "orchestrator_model": "AgentRunner-3Bot-v2",
+        "critic_model": "gemini-2.5-flash"
+      },
+      "scores": {
+        "fundamental_total": 93,
+        "business": 30,
+        "moat": 18,
+        "management": 20,
+        "risk": 10,
+        "porters_total": 70,
+        "technical_score": 94.0,
+        "composite_score": 81.5
+      },
+      "agent_assessments": {
+        "TechBot_1": {
+          "role": "TechnicalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 94.0,
+          "summary": "Spot 132.67 vs 20D SMA 126.51 (Upward Curve, 30D Reg Target 155.31). RSI(14)=84.45, MACD=+2.86 vs Sig=+1.85."
+        },
+        "FundBot_1": {
+          "role": "FundamentalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 81.5,
+          "summary": "Fundamental 93/100 (Bus 30/40, Moat 18/20, Mgmt 20/20, Risk 10/20) \u00b7 Porter's 5 Forces 70/100 [FMCG]. Attractive valuation at P/E 9.5x with value margin of safety. High capital efficiency (ROE 22.6%, ROCE 17.6%) underscores durable moat. Strong top-line expansion (41.3% YoY) & profit growth (74.1% YoY)."
+        },
+        "BearProsecutor_1": {
+          "role": "AdversarialProsecutorAgent",
+          "signal": "RECALIBRATED",
+          "confidence_pct": 72.0,
+          "summary": "CRO Recalibrated: LIMIT PULLBACK (72.0% conviction). Sized 18 shares (INR 2,280.60) | Entry 126.70 \u00b7 TP 198.42 / SL 110.05 (R:R 1:4.31)."
+        },
+        "ExecBot_1": {
+          "role": "ExecutionAgent",
+          "signal": "APPROVED",
+          "confidence_pct": 87.0,
+          "summary": "OUTLASTED PROSECUTION [BUY NOW] (Survival 64.7/61.2, Conv 87.0%, Size x0.58): 35 sh (INR 4,643.45) | Target 214.17 / SL 114.17 (R:R 1:4.41)."
+        }
+      },
+      "market_snapshot": {
+        "spot_price": 132.67,
+        "change_pct": -0.12,
+        "rsi_14": 84.45,
+        "sma_20": 126.51,
+        "projected_30d_target": 155.31,
+        "regression_curve": "Upward Curve",
+        "data_source": "Yahoo Finance Live + YAHOO_LIVE_FEED"
+      },
+      "original_decision": {
+        "action": "BUY NOW",
+        "entry": 132.67,
+        "target": 214.17,
+        "stop_loss": 114.17,
+        "rr_ratio": 4.41,
+        "qty": 35,
+        "conviction": 87.0
+      },
+      "critical_review": {
+        "status": "live",
+        "stance": "WAIT FOR PULLBACK",
+        "risk_rating": "HIGH",
+        "bull_case": "The stock showcases robust operational momentum with a 41.3% sales growth, 74.1% profit growth, and a compelling Trailing P/E of 9.46x supported by a 22.58% ROE.",
+        "objections_raised": "RSI(14) is severely overextended at 84.45, indicating immediate exhaustion risk while spot price trades well above the 20D SMA (126.51). Furthermore, the Risk/Stability pillar scored a weak 10/20, exposing the trade to sudden structural corrections.",
+        "rationale": "Chasing a breakout with an RSI above 84 creates an unacceptable Risk:Reward profile despite solid fundamentals, requiring a patient limit entry closer to moving average support. The execution engine will downsize the position and enforce a discounted entry to mitigate immediate chasing losses.",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-12-05T04:25:12.676054+00:00"
+      },
+      "final_decision": {
+        "action": "LIMIT PULLBACK",
+        "entry": 126.7,
+        "target": 198.42,
+        "stop_loss": 110.05,
+        "rr_ratio": 4.31,
+        "qty": 18,
+        "conviction": 72.0,
+        "status": "PENDING",
+        "spot_vs_entry_pct": -4.5
+      },
+      "recalibration_deltas": {
+        "applied": true,
+        "entry_delta_pct": -4.5,
+        "target_delta_pct": -7.35,
+        "stop_delta_pct": -3.61,
+        "qty_delta": -17,
+        "conviction_delta": -15.0,
+        "reasons": [
+          "Applied 4.5% pullback discount to avoid chasing extended spot.",
+          "Tightened stop-loss distance by 10.0% to constrain downside MAE.",
+          "Trimmed target upside by 12.0% for conservative R:R alignment.",
+          "Adjusted position size multiplier to 0.50x based on conviction & risk.",
+          "Objection: RSI(14) is severely overextended at 84.45, indicating immediate exhaustion risk while spot price trades well above the 20D SMA (126.51). Furthermore, the Risk/Stability pillar scored a weak 10/20, exposing the trade to sudden structural corrections."
+        ],
+        "summary": "Applied CRO Calibration (JAYBARMARU): BUY NOW -> LIMIT PULLBACK | Entry \u20b9132.67 -> \u20b9126.7 | TP \u20b9214.17 -> \u20b9198.42 | SL \u20b9114.17 -> \u20b9110.05 (R:R 1:4.41 -> 1:4.31) | Qty 35 -> 18 sh (0.50x) | Conviction 87.0% -> 72.0%."
+      },
+      "outcome": {
+        "status": "OPEN",
+        "broker_executed": false,
+        "order_id": null,
+        "broker_fill_price": null,
+        "broker_timestamp": null,
+        "latest_mark_price": 132.67,
+        "mark_date": "2026-12-03",
+        "realized_return_pct": null,
+        "unrealized_return_pct": 0.0,
+        "counterfactual_return_pct": null,
+        "mfe_pct": 0.0,
+        "mae_pct": 0.0,
+        "holding_days": 0,
+        "marked_at": "2026-12-05T04:25:29.248601+00:00"
+      }
+    },
+    {
+      "audit_id": "fnv2-aud-20261203-VSSL-c85f5d0a",
+      "signature": "c85f5d0abc267137",
+      "symbol": "VSSL",
+      "name": "Vardhman Special Steels Limited",
+      "currency": "INR",
+      "created_at": "2026-12-05T04:25:29.248577+00:00",
+      "last_seen_at": "2026-12-05T04:25:29.248577+00:00",
+      "market_date": "2026-12-03",
+      "market_timestamp": "2026-12-04T09:59:55+00:00",
+      "retrieval_timestamp": "2026-12-05T04:25:02.829286+00:00",
+      "versions": {
+        "platform_version": "Finsistant-V2.3-Audit",
+        "scoring_model": "StockSight-V2.1",
+        "quant_model": "PolyReg2-RSI14-MACD-v2",
+        "moreshwar_model": "MOVIQ-Dynamic-V2",
+        "orchestrator_model": "AgentRunner-3Bot-v2",
+        "critic_model": "gemini-2.5-flash"
+      },
+      "scores": {
+        "fundamental_total": 62,
+        "business": 32,
+        "moat": 5,
+        "management": 10,
+        "risk": 15,
+        "porters_total": 70,
+        "technical_score": 96.0,
+        "composite_score": 66.0
+      },
+      "agent_assessments": {
+        "TechBot_1": {
+          "role": "TechnicalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 96.0,
+          "summary": "Spot 386.20 vs 20D SMA 373.64 (Upward Curve, 30D Reg Target 452.39). RSI(14)=50.14, MACD=+1.92 vs Sig=+1.07."
+        },
+        "FundBot_1": {
+          "role": "FundamentalAnalyst",
+          "signal": "NEUTRAL",
+          "confidence_pct": 66.0,
+          "summary": "Fundamental 62/100 (Bus 32/40, Moat 5/20, Mgmt 10/20, Risk 15/20) \u00b7 Porter's 5 Forces 70/100 [GENERAL]. Balanced valuation at P/E 22.9x. Strong top-line expansion (38.8% YoY) & profit growth (50.6% YoY)."
+        },
+        "BearProsecutor_1": {
+          "role": "AdversarialProsecutorAgent",
+          "signal": "STANDBY",
+          "confidence_pct": 64.2,
+          "summary": "CRO Recalibrated: LIMIT PULLBACK (64.2% conviction). Sized 0 shares (INR 0.00) | Entry 352.45 \u00b7 TP 436.14 / SL 341.74 (R:R 1:7.81)."
+        },
+        "ExecBot_1": {
+          "role": "ExecutionAgent",
+          "signal": "KILLED_BY_ADVERSARY",
+          "confidence_pct": 79.2,
+          "summary": "NO-MERCY ADVERSARIAL VETO (BUY NOW KILLED): Survival score 59.7 < required 61.2 after 27.3 Bear Damage pts across 2 negative objections."
+        }
+      },
+      "market_snapshot": {
+        "spot_price": 386.2,
+        "change_pct": 2.54,
+        "rsi_14": 50.14,
+        "sma_20": 373.64,
+        "projected_30d_target": 452.39,
+        "regression_curve": "Upward Curve",
+        "data_source": "Yahoo Finance Live + YAHOO_LIVE_FEED"
+      },
+      "original_decision": {
+        "action": "BUY NOW",
+        "entry": 364.1,
+        "target": 452.2,
+        "stop_loss": 352.2,
+        "rr_ratio": 1.94,
+        "qty": 0,
+        "conviction": 79.2
+      },
+      "critical_review": {
+        "status": "live",
+        "stance": "WAIT FOR PULLBACK",
+        "risk_rating": "HIGH",
+        "bull_case": "Spot price at \u20b9386.20 trades above the 20D SMA of \u20b9373.64 backed by strong sales growth of 38.8% and profit growth of 50.6%.",
+        "objections_raised": "Fundamental score of 62/100 is weighed down by a weak moat rating (5/20), low ROCE of 11.28%, and thin operating margins (10.94%) susceptible to raw material volatility.",
+        "rationale": "While technicals display bullish momentum via MACD (+1.92), entering at current spot levels after a +2.54% single-day advance provides poor risk-adjusted entry relative to the suggested MOVIQ stop-loss. Execution engine mandates a patient limit entry closer to the 20D moving average with a downsized position allocation.",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-12-05T04:25:11.032034+00:00"
+      },
+      "final_decision": {
+        "action": "LIMIT PULLBACK",
+        "entry": 352.45,
+        "target": 436.14,
+        "stop_loss": 341.74,
+        "rr_ratio": 7.81,
+        "qty": 0,
+        "conviction": 64.2,
+        "status": "PENDING",
+        "spot_vs_entry_pct": -8.74
+      },
+      "recalibration_deltas": {
+        "applied": true,
+        "entry_delta_pct": -3.2,
+        "target_delta_pct": -3.55,
+        "stop_delta_pct": -2.97,
+        "qty_delta": 0,
+        "conviction_delta": -15.0,
+        "reasons": [
+          "Applied 3.2% pullback discount to avoid chasing extended spot.",
+          "Tightened stop-loss distance by 10.0% to constrain downside MAE.",
+          "Trimmed target upside by 5.0% for conservative R:R alignment.",
+          "Adjusted position size multiplier to 0.50x based on conviction & risk.",
+          "Objection: Fundamental score of 62/100 is weighed down by a weak moat rating (5/20), low ROCE of 11.28%, and thin operating margins (10.94%) susceptible to raw material volatility."
+        ],
+        "summary": "Applied CRO Calibration (VSSL): BUY NOW -> LIMIT PULLBACK | Entry \u20b9364.1 -> \u20b9352.45 | TP \u20b9452.2 -> \u20b9436.14 | SL \u20b9352.2 -> \u20b9341.74 (R:R 1:1.94 -> 1:7.81) | Qty 0 -> 0 sh (0.50x) | Conviction 79.2% -> 64.2%."
+      },
+      "outcome": {
+        "status": "OPEN",
+        "broker_executed": false,
+        "order_id": null,
+        "broker_fill_price": null,
+        "broker_timestamp": null,
+        "latest_mark_price": 386.2,
+        "mark_date": "2026-12-03",
+        "realized_return_pct": null,
+        "unrealized_return_pct": 0.0,
+        "counterfactual_return_pct": null,
+        "mfe_pct": 0.0,
+        "mae_pct": 0.0,
+        "holding_days": 0,
+        "marked_at": "2026-12-05T04:25:29.248577+00:00"
+      }
+    },
+    {
+      "audit_id": "fnv2-aud-20261204-POONAWALLA-5b50eaea",
+      "signature": "5b50eaeaace216bf",
+      "symbol": "POONAWALLA",
+      "name": "Poonawalla Fincorp Limited",
+      "currency": "INR",
+      "created_at": "2026-12-05T04:25:29.248551+00:00",
+      "last_seen_at": "2026-12-05T04:25:29.248551+00:00",
+      "market_date": "2026-12-04",
+      "market_timestamp": "2026-12-04T10:00:02+00:00",
+      "retrieval_timestamp": "2026-12-05T04:25:02.872107+00:00",
+      "versions": {
+        "platform_version": "Finsistant-V2.3-Audit",
+        "scoring_model": "StockSight-V2.1",
+        "quant_model": "PolyReg2-RSI14-MACD-v2",
+        "moreshwar_model": "MOVIQ-Dynamic-V2",
+        "orchestrator_model": "AgentRunner-3Bot-v2",
+        "critic_model": "gemini-2.5-flash"
+      },
+      "scores": {
+        "fundamental_total": 67,
+        "business": 32,
+        "moat": 10,
+        "management": 5,
+        "risk": 20,
+        "porters_total": 75,
+        "technical_score": 59.0,
+        "composite_score": 71.0
+      },
+      "agent_assessments": {
+        "TechBot_1": {
+          "role": "TechnicalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 59.0,
+          "summary": "Spot 496.00 vs 20D SMA 497.53 (Upward Curve, 30D Reg Target 591.85). RSI(14)=55.19, MACD=+12.23 vs Sig=+14.57."
+        },
+        "FundBot_1": {
+          "role": "FundamentalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 71.0,
+          "summary": "Fundamental 67/100 (Bus 32/40, Moat 10/20, Mgmt 5/20, Risk 20/20) \u00b7 Porter's 5 Forces 75/100 [BANKING]. Balanced valuation at P/E 38.8x. Strong top-line expansion (92.1% YoY) & profit growth (348.4% YoY)."
+        },
+        "BearProsecutor_1": {
+          "role": "AdversarialProsecutorAgent",
+          "signal": "STANDBY",
+          "confidence_pct": 53.2,
+          "summary": "CRO Recalibrated: LIMIT PULLBACK (53.2% conviction). Sized 0 shares (INR 0.00) | Entry 459.02 \u00b7 TP 544.38 / SL 449.88 (R:R 1:9.34)."
+        },
+        "ExecBot_1": {
+          "role": "ExecutionAgent",
+          "signal": "FILTERED",
+          "confidence_pct": 65.2,
+          "summary": "Quality Gate Hold (SIP ONLY, Conv 65.2%, R:R 1:2.45, Survival 68.2): Excellent business fundamentals; stagger entries on technical consolidation."
+        }
+      },
+      "market_snapshot": {
+        "spot_price": 496.0,
+        "change_pct": -0.63,
+        "rsi_14": 55.19,
+        "sma_20": 497.53,
+        "projected_30d_target": 591.85,
+        "regression_curve": "Upward Curve",
+        "data_source": "Yahoo Finance Live + YAHOO_LIVE_FEED"
+      },
+      "original_decision": {
+        "action": "SIP ONLY",
+        "entry": 477.15,
+        "target": 567.0,
+        "stop_loss": 467.0,
+        "rr_ratio": 2.45,
+        "qty": 0,
+        "conviction": 65.2
+      },
+      "critical_review": {
+        "status": "live",
+        "stance": "WAIT FOR PULLBACK",
+        "risk_rating": "MEDIUM",
+        "bull_case": "Poonawalla Fincorp demonstrates stellar top-line growth (Sales Growth 92.1%, Profit Growth 348.4%) backed by an upward polynomial regression curve and a 30-day quantitative target of \u20b9591.85.",
+        "objections_raised": "The trade is hindered by an expensive trailing P/E of 38.78x paired with mediocre capital efficiency metrics (ROE 9.21%, ROCE 6.98%) and a MACD line lagging its signal line (+12.23 vs +14.57).",
+        "rationale": "While the fundamental growth trajectory is impressive, valuation risks and a Matrix verdict strictly favoring SIP accumulation dictate a defensive entry approach. The execution engine will require a patient discount entry below the current spot price to improve the risk-reward profile before deploying capital.",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-12-05T04:25:08.456687+00:00"
+      },
+      "final_decision": {
+        "action": "LIMIT PULLBACK",
+        "entry": 459.02,
+        "target": 544.38,
+        "stop_loss": 449.88,
+        "rr_ratio": 9.34,
+        "qty": 0,
+        "conviction": 53.2,
+        "status": "PENDING",
+        "spot_vs_entry_pct": -7.46
+      },
+      "recalibration_deltas": {
+        "applied": true,
+        "entry_delta_pct": -3.8,
+        "target_delta_pct": -3.99,
+        "stop_delta_pct": -3.67,
+        "qty_delta": 0,
+        "conviction_delta": -12.0,
+        "reasons": [
+          "Applied 3.8% pullback discount to avoid chasing extended spot.",
+          "Tightened stop-loss distance by 10.0% to constrain downside MAE.",
+          "Trimmed target upside by 5.0% for conservative R:R alignment.",
+          "Adjusted position size multiplier to 0.50x based on conviction & risk.",
+          "Objection: The trade is hindered by an expensive trailing P/E of 38.78x paired with mediocre capital efficiency metrics (ROE 9.21%, ROCE 6.98%) and a MACD line lagging its signal line (+12.23 vs +14.57)."
+        ],
+        "summary": "Applied CRO Calibration (POONAWALLA): SIP ONLY -> LIMIT PULLBACK | Entry \u20b9477.15 -> \u20b9459.02 | TP \u20b9567.0 -> \u20b9544.38 | SL \u20b9467.0 -> \u20b9449.88 (R:R 1:2.45 -> 1:9.34) | Qty 0 -> 0 sh (0.50x) | Conviction 65.2% -> 53.2%."
+      },
+      "outcome": {
+        "status": "OPEN",
+        "broker_executed": false,
+        "order_id": null,
+        "broker_fill_price": null,
+        "broker_timestamp": null,
+        "latest_mark_price": 496.0,
+        "mark_date": "2026-12-04",
+        "realized_return_pct": null,
+        "unrealized_return_pct": 0.0,
+        "counterfactual_return_pct": null,
+        "mfe_pct": 0.0,
+        "mae_pct": 0.0,
+        "holding_days": 0,
+        "marked_at": "2026-12-05T04:25:29.248551+00:00"
+      }
+    },
+    {
+      "audit_id": "fnv2-aud-20261204-BANDHANBNK-f4803e9f",
+      "signature": "f4803e9fec6a0c22",
+      "symbol": "BANDHANBNK",
+      "name": "Bandhan Bank Limited",
+      "currency": "INR",
+      "created_at": "2026-12-05T04:25:29.248517+00:00",
+      "last_seen_at": "2026-12-05T04:25:29.248517+00:00",
+      "market_date": "2026-12-04",
+      "market_timestamp": "2026-12-04T09:58:48+00:00",
+      "retrieval_timestamp": "2026-12-05T04:25:06.082893+00:00",
+      "versions": {
+        "platform_version": "Finsistant-V2.3-Audit",
+        "scoring_model": "StockSight-V2.1",
+        "quant_model": "PolyReg2-RSI14-MACD-v2",
+        "moreshwar_model": "MOVIQ-Dynamic-V2",
+        "orchestrator_model": "AgentRunner-3Bot-v2",
+        "critic_model": "gemini-2.5-flash"
+      },
+      "scores": {
+        "fundamental_total": 82,
+        "business": 32,
+        "moat": 10,
+        "management": 20,
+        "risk": 20,
+        "porters_total": 70,
+        "technical_score": 30.0,
+        "composite_score": 76.0
+      },
+      "agent_assessments": {
+        "TechBot_1": {
+          "role": "TechnicalAnalyst",
+          "signal": "BEARISH",
+          "confidence_pct": 30.0,
+          "summary": "Spot 157.15 vs 20D SMA 169.13 (Upward Curve, 30D Reg Target 187.93). RSI(14)=27.29, MACD=-1.00 vs Sig=+0.37."
+        },
+        "FundBot_1": {
+          "role": "FundamentalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 76.0,
+          "summary": "Fundamental 82/100 (Bus 32/40, Moat 10/20, Mgmt 20/20, Risk 20/20) \u00b7 Porter's 5 Forces 70/100 [BANKING]. Attractive valuation at P/E 13.9x with value margin of safety. Strong top-line expansion (48.7% YoY) & profit growth (459.4% YoY)."
+        },
+        "BearProsecutor_1": {
+          "role": "AdversarialProsecutorAgent",
+          "signal": "DEFERRED",
+          "confidence_pct": 20.2,
+          "summary": "CRO Recalibrated: DEFER / AVOID (20.2% conviction). Sized 0 shares (INR 0.00) | Entry 130.23 \u00b7 TP 185.19 / SL 126.24 (R:R 1:13.77)."
+        },
+        "ExecBot_1": {
+          "role": "ExecutionAgent",
+          "signal": "FILTERED",
+          "confidence_pct": 55.2,
+          "summary": "Quality Gate Hold (SIP ONLY, Conv 55.2%, R:R 1:3.22, Survival 47.3): Excellent business fundamentals; stagger entries on technical consolidation."
+        }
+      },
+      "market_snapshot": {
+        "spot_price": 157.15,
+        "change_pct": -2.69,
+        "rsi_14": 27.29,
+        "sma_20": 169.13,
+        "projected_30d_target": 187.93,
+        "regression_curve": "Upward Curve",
+        "data_source": "Yahoo Finance Live + YAHOO_LIVE_FEED+SCREENER_IN"
+      },
+      "original_decision": {
+        "action": "SIP ONLY",
+        "entry": 141.55,
+        "target": 233.15,
+        "stop_loss": 133.58,
+        "rr_ratio": 3.22,
+        "qty": 0,
+        "conviction": 55.2
+      },
+      "critical_review": {
+        "status": "live",
+        "stance": "HIGH RISK / AVOID",
+        "risk_rating": "HIGH",
+        "bull_case": "The stock demonstrates strong historical profit growth of 459.4% and an attractive Trailing P/E of 13.93x alongside a polynomial regression target of \u20b9187.93.",
+        "objections_raised": "Despite an oversold RSI of 27.29, the execution conviction is severely compromised at 55.2% due to a failing survival score of 47.3 and a bearish MACD crossover (-1.00 vs +0.37). Furthermore, a weak ROE of 7.26% and ROCE of 6.41% signal poor capital efficiency.",
+        "rationale": "Given the negative momentum, severe bear damage points, and weak operational returns, the suggested trade setup violates capital preservation rules. The execution engine must block this trade entirely until technical momentum reverses and foundational returns improve.",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-12-05T04:25:08.456288+00:00"
+      },
+      "final_decision": {
+        "action": "DEFER / AVOID",
+        "entry": 130.23,
+        "target": 185.19,
+        "stop_loss": 126.24,
+        "rr_ratio": 13.77,
+        "qty": 0,
+        "conviction": 20.2,
+        "status": "DEFERRED",
+        "spot_vs_entry_pct": -17.13
+      },
+      "recalibration_deltas": {
+        "applied": true,
+        "entry_delta_pct": -8.0,
+        "target_delta_pct": -20.57,
+        "stop_delta_pct": -5.49,
+        "qty_delta": 0,
+        "conviction_delta": -35.0,
+        "reasons": [
+          "Applied 8.0% pullback discount to avoid chasing extended spot.",
+          "Tightened stop-loss distance by 50.0% to constrain downside MAE.",
+          "Trimmed target upside by 40.0% for conservative R:R alignment.",
+          "Zero-sized (DEFERRED) due to CRO critical objections / unfavorable risk.",
+          "Objection: Despite an oversold RSI of 27.29, the execution conviction is severely compromised at 55.2% due to a failing survival score of 47.3 and a bearish MACD crossover (-1.00 vs +0.37). Furthermore, a weak ROE of 7.26% and ROCE of 6.41% signal poor capital efficiency."
+        ],
+        "summary": "Applied CRO Calibration (BANDHANBNK): SIP ONLY -> DEFER / AVOID | Entry \u20b9141.55 -> \u20b9130.23 | TP \u20b9233.15 -> \u20b9185.19 | SL \u20b9133.58 -> \u20b9126.24 (R:R 1:3.22 -> 1:13.77) | Qty 0 -> 0 sh (0.00x) | Conviction 55.2% -> 20.2%."
+      },
+      "outcome": {
+        "status": "DEFERRED_MONITORED",
+        "broker_executed": false,
+        "order_id": null,
+        "broker_fill_price": null,
+        "broker_timestamp": null,
+        "latest_mark_price": 157.15,
+        "mark_date": "2026-12-04",
+        "realized_return_pct": null,
+        "unrealized_return_pct": 0.0,
+        "counterfactual_return_pct": 0.0,
+        "mfe_pct": 0.0,
+        "mae_pct": 0.0,
+        "holding_days": 0,
+        "marked_at": "2026-12-05T04:25:29.248517+00:00"
+      }
+    },
+    {
+      "audit_id": "fnv2-aud-20261204-NTPC-e1b3183f",
+      "signature": "e1b3183f7cef2895",
+      "symbol": "NTPC",
+      "name": "NTPC Limited",
+      "currency": "INR",
+      "created_at": "2026-12-05T04:25:29.248449+00:00",
+      "last_seen_at": "2026-12-05T04:25:29.248449+00:00",
+      "market_date": "2026-12-04",
+      "market_timestamp": "2026-12-04T09:58:44+00:00",
+      "retrieval_timestamp": "2026-12-05T04:25:02.920498+00:00",
+      "versions": {
+        "platform_version": "Finsistant-V2.3-Audit",
+        "scoring_model": "StockSight-V2.1",
+        "quant_model": "PolyReg2-RSI14-MACD-v2",
+        "moreshwar_model": "MOVIQ-Dynamic-V2",
+        "orchestrator_model": "AgentRunner-3Bot-v2",
+        "critic_model": "gemini-2.5-flash"
+      },
+      "scores": {
+        "fundamental_total": 99,
+        "business": 40,
+        "moat": 15,
+        "management": 20,
+        "risk": 20,
+        "porters_total": 75,
+        "technical_score": 75.0,
+        "composite_score": 87.0
+      },
+      "agent_assessments": {
+        "TechBot_1": {
+          "role": "TechnicalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 75.0,
+          "summary": "Spot 322.00 vs 20D SMA 322.87 (Upward Curve, 30D Reg Target 349.61). RSI(14)=52.63, MACD=+2.20 vs Sig=+2.08."
+        },
+        "FundBot_1": {
+          "role": "FundamentalAnalyst",
+          "signal": "BULLISH",
+          "confidence_pct": 87.0,
+          "summary": "Fundamental 99/100 (Bus 40/40, Moat 15/20, Mgmt 20/20, Risk 20/20) \u00b7 Porter's 5 Forces 75/100 [POWER]. Attractive valuation at P/E 10.5x with value margin of safety. Strong top-line expansion (21.2% YoY) & profit growth (38.6% YoY)."
+        },
+        "BearProsecutor_1": {
+          "role": "AdversarialProsecutorAgent",
+          "signal": "STANDBY",
+          "confidence_pct": 70.0,
+          "summary": "CRO Recalibrated: CAUTIOUS ACCUMULATE (70.0% conviction). Sized 0 shares (INR 0.00) | Entry 305.71 \u00b7 TP 389.71 / SL 301.61 (R:R 1:20.49)."
+        },
+        "ExecBot_1": {
+          "role": "ExecutionAgent",
+          "signal": "FILTERED",
+          "confidence_pct": 81.7,
+          "summary": "Quality Gate Hold (SIP ONLY, Conv 81.7%, R:R 1:6.69, Survival 68.6): Excellent business fundamentals; stagger entries on technical consolidation."
+        }
+      },
+      "market_snapshot": {
+        "spot_price": 322.0,
+        "change_pct": -1.32,
+        "rsi_14": 52.63,
+        "sma_20": 322.87,
+        "projected_30d_target": 349.61,
+        "regression_curve": "Upward Curve",
+        "data_source": "Yahoo Finance Live + YAHOO_LIVE_FEED"
+      },
+      "original_decision": {
+        "action": "SIP ONLY",
+        "entry": 313.55,
+        "target": 409.0,
+        "stop_loss": 309.0,
+        "rr_ratio": 6.69,
+        "qty": 0,
+        "conviction": 81.7
+      },
+      "critical_review": {
+        "status": "live",
+        "stance": "CAUTIOUS ACCUMULATE",
+        "risk_rating": "MEDIUM",
+        "bull_case": "NTPC exhibits strong defensive characteristics with a trailing P/E of 10.51x, robust profit growth of 38.6%, and an elite fundamental score of 99/100.",
+        "objections_raised": "Despite solid fundamentals, the Matrix Verdict dictates SIP Only, and trading below the 20D SMA (\u20b9322.87) signals immediate short-term momentum weakness.",
+        "rationale": "Given the 'SIP Only' matrix verdict and price action hovering just under the 20D SMA, an immediate aggressive lump-sum entry is unwarranted. Execution requires disciplined limit ordering closer to foundational support with a reduced position size.",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-12-05T04:25:06.094417+00:00"
+      },
+      "final_decision": {
+        "action": "CAUTIOUS ACCUMULATE",
+        "entry": 305.71,
+        "target": 389.71,
+        "stop_loss": 301.61,
+        "rr_ratio": 20.49,
+        "qty": 0,
+        "conviction": 70.0,
+        "status": "PENDING",
+        "spot_vs_entry_pct": -5.06
+      },
+      "recalibration_deltas": {
+        "applied": true,
+        "entry_delta_pct": -2.5,
+        "target_delta_pct": -4.72,
+        "stop_delta_pct": -2.39,
+        "qty_delta": 0,
+        "conviction_delta": -11.7,
+        "reasons": [
+          "Applied 2.5% pullback discount to avoid chasing extended spot.",
+          "Tightened stop-loss distance by 10.0% to constrain downside MAE.",
+          "Trimmed target upside by 12.0% for conservative R:R alignment.",
+          "Adjusted position size multiplier to 0.68x based on conviction & risk.",
+          "Objection: Despite solid fundamentals, the Matrix Verdict dictates SIP Only, and trading below the 20D SMA (\u20b9322.87) signals immediate short-term momentum weakness."
+        ],
+        "summary": "Applied CRO Calibration (NTPC): SIP ONLY -> CAUTIOUS ACCUMULATE | Entry \u20b9313.55 -> \u20b9305.71 | TP \u20b9409.0 -> \u20b9389.71 | SL \u20b9309.0 -> \u20b9301.61 (R:R 1:6.69 -> 1:20.49) | Qty 0 -> 0 sh (0.68x) | Conviction 81.7% -> 70.0%."
+      },
+      "outcome": {
+        "status": "OPEN",
+        "broker_executed": false,
+        "order_id": null,
+        "broker_fill_price": null,
+        "broker_timestamp": null,
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
+        "realized_return_pct": null,
+        "unrealized_return_pct": 0.0,
+        "counterfactual_return_pct": null,
+        "mfe_pct": 0.0,
+        "mae_pct": 0.0,
+        "holding_days": 0,
+        "marked_at": "2026-12-05T04:25:29.248449+00:00"
+      }
+    },
     {
       "audit_id": "fnv2-aud-20261203-AETHER-33b693ad",
       "signature": "33b693ad5890af99",
@@ -122,11 +1646,14 @@
         "mark_date": "2026-12-03",
         "realized_return_pct": null,
         "unrealized_return_pct": 0.0,
-        "counterfactual_return_pct": 0.0,
+        "counterfactual_return_pct": 1.55,
         "mfe_pct": 0.0,
         "mae_pct": 0.0,
         "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.643247+00:00"
+        "marked_at": "2026-12-05T04:25:29.246968+00:00",
+        "original_counterfactual_pct": 1.55,
+        "original_counterfactual_status": "OPEN",
+        "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
     {
@@ -249,11 +1776,14 @@
         "mark_date": "2026-12-03",
         "realized_return_pct": null,
         "unrealized_return_pct": 0.0,
-        "counterfactual_return_pct": 0.0,
+        "counterfactual_return_pct": 2.73,
         "mfe_pct": 0.0,
         "mae_pct": 0.0,
         "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.643230+00:00"
+        "marked_at": "2026-12-05T04:25:29.247009+00:00",
+        "original_counterfactual_pct": 2.73,
+        "original_counterfactual_status": "OPEN",
+        "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
     {
@@ -373,14 +1903,17 @@
         "broker_fill_price": null,
         "broker_timestamp": null,
         "latest_mark_price": 41.74,
-        "mark_date": "2026-12-03",
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 0.0,
+        "unrealized_return_pct": 5.27,
         "counterfactual_return_pct": null,
-        "mfe_pct": 0.0,
+        "mfe_pct": 7.19,
         "mae_pct": 0.0,
-        "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.643212+00:00"
+        "holding_days": 1,
+        "marked_at": "2026-12-05T04:25:29.247028+00:00",
+        "original_counterfactual_status": "OPEN",
+        "original_counterfactual_pct": 0.0,
+        "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
     {
@@ -502,12 +2035,15 @@
         "latest_mark_price": 394.25,
         "mark_date": "2026-12-03",
         "realized_return_pct": null,
-        "unrealized_return_pct": 0.0,
+        "unrealized_return_pct": 11.7,
         "counterfactual_return_pct": null,
         "mfe_pct": 0.0,
         "mae_pct": 0.0,
         "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.643191+00:00"
+        "marked_at": "2026-12-05T04:25:29.247062+00:00",
+        "original_counterfactual_pct": 5.66,
+        "original_counterfactual_status": "OPEN",
+        "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
     {
@@ -629,12 +2165,15 @@
         "latest_mark_price": 673.85,
         "mark_date": "2026-12-03",
         "realized_return_pct": null,
-        "unrealized_return_pct": 0.0,
+        "unrealized_return_pct": 4.94,
         "counterfactual_return_pct": null,
         "mfe_pct": 0.0,
         "mae_pct": 0.0,
         "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.643159+00:00"
+        "marked_at": "2026-12-05T04:25:29.247079+00:00",
+        "original_counterfactual_pct": 2.32,
+        "original_counterfactual_status": "OPEN",
+        "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
     {
@@ -754,14 +2293,17 @@
         "broker_fill_price": null,
         "broker_timestamp": null,
         "latest_mark_price": 178.64,
-        "mark_date": "2026-12-03",
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 0.0,
+        "unrealized_return_pct": 5.26,
         "counterfactual_return_pct": null,
-        "mfe_pct": 0.0,
+        "mfe_pct": 6.06,
         "mae_pct": 0.0,
-        "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.643133+00:00"
+        "holding_days": 1,
+        "marked_at": "2026-12-05T04:25:29.247094+00:00",
+        "original_counterfactual_status": "OPEN",
+        "original_counterfactual_pct": 0.0,
+        "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
     {
@@ -881,14 +2423,17 @@
         "broker_fill_price": null,
         "broker_timestamp": null,
         "latest_mark_price": 10699.0,
-        "mark_date": "2026-12-03",
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 0.0,
+        "unrealized_return_pct": 3.63,
         "counterfactual_return_pct": null,
-        "mfe_pct": 0.0,
+        "mfe_pct": 5.27,
         "mae_pct": 0.0,
-        "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.643114+00:00"
+        "holding_days": 1,
+        "marked_at": "2026-12-05T04:25:29.247122+00:00",
+        "original_counterfactual_status": "OPEN",
+        "original_counterfactual_pct": 0.0,
+        "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
     {
@@ -1010,12 +2555,15 @@
         "latest_mark_price": 132.67,
         "mark_date": "2026-12-03",
         "realized_return_pct": null,
-        "unrealized_return_pct": 0.0,
+        "unrealized_return_pct": 4.71,
         "counterfactual_return_pct": null,
         "mfe_pct": 0.0,
         "mae_pct": 0.0,
         "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.643091+00:00"
+        "marked_at": "2026-12-05T04:25:29.247156+00:00",
+        "original_counterfactual_pct": 0.0,
+        "original_counterfactual_status": "OPEN",
+        "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
     {
@@ -1134,15 +2682,18 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 384.65,
+        "latest_mark_price": 386.2,
         "mark_date": "2026-12-03",
         "realized_return_pct": null,
-        "unrealized_return_pct": 0.0,
+        "unrealized_return_pct": 9.82,
         "counterfactual_return_pct": null,
         "mfe_pct": 0.0,
         "mae_pct": 0.0,
         "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.643070+00:00"
+        "marked_at": "2026-12-05T04:25:29.247173+00:00",
+        "original_counterfactual_pct": 6.52,
+        "original_counterfactual_status": "OPEN",
+        "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
     {
@@ -1262,14 +2813,17 @@
         "broker_fill_price": null,
         "broker_timestamp": null,
         "latest_mark_price": 496.0,
-        "mark_date": "2026-12-03",
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 0.0,
+        "unrealized_return_pct": 7.16,
         "counterfactual_return_pct": null,
-        "mfe_pct": 0.0,
+        "mfe_pct": 8.24,
         "mae_pct": 0.0,
-        "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.643044+00:00"
+        "holding_days": 1,
+        "marked_at": "2026-12-05T04:25:29.247186+00:00",
+        "original_counterfactual_status": "OPEN",
+        "original_counterfactual_pct": 3.95,
+        "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
     {
@@ -1389,14 +2943,17 @@
         "broker_fill_price": null,
         "broker_timestamp": null,
         "latest_mark_price": 157.15,
-        "mark_date": "2026-12-03",
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
         "unrealized_return_pct": 0.0,
-        "counterfactual_return_pct": 0.0,
+        "counterfactual_return_pct": 11.02,
         "mfe_pct": 0.0,
         "mae_pct": 0.0,
-        "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.643018+00:00"
+        "holding_days": 1,
+        "marked_at": "2026-12-05T04:25:29.247206+00:00",
+        "original_counterfactual_status": "OPEN",
+        "original_counterfactual_pct": 11.02,
+        "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
     {
@@ -1516,14 +3073,17 @@
         "broker_fill_price": null,
         "broker_timestamp": null,
         "latest_mark_price": 322.0,
-        "mark_date": "2026-12-03",
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 0.0,
+        "unrealized_return_pct": 5.33,
         "counterfactual_return_pct": null,
-        "mfe_pct": 0.0,
+        "mfe_pct": 6.75,
         "mae_pct": 0.0,
-        "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.642954+00:00"
+        "holding_days": 1,
+        "marked_at": "2026-12-05T04:25:29.247222+00:00",
+        "original_counterfactual_status": "OPEN",
+        "original_counterfactual_pct": 2.69,
+        "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
     {
@@ -2404,16 +3964,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 384.65,
+        "latest_mark_price": 386.2,
         "mark_date": "2026-12-03",
         "realized_return_pct": null,
-        "unrealized_return_pct": 2.04,
+        "unrealized_return_pct": 2.45,
         "counterfactual_return_pct": null,
         "mfe_pct": 0.0,
         "mae_pct": 0.0,
         "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.641788+00:00",
-        "original_counterfactual_pct": 0.0,
+        "marked_at": "2026-12-05T04:25:29.247238+00:00",
+        "original_counterfactual_pct": 0.4,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -2662,14 +4222,14 @@
         "broker_fill_price": null,
         "broker_timestamp": null,
         "latest_mark_price": 496.0,
-        "mark_date": "2026-12-03",
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
         "unrealized_return_pct": 8.06,
         "counterfactual_return_pct": null,
         "mfe_pct": 0.0,
         "mae_pct": 0.0,
         "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.641837+00:00",
+        "marked_at": "2026-12-05T04:25:29.247246+00:00",
         "original_counterfactual_pct": 3.95,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
@@ -2792,14 +4352,14 @@
         "broker_fill_price": null,
         "broker_timestamp": null,
         "latest_mark_price": 157.15,
-        "mark_date": "2026-12-03",
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
         "unrealized_return_pct": 0.0,
         "counterfactual_return_pct": 11.02,
         "mfe_pct": 0.0,
         "mae_pct": 0.0,
         "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.641857+00:00",
+        "marked_at": "2026-12-05T04:25:29.247253+00:00",
         "original_counterfactual_pct": 11.02,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
@@ -2922,14 +4482,14 @@
         "broker_fill_price": null,
         "broker_timestamp": null,
         "latest_mark_price": 322.0,
-        "mark_date": "2026-12-03",
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
         "unrealized_return_pct": 4.79,
         "counterfactual_return_pct": null,
         "mfe_pct": 0.0,
         "mae_pct": 0.0,
         "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.641874+00:00",
+        "marked_at": "2026-12-05T04:25:29.247260+00:00",
         "original_counterfactual_pct": 2.69,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
@@ -3958,16 +5518,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 384.65,
+        "latest_mark_price": 386.2,
         "mark_date": "2026-12-03",
         "realized_return_pct": null,
-        "unrealized_return_pct": 4.28,
+        "unrealized_return_pct": 4.7,
         "counterfactual_return_pct": null,
         "mfe_pct": 0.0,
         "mae_pct": 0.0,
         "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.641886+00:00",
-        "original_counterfactual_pct": 0.63,
+        "marked_at": "2026-12-05T04:25:29.247268+00:00",
+        "original_counterfactual_pct": 1.03,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -4219,14 +5779,14 @@
         "broker_fill_price": null,
         "broker_timestamp": null,
         "latest_mark_price": 496.0,
-        "mark_date": "2026-12-03",
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
         "unrealized_return_pct": 8.82,
         "counterfactual_return_pct": null,
         "mfe_pct": 0.0,
         "mae_pct": 0.0,
         "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.641897+00:00",
+        "marked_at": "2026-12-05T04:25:29.247275+00:00",
         "original_counterfactual_pct": 4.47,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
@@ -4346,14 +5906,14 @@
         "broker_fill_price": null,
         "broker_timestamp": null,
         "latest_mark_price": 157.15,
-        "mark_date": "2026-12-03",
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
         "unrealized_return_pct": 0.0,
         "counterfactual_return_pct": 12.43,
         "mfe_pct": 0.0,
         "mae_pct": 0.0,
         "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.641907+00:00",
+        "marked_at": "2026-12-05T04:25:29.247282+00:00",
         "original_counterfactual_pct": 12.43,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
@@ -4473,14 +6033,14 @@
         "broker_fill_price": null,
         "broker_timestamp": null,
         "latest_mark_price": 322.0,
-        "mark_date": "2026-12-03",
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
         "unrealized_return_pct": 2.4,
         "counterfactual_return_pct": null,
         "mfe_pct": 0.0,
         "mae_pct": 0.0,
         "holding_days": 0,
-        "marked_at": "2026-12-04T23:09:36.641922+00:00",
+        "marked_at": "2026-12-05T04:25:29.247289+00:00",
         "original_counterfactual_pct": -0.29,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
@@ -5512,17 +7072,17 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 384.65,
+        "latest_mark_price": 386.2,
         "mark_date": "2026-12-03",
         "realized_return_pct": null,
-        "unrealized_return_pct": 4.29,
+        "unrealized_return_pct": 4.71,
         "counterfactual_return_pct": null,
         "mfe_pct": 5.47,
         "mae_pct": 0.0,
         "holding_days": 1,
-        "marked_at": "2026-12-04T23:09:36.641935+00:00",
+        "marked_at": "2026-12-05T04:25:29.247297+00:00",
         "original_counterfactual_status": "OPEN",
-        "original_counterfactual_pct": 1.16,
+        "original_counterfactual_pct": 1.56,
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
@@ -5773,14 +7333,14 @@
         "broker_fill_price": null,
         "broker_timestamp": null,
         "latest_mark_price": 496.0,
-        "mark_date": "2026-12-03",
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
         "unrealized_return_pct": 2.73,
         "counterfactual_return_pct": null,
         "mfe_pct": 3.77,
         "mae_pct": 0.0,
         "holding_days": 1,
-        "marked_at": "2026-12-04T23:09:36.641945+00:00",
+        "marked_at": "2026-12-05T04:25:29.247303+00:00",
         "original_counterfactual_status": "OPEN",
         "original_counterfactual_pct": -0.35,
         "cro_verdict": "PENDING_FORWARD_BARS"
@@ -5903,14 +7463,14 @@
         "broker_fill_price": null,
         "broker_timestamp": null,
         "latest_mark_price": 157.15,
-        "mark_date": "2026-12-03",
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
         "unrealized_return_pct": 0.0,
         "counterfactual_return_pct": 7.67,
         "mfe_pct": 0.0,
         "mae_pct": 0.0,
         "holding_days": 1,
-        "marked_at": "2026-12-04T23:09:36.641953+00:00",
+        "marked_at": "2026-12-05T04:25:29.247317+00:00",
         "original_counterfactual_status": "OPEN",
         "original_counterfactual_pct": 7.67,
         "cro_verdict": "PENDING_FORWARD_BARS"
@@ -6033,14 +7593,14 @@
         "broker_fill_price": null,
         "broker_timestamp": null,
         "latest_mark_price": 322.0,
-        "mark_date": "2026-12-03",
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
         "unrealized_return_pct": 0.21,
         "counterfactual_return_pct": null,
         "mfe_pct": 1.57,
         "mae_pct": 0.0,
         "holding_days": 1,
-        "marked_at": "2026-12-04T23:09:36.641962+00:00",
+        "marked_at": "2026-12-05T04:25:29.247326+00:00",
         "original_counterfactual_status": "OPEN",
         "original_counterfactual_pct": -1.29,
         "cro_verdict": "PENDING_FORWARD_BARS"
@@ -7062,7 +8622,7 @@
         "mfe_pct": 7.04,
         "mae_pct": 0.0,
         "holding_days": 1,
-        "marked_at": "2026-12-04T23:09:36.641971+00:00",
+        "marked_at": "2026-12-05T04:25:29.247340+00:00",
         "original_counterfactual_status": "OPEN",
         "original_counterfactual_pct": 2.83,
         "cro_verdict": "PENDING_FORWARD_BARS"
@@ -7314,17 +8874,17 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 499.15,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 496.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 1.04,
+        "unrealized_return_pct": 0.4,
         "counterfactual_return_pct": null,
         "mfe_pct": 2.48,
         "mae_pct": -0.8,
-        "holding_days": 1,
-        "marked_at": "2026-12-04T23:09:36.641996+00:00",
+        "holding_days": 2,
+        "marked_at": "2026-12-05T04:25:29.247352+00:00",
         "original_counterfactual_status": "OPEN",
-        "original_counterfactual_pct": -1.99,
+        "original_counterfactual_pct": -2.61,
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
@@ -7444,17 +9004,17 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 161.5,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 157.15,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 11.81,
+        "unrealized_return_pct": 8.8,
         "counterfactual_return_pct": null,
         "mfe_pct": 15.2,
         "mae_pct": 0.0,
-        "holding_days": 1,
-        "marked_at": "2026-12-04T23:09:36.642014+00:00",
+        "holding_days": 2,
+        "marked_at": "2026-12-05T04:25:29.247368+00:00",
         "original_counterfactual_status": "OPEN",
-        "original_counterfactual_pct": 7.9,
+        "original_counterfactual_pct": 4.99,
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
@@ -7573,17 +9133,17 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 1.32,
+        "unrealized_return_pct": -0.02,
         "counterfactual_return_pct": null,
         "mfe_pct": 1.82,
         "mae_pct": -0.2,
-        "holding_days": 1,
-        "marked_at": "2026-12-04T23:09:36.642030+00:00",
+        "holding_days": 2,
+        "marked_at": "2026-12-05T04:25:29.247383+00:00",
         "original_counterfactual_status": "OPEN",
-        "original_counterfactual_pct": -0.2,
+        "original_counterfactual_pct": -1.51,
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
@@ -8609,7 +10169,7 @@
         "mfe_pct": 5.96,
         "mae_pct": 0.0,
         "holding_days": 2,
-        "marked_at": "2026-12-04T23:09:36.642044+00:00",
+        "marked_at": "2026-12-05T04:25:29.247414+00:00",
         "original_counterfactual_status": "OPEN",
         "original_counterfactual_pct": 2.32,
         "cro_verdict": "PENDING_FORWARD_BARS"
@@ -8860,17 +10420,17 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 499.15,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 496.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": -0.27,
+        "unrealized_return_pct": -0.9,
         "counterfactual_return_pct": null,
         "mfe_pct": 3.99,
         "mae_pct": -2.09,
-        "holding_days": 2,
-        "marked_at": "2026-12-04T23:09:36.642060+00:00",
-        "original_counterfactual_status": "OPEN",
-        "original_counterfactual_pct": -3.86,
+        "holding_days": 3,
+        "marked_at": "2026-12-05T04:25:29.247431+00:00",
+        "original_counterfactual_status": "STOP_HIT",
+        "original_counterfactual_pct": -5.94,
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
@@ -8990,17 +10550,17 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 161.5,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 157.15,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 10.78,
+        "unrealized_return_pct": 7.79,
         "counterfactual_return_pct": null,
         "mfe_pct": 14.31,
         "mae_pct": 0.0,
-        "holding_days": 2,
-        "marked_at": "2026-12-04T23:09:36.642076+00:00",
+        "holding_days": 3,
+        "marked_at": "2026-12-05T04:25:29.247450+00:00",
         "original_counterfactual_status": "OPEN",
-        "original_counterfactual_pct": 6.9,
+        "original_counterfactual_pct": 4.02,
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
@@ -9120,17 +10680,17 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 1.8,
+        "unrealized_return_pct": 0.46,
         "counterfactual_return_pct": null,
         "mfe_pct": 2.74,
         "mae_pct": 0.0,
-        "holding_days": 2,
-        "marked_at": "2026-12-04T23:09:36.642090+00:00",
+        "holding_days": 3,
+        "marked_at": "2026-12-05T04:25:29.247466+00:00",
         "original_counterfactual_status": "OPEN",
-        "original_counterfactual_pct": -0.75,
+        "original_counterfactual_pct": -2.05,
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
@@ -9515,7 +11075,7 @@
         "mfe_pct": 8.47,
         "mae_pct": 0.0,
         "holding_days": 4,
-        "marked_at": "2026-12-04T23:09:36.642105+00:00",
+        "marked_at": "2026-12-05T04:25:29.247483+00:00",
         "original_counterfactual_status": "OPEN",
         "original_counterfactual_pct": 3.15,
         "cro_verdict": "PENDING_FORWARD_BARS"
@@ -10656,15 +12216,15 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 2.38,
+        "unrealized_return_pct": 1.03,
         "counterfactual_return_pct": null,
         "mfe_pct": 5.21,
         "mae_pct": -0.32,
-        "holding_days": 4,
-        "marked_at": "2026-12-04T23:09:36.642125+00:00",
+        "holding_days": 5,
+        "marked_at": "2026-12-05T04:25:29.247504+00:00",
         "original_counterfactual_status": "STOP_HIT",
         "original_counterfactual_pct": -1.74,
         "cro_verdict": "PENDING_FORWARD_BARS"
@@ -11054,7 +12614,7 @@
         "mfe_pct": 6.39,
         "mae_pct": -0.12,
         "holding_days": 3,
-        "marked_at": "2026-12-04T23:09:36.642142+00:00",
+        "marked_at": "2026-12-05T04:25:29.247523+00:00",
         "original_counterfactual_pct": 2.21,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
@@ -12216,16 +13776,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 2.45,
+        "unrealized_return_pct": 1.1,
         "counterfactual_return_pct": null,
         "mfe_pct": 4.68,
         "mae_pct": 0.0,
-        "holding_days": 3,
-        "marked_at": "2026-12-04T23:09:36.642160+00:00",
-        "original_counterfactual_pct": 0.91,
+        "holding_days": 4,
+        "marked_at": "2026-12-05T04:25:29.247542+00:00",
+        "original_counterfactual_pct": -0.42,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -12609,7 +14169,7 @@
         "mfe_pct": 4.98,
         "mae_pct": -1.44,
         "holding_days": 5,
-        "marked_at": "2026-12-04T23:09:36.642175+00:00",
+        "marked_at": "2026-12-05T04:25:29.247562+00:00",
         "original_counterfactual_status": "OPEN",
         "original_counterfactual_pct": 9.44,
         "cro_verdict": "NO_INTERVENTION"
@@ -13766,17 +15326,17 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 7.51,
+        "unrealized_return_pct": 6.09,
         "counterfactual_return_pct": null,
         "mfe_pct": 10.49,
         "mae_pct": 0.0,
-        "holding_days": 4,
-        "marked_at": "2026-12-04T23:09:36.642197+00:00",
+        "holding_days": 5,
+        "marked_at": "2026-12-05T04:25:29.247585+00:00",
         "original_counterfactual_status": "OPEN",
-        "original_counterfactual_pct": 4.82,
+        "original_counterfactual_pct": 3.44,
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
@@ -14164,7 +15724,7 @@
         "mfe_pct": 7.12,
         "mae_pct": 0.0,
         "holding_days": 5,
-        "marked_at": "2026-12-04T23:09:36.642216+00:00",
+        "marked_at": "2026-12-05T04:25:29.247606+00:00",
         "original_counterfactual_pct": 2.91,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
@@ -14806,16 +16366,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 6.96,
+        "unrealized_return_pct": 5.55,
         "counterfactual_return_pct": null,
         "mfe_pct": 9.93,
         "mae_pct": 0.0,
-        "holding_days": 4,
-        "marked_at": "2026-12-04T23:09:36.642237+00:00",
-        "original_counterfactual_pct": 4.82,
+        "holding_days": 5,
+        "marked_at": "2026-12-05T04:25:29.247629+00:00",
+        "original_counterfactual_pct": 3.44,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -15204,7 +16764,7 @@
         "mfe_pct": 7.12,
         "mae_pct": 0.0,
         "holding_days": 5,
-        "marked_at": "2026-12-04T23:09:36.642255+00:00",
+        "marked_at": "2026-12-05T04:25:29.247650+00:00",
         "original_counterfactual_pct": 2.91,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
@@ -16366,16 +17926,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 6.96,
+        "unrealized_return_pct": 5.55,
         "counterfactual_return_pct": null,
         "mfe_pct": 9.93,
         "mae_pct": 0.0,
-        "holding_days": 4,
-        "marked_at": "2026-12-04T23:09:36.642275+00:00",
-        "original_counterfactual_pct": 4.82,
+        "holding_days": 5,
+        "marked_at": "2026-12-05T04:25:29.247672+00:00",
+        "original_counterfactual_pct": 3.44,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -16763,7 +18323,7 @@
         "mfe_pct": 7.95,
         "mae_pct": 0.0,
         "holding_days": 4,
-        "marked_at": "2026-12-04T23:09:36.642292+00:00",
+        "marked_at": "2026-12-05T04:25:29.247693+00:00",
         "original_counterfactual_pct": 3.18,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
@@ -17925,16 +19485,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 6.96,
+        "unrealized_return_pct": 5.55,
         "counterfactual_return_pct": null,
         "mfe_pct": 9.93,
         "mae_pct": 0.0,
-        "holding_days": 4,
-        "marked_at": "2026-12-04T23:09:36.642311+00:00",
-        "original_counterfactual_pct": 4.82,
+        "holding_days": 5,
+        "marked_at": "2026-12-05T04:25:29.247713+00:00",
+        "original_counterfactual_pct": 3.44,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -19083,17 +20643,17 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 161.5,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 157.15,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 10.22,
+        "unrealized_return_pct": 7.25,
         "counterfactual_return_pct": null,
         "mfe_pct": 17.15,
         "mae_pct": 0.0,
-        "holding_days": 5,
-        "marked_at": "2026-12-04T23:09:36.642330+00:00",
+        "holding_days": 6,
+        "marked_at": "2026-12-05T04:25:29.247735+00:00",
         "original_counterfactual_status": "OPEN",
-        "original_counterfactual_pct": 6.91,
+        "original_counterfactual_pct": 4.03,
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
@@ -19473,17 +21033,17 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 7.51,
+        "unrealized_return_pct": 6.09,
         "counterfactual_return_pct": null,
         "mfe_pct": 10.49,
         "mae_pct": 0.0,
-        "holding_days": 5,
-        "marked_at": "2026-12-04T23:09:36.642349+00:00",
+        "holding_days": 6,
+        "marked_at": "2026-12-05T04:25:29.247759+00:00",
         "original_counterfactual_status": "OPEN",
-        "original_counterfactual_pct": 4.82,
+        "original_counterfactual_pct": 3.44,
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
@@ -20643,16 +22203,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 161.5,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 157.15,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": -1.77,
+        "unrealized_return_pct": -4.42,
         "counterfactual_return_pct": null,
         "mfe_pct": 4.41,
         "mae_pct": -5.86,
-        "holding_days": 5,
-        "marked_at": "2026-12-04T23:09:36.642370+00:00",
-        "original_counterfactual_pct": -4.71,
+        "holding_days": 6,
+        "marked_at": "2026-12-05T04:25:29.247782+00:00",
+        "original_counterfactual_pct": -7.28,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -20903,16 +22463,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 3.44,
+        "unrealized_return_pct": 2.08,
         "counterfactual_return_pct": null,
         "mfe_pct": 6.31,
         "mae_pct": 0.0,
-        "holding_days": 5,
-        "marked_at": "2026-12-04T23:09:36.642389+00:00",
-        "original_counterfactual_pct": 1.89,
+        "holding_days": 6,
+        "marked_at": "2026-12-05T04:25:29.247807+00:00",
+        "original_counterfactual_pct": 0.55,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -22315,16 +23875,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 4.5,
+        "unrealized_return_pct": 3.13,
         "counterfactual_return_pct": null,
         "mfe_pct": 7.4,
         "mae_pct": 0.0,
-        "holding_days": 5,
-        "marked_at": "2026-12-04T23:09:36.642410+00:00",
-        "original_counterfactual_pct": 1.89,
+        "holding_days": 6,
+        "marked_at": "2026-12-05T04:25:29.247831+00:00",
+        "original_counterfactual_pct": 0.55,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -23875,17 +25435,17 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 4.5,
+        "unrealized_return_pct": 3.13,
         "counterfactual_return_pct": null,
         "mfe_pct": 7.4,
         "mae_pct": 0.0,
-        "holding_days": 6,
-        "marked_at": "2026-12-04T23:09:36.642429+00:00",
+        "holding_days": 7,
+        "marked_at": "2026-12-05T04:25:29.247856+00:00",
         "original_counterfactual_status": "OPEN",
-        "original_counterfactual_pct": 1.89,
+        "original_counterfactual_pct": 0.55,
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
@@ -25260,16 +26820,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 5.41,
+        "unrealized_return_pct": 4.02,
         "counterfactual_return_pct": null,
         "mfe_pct": 8.33,
         "mae_pct": 0.0,
-        "holding_days": 6,
-        "marked_at": "2026-12-04T23:09:36.642451+00:00",
-        "original_counterfactual_pct": 5.41,
+        "holding_days": 7,
+        "marked_at": "2026-12-05T04:25:29.247882+00:00",
+        "original_counterfactual_pct": 4.02,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "NO_INTERVENTION"
       }
@@ -26799,16 +28359,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
         "unrealized_return_pct": 0.0,
-        "counterfactual_return_pct": 5.41,
+        "counterfactual_return_pct": 4.02,
         "mfe_pct": 0.0,
         "mae_pct": 0.0,
-        "holding_days": 6,
-        "marked_at": "2026-12-04T23:09:36.642474+00:00",
-        "original_counterfactual_pct": 5.41,
+        "holding_days": 7,
+        "marked_at": "2026-12-05T04:25:29.247909+00:00",
+        "original_counterfactual_pct": 4.02,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -28359,16 +29919,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 7.56,
+        "unrealized_return_pct": 6.14,
         "counterfactual_return_pct": null,
         "mfe_pct": 10.55,
         "mae_pct": 0.0,
-        "holding_days": 6,
-        "marked_at": "2026-12-04T23:09:36.642489+00:00",
-        "original_counterfactual_pct": 5.41,
+        "holding_days": 7,
+        "marked_at": "2026-12-05T04:25:29.247927+00:00",
+        "original_counterfactual_pct": 4.02,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -33645,16 +35205,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 3.8,
+        "unrealized_return_pct": 2.43,
         "counterfactual_return_pct": null,
         "mfe_pct": 6.68,
         "mae_pct": 0.0,
-        "holding_days": 6,
-        "marked_at": "2026-12-04T23:09:36.642515+00:00",
-        "original_counterfactual_pct": 2.24,
+        "holding_days": 7,
+        "marked_at": "2026-12-05T04:25:29.247958+00:00",
+        "original_counterfactual_pct": 0.89,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -34751,17 +36311,17 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 7.91,
+        "unrealized_return_pct": 6.49,
         "counterfactual_return_pct": null,
         "mfe_pct": 10.9,
         "mae_pct": 0.0,
-        "holding_days": 7,
-        "marked_at": "2026-12-04T23:09:36.642538+00:00",
+        "holding_days": 8,
+        "marked_at": "2026-12-05T04:25:29.247985+00:00",
         "original_counterfactual_status": "OPEN",
-        "original_counterfactual_pct": 6.29,
+        "original_counterfactual_pct": 4.89,
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
@@ -36234,16 +37794,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 6.29,
+        "unrealized_return_pct": 4.89,
         "counterfactual_return_pct": null,
         "mfe_pct": 9.23,
         "mae_pct": 0.0,
-        "holding_days": 7,
-        "marked_at": "2026-12-04T23:09:36.642578+00:00",
-        "original_counterfactual_pct": 6.29,
+        "holding_days": 8,
+        "marked_at": "2026-12-05T04:25:29.248013+00:00",
+        "original_counterfactual_pct": 4.89,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -37462,16 +39022,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 9.29,
+        "unrealized_return_pct": 7.85,
         "counterfactual_return_pct": null,
         "mfe_pct": 12.32,
         "mae_pct": 0.0,
-        "holding_days": 7,
-        "marked_at": "2026-12-04T23:09:36.642602+00:00",
-        "original_counterfactual_pct": 6.29,
+        "holding_days": 8,
+        "marked_at": "2026-12-05T04:25:29.248040+00:00",
+        "original_counterfactual_pct": 4.89,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -38950,16 +40510,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 7.91,
+        "unrealized_return_pct": 6.49,
         "counterfactual_return_pct": null,
         "mfe_pct": 10.9,
         "mae_pct": 0.0,
-        "holding_days": 7,
-        "marked_at": "2026-12-04T23:09:36.642625+00:00",
-        "original_counterfactual_pct": 6.29,
+        "holding_days": 8,
+        "marked_at": "2026-12-05T04:25:29.248069+00:00",
+        "original_counterfactual_pct": 4.89,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -40314,16 +41874,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 9.01,
+        "unrealized_return_pct": 7.58,
         "counterfactual_return_pct": null,
         "mfe_pct": 12.04,
         "mae_pct": 0.0,
-        "holding_days": 7,
-        "marked_at": "2026-12-04T23:09:36.642651+00:00",
-        "original_counterfactual_pct": 6.29,
+        "holding_days": 8,
+        "marked_at": "2026-12-05T04:25:29.248097+00:00",
+        "original_counterfactual_pct": 4.89,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -41799,16 +43359,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 9.01,
+        "unrealized_return_pct": 7.58,
         "counterfactual_return_pct": null,
         "mfe_pct": 12.04,
         "mae_pct": 0.0,
-        "holding_days": 7,
-        "marked_at": "2026-12-04T23:09:36.642675+00:00",
-        "original_counterfactual_pct": 6.29,
+        "holding_days": 8,
+        "marked_at": "2026-12-05T04:25:29.248125+00:00",
+        "original_counterfactual_pct": 4.89,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -43287,17 +44847,17 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 3.91,
+        "unrealized_return_pct": 2.54,
         "counterfactual_return_pct": null,
         "mfe_pct": 6.79,
         "mae_pct": -0.17,
-        "holding_days": 8,
-        "marked_at": "2026-12-04T23:09:36.642699+00:00",
+        "holding_days": 9,
+        "marked_at": "2026-12-05T04:25:29.248153+00:00",
         "original_counterfactual_status": "OPEN",
-        "original_counterfactual_pct": 2.35,
+        "original_counterfactual_pct": 1.0,
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
     },
@@ -44648,16 +46208,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 3.04,
+        "unrealized_return_pct": 1.68,
         "counterfactual_return_pct": null,
         "mfe_pct": 5.9,
         "mae_pct": -1.0,
-        "holding_days": 8,
-        "marked_at": "2026-12-04T23:09:36.642724+00:00",
-        "original_counterfactual_pct": 1.49,
+        "holding_days": 9,
+        "marked_at": "2026-12-05T04:25:29.248185+00:00",
+        "original_counterfactual_pct": 0.16,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -46012,16 +47572,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 3.56,
+        "unrealized_return_pct": 2.2,
         "counterfactual_return_pct": null,
         "mfe_pct": 6.44,
         "mae_pct": -0.5,
-        "holding_days": 8,
-        "marked_at": "2026-12-04T23:09:36.642750+00:00",
-        "original_counterfactual_pct": 1.49,
+        "holding_days": 9,
+        "marked_at": "2026-12-05T04:25:29.248217+00:00",
+        "original_counterfactual_pct": 0.16,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -47460,16 +49020,16 @@
         "order_id": null,
         "broker_fill_price": null,
         "broker_timestamp": null,
-        "latest_mark_price": 326.3,
-        "mark_date": "2026-12-03",
+        "latest_mark_price": 322.0,
+        "mark_date": "2026-12-04",
         "realized_return_pct": null,
-        "unrealized_return_pct": 3.56,
+        "unrealized_return_pct": 2.2,
         "counterfactual_return_pct": null,
         "mfe_pct": 6.44,
         "mae_pct": -0.5,
-        "holding_days": 8,
-        "marked_at": "2026-12-04T23:09:36.642776+00:00",
-        "original_counterfactual_pct": 1.49,
+        "holding_days": 9,
+        "marked_at": "2026-12-05T04:25:29.248249+00:00",
+        "original_counterfactual_pct": 0.16,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
@@ -61249,1488 +62809,6 @@
         "holding_days": 4,
         "marked_at": "2026-11-25T09:48:01.553610+00:00",
         "original_counterfactual_pct": 4.24,
-        "original_counterfactual_status": "OPEN",
-        "cro_verdict": "PENDING_FORWARD_BARS"
-      }
-    },
-    {
-      "audit_id": "fnv2-aud-20261118-ICICIBANK-eab5704e",
-      "signature": "eab5704ea3f07e2c",
-      "symbol": "ICICIBANK",
-      "name": "ICICI Bank Limited",
-      "currency": "INR",
-      "created_at": "2026-11-19T09:23:54.543199+00:00",
-      "last_seen_at": "2026-11-19T09:23:54.543199+00:00",
-      "market_date": "2026-11-18",
-      "market_timestamp": "2026-11-19T09:22:26+00:00",
-      "retrieval_timestamp": "2026-11-19T09:23:19.215776+00:00",
-      "versions": {
-        "platform_version": "Finsistant-V2.3-Audit",
-        "scoring_model": "StockSight-V2.1",
-        "quant_model": "PolyReg2-RSI14-MACD-v2",
-        "moreshwar_model": "Moreshwar-Dynamic-V2",
-        "orchestrator_model": "AgentRunner-3Bot-v2",
-        "critic_model": "gemini-2.5-flash"
-      },
-      "scores": {
-        "fundamental_total": 85,
-        "business": 40,
-        "moat": 15,
-        "management": 10,
-        "risk": 20,
-        "porters_total": 85,
-        "technical_score": 94.0,
-        "composite_score": 85.0
-      },
-      "agent_assessments": {
-        "TechBot_1": {
-          "role": "TechnicalAnalyst",
-          "signal": "BULLISH",
-          "confidence_pct": 94.0,
-          "summary": "Spot 1,603.90 vs 20D SMA 1,477.81 (Upward Curve, 30D Reg Target 1,920.55). RSI(14)=88.14, MACD=+62.17 vs Sig=+49.17."
-        },
-        "FundBot_1": {
-          "role": "FundamentalAnalyst",
-          "signal": "BULLISH",
-          "confidence_pct": 85.0,
-          "summary": "Fundamental 85/100 (Bus 40/40, Moat 15/20, Mgmt 10/20, Risk 20/20) \u00b7 Porter's 5 Forces 85/100 [BANKING]. Balanced valuation at P/E 19.7x. High capital efficiency (ROE 16.5%, ROCE 12.2%) underscores durable moat. Strong top-line expansion (15.8% YoY) & profit growth (22.1% YoY)."
-        },
-        "ExecBot_1": {
-          "role": "ExecutionAgent",
-          "signal": "RECALIBRATED",
-          "confidence_pct": 74.1,
-          "summary": "CRO Recalibrated: LIMIT PULLBACK (74.1% conviction). Sized 10 shares (INR 15,638.00) | Entry 1,563.80 \u00b7 TP 1,683.48 / SL 1,544.60 (R:R 1:6.23)."
-        }
-      },
-      "market_snapshot": {
-        "spot_price": 1603.9,
-        "change_pct": 0.16,
-        "rsi_14": 88.14,
-        "sma_20": 1477.81,
-        "projected_30d_target": 1920.55,
-        "regression_curve": "Upward Curve",
-        "data_source": "Official NSE MCP (cm-market + bhavcopy) + Yahoo Fundamentals"
-      },
-      "original_decision": {
-        "action": "BUY NOW",
-        "entry": 1603.9,
-        "target": 1739.9,
-        "stop_loss": 1579.9,
-        "rr_ratio": 5.67,
-        "qty": 13,
-        "conviction": 89.1
-      },
-      "critical_review": {
-        "status": "live",
-        "stance": "CAUTIOUS ACCUMULATE",
-        "risk_rating": "MEDIUM",
-        "bull_case": "ICICIBANK exhibits strong fundamental scores (85/100), robust growth (Sales 15.8%, Profit 22.1%), and a high conviction (89.1%) from ExecBot_1, supported by an upward polynomial regression curve.",
-        "objections_raised": "The RSI(14) at 88.14 indicates extreme overbought conditions, significantly above the 20D SMA, suggesting a high probability of a near-term pullback. The suggested entry is too close to the spot price, offering insufficient buffer against immediate corrections.",
-        "rationale": "While the long-term outlook is positive, the current technical overextension necessitates a more prudent entry strategy. We will recalibrate to target a deeper pullback entry, tighten the stop-loss to manage immediate downside, and apply a haircut to the target to account for potential short-term volatility, reducing the position size accordingly.",
-        "model": "gemini-2.5-flash",
-        "generated_at": "2026-11-19T09:23:35.845944+00:00"
-      },
-      "final_decision": {
-        "action": "LIMIT PULLBACK",
-        "entry": 1563.8,
-        "target": 1683.48,
-        "stop_loss": 1544.6,
-        "rr_ratio": 6.23,
-        "qty": 10,
-        "conviction": 74.1,
-        "status": "PENDING",
-        "spot_vs_entry_pct": -2.5
-      },
-      "recalibration_deltas": {
-        "applied": true,
-        "entry_delta_pct": -2.5,
-        "target_delta_pct": -3.24,
-        "stop_delta_pct": -2.23,
-        "qty_delta": -3,
-        "conviction_delta": -15.0,
-        "reasons": [
-          "Applied 2.5% pullback discount to avoid chasing extended spot.",
-          "Tightened stop-loss distance by 20.0% to constrain downside MAE.",
-          "Trimmed target upside by 12.0% for conservative R:R alignment.",
-          "Adjusted position size multiplier to 0.75x based on conviction & risk.",
-          "Objection: The RSI(14) at 88.14 indicates extreme overbought conditions, significantly above the 20D SMA, suggesting a high probability of a near-term pullback. The suggested entry is too close to the spot price, offering insufficient buffer against immediate corrections."
-        ],
-        "summary": "Applied CRO Calibration (ICICIBANK): BUY NOW -> LIMIT PULLBACK | Entry \u20b91603.9 -> \u20b91563.8 | TP \u20b91739.9 -> \u20b91683.48 | SL \u20b91579.9 -> \u20b91544.6 (R:R 1:5.67 -> 1:6.23) | Qty 13 -> 10 sh (0.75x) | Conviction 89.1% -> 74.1%."
-      },
-      "outcome": {
-        "status": "OPEN",
-        "broker_executed": false,
-        "order_id": null,
-        "broker_fill_price": null,
-        "broker_timestamp": null,
-        "latest_mark_price": 1640.0,
-        "mark_date": "2026-11-25",
-        "realized_return_pct": null,
-        "unrealized_return_pct": 4.87,
-        "counterfactual_return_pct": null,
-        "mfe_pct": 5.51,
-        "mae_pct": 0.0,
-        "holding_days": 4,
-        "marked_at": "2026-11-25T12:42:46.062535+00:00",
-        "original_counterfactual_pct": 2.25,
-        "original_counterfactual_status": "OPEN",
-        "cro_verdict": "PENDING_FORWARD_BARS"
-      }
-    },
-    {
-      "audit_id": "fnv2-aud-20261118-HDFCBANK-ede7e42e",
-      "signature": "ede7e42e1542bdf2",
-      "symbol": "HDFCBANK",
-      "name": "HDFC Bank Limited",
-      "currency": "INR",
-      "created_at": "2026-11-19T09:23:54.543173+00:00",
-      "last_seen_at": "2026-11-19T09:23:54.543173+00:00",
-      "market_date": "2026-11-18",
-      "market_timestamp": "2026-11-19T09:22:26+00:00",
-      "retrieval_timestamp": "2026-11-19T09:23:17.031912+00:00",
-      "versions": {
-        "platform_version": "Finsistant-V2.3-Audit",
-        "scoring_model": "StockSight-V2.1",
-        "quant_model": "PolyReg2-RSI14-MACD-v2",
-        "moreshwar_model": "Moreshwar-Dynamic-V2",
-        "orchestrator_model": "AgentRunner-3Bot-v2",
-        "critic_model": "gemini-2.5-flash"
-      },
-      "scores": {
-        "fundamental_total": 70,
-        "business": 35,
-        "moat": 5,
-        "management": 10,
-        "risk": 20,
-        "porters_total": 75,
-        "technical_score": 94.0,
-        "composite_score": 72.5
-      },
-      "agent_assessments": {
-        "TechBot_1": {
-          "role": "TechnicalAnalyst",
-          "signal": "BULLISH",
-          "confidence_pct": 94.0,
-          "summary": "Spot 820.80 vs 20D SMA 744.73 (Upward Curve, 30D Reg Target 962.24). RSI(14)=88.35, MACD=+28.45 vs Sig=+19.93."
-        },
-        "FundBot_1": {
-          "role": "FundamentalAnalyst",
-          "signal": "BULLISH",
-          "confidence_pct": 72.5,
-          "summary": "Fundamental 70/100 (Bus 35/40, Moat 5/20, Mgmt 10/20, Risk 20/20) \u00b7 Porter's 5 Forces 75/100 [BANKING]. Attractive valuation at P/E 17.9x with value margin of safety. Strong top-line expansion (80.8% YoY) & profit growth (21.3% YoY)."
-        },
-        "ExecBot_1": {
-          "role": "ExecutionAgent",
-          "signal": "RECALIBRATED",
-          "confidence_pct": 67.2,
-          "summary": "CRO Recalibrated: LIMIT PULLBACK (67.2% conviction). Sized 13 shares (INR 10,296.91) | Entry 792.07 \u00b7 TP 853.70 / SL 770.07 (R:R 1:2.8)."
-        }
-      },
-      "market_snapshot": {
-        "spot_price": 820.8,
-        "change_pct": 1.53,
-        "rsi_14": 88.35,
-        "sma_20": 744.73,
-        "projected_30d_target": 962.24,
-        "regression_curve": "Upward Curve",
-        "data_source": "Official NSE MCP (cm-market + bhavcopy) + Yahoo Fundamentals"
-      },
-      "original_decision": {
-        "action": "BUY NOW",
-        "entry": 820.8,
-        "target": 893.3,
-        "stop_loss": 793.3,
-        "rr_ratio": 2.64,
-        "qty": 26,
-        "conviction": 82.2
-      },
-      "critical_review": {
-        "status": "live",
-        "stance": "WAIT FOR PULLBACK",
-        "risk_rating": "HIGH",
-        "bull_case": "HDFCBANK exhibits strong fundamental scores (70/100, Business 35/40, Risk/Stability 20/20) with robust sales growth (80.8%) and a low Beta (0.39), indicating resilience and growth potential.",
-        "objections_raised": "The RSI(14) at 88.35 signals extreme overextension, far above the 20D SMA of \u20b9744.73, suggesting an imminent pullback. The Moreshwar Entry of \u20b9802.92 is too close to the current spot price of \u20b9820.80 for a high RSI, and the Moat score of 5/20 is concerning.",
-        "rationale": "Given the severely overbought RSI of 88.35 and the significant premium to the 20D SMA, a direct 'BUY NOW' is highly risky. We will recalibrate to 'LIMIT PULLBACK' with a deeper entry discount to mitigate overextension risk, tighten the stop-loss, and apply a target haircut due to the weak Moat score, reducing the position size.",
-        "model": "gemini-2.5-flash",
-        "generated_at": "2026-11-19T09:23:33.446035+00:00"
-      },
-      "final_decision": {
-        "action": "LIMIT PULLBACK",
-        "entry": 792.07,
-        "target": 853.7,
-        "stop_loss": 770.07,
-        "rr_ratio": 2.8,
-        "qty": 13,
-        "conviction": 67.2,
-        "status": "PENDING",
-        "spot_vs_entry_pct": -3.5
-      },
-      "recalibration_deltas": {
-        "applied": true,
-        "entry_delta_pct": -3.5,
-        "target_delta_pct": -4.43,
-        "stop_delta_pct": -2.93,
-        "qty_delta": -13,
-        "conviction_delta": -15.0,
-        "reasons": [
-          "Applied 3.5% pullback discount to avoid chasing extended spot.",
-          "Tightened stop-loss distance by 20.0% to constrain downside MAE.",
-          "Trimmed target upside by 15.0% for conservative R:R alignment.",
-          "Adjusted position size multiplier to 0.50x based on conviction & risk.",
-          "Objection: The RSI(14) at 88.35 signals extreme overextension, far above the 20D SMA of \u20b9744.73, suggesting an imminent pullback. The Moreshwar Entry of \u20b9802.92 is too close to the current spot price of \u20b9820.80 for a high RSI, and the Moat score of 5/20 is concerning."
-        ],
-        "summary": "Applied CRO Calibration (HDFCBANK): BUY NOW -> LIMIT PULLBACK | Entry \u20b9820.8 -> \u20b9792.07 | TP \u20b9893.3 -> \u20b9853.7 | SL \u20b9793.3 -> \u20b9770.07 (R:R 1:2.64 -> 1:2.8) | Qty 26 -> 13 sh (0.50x) | Conviction 82.2% -> 67.2%."
-      },
-      "outcome": {
-        "status": "TARGET_HIT",
-        "broker_executed": false,
-        "order_id": null,
-        "broker_fill_price": null,
-        "broker_timestamp": null,
-        "latest_mark_price": 817.8,
-        "mark_date": "2026-11-23",
-        "realized_return_pct": 7.43,
-        "unrealized_return_pct": 6.81,
-        "counterfactual_return_pct": null,
-        "mfe_pct": 8.54,
-        "mae_pct": 0.0,
-        "holding_days": 3,
-        "marked_at": "2026-11-25T09:48:01.553646+00:00",
-        "original_counterfactual_pct": 2.89,
-        "original_counterfactual_status": "OPEN",
-        "cro_verdict": "PENDING_FORWARD_BARS"
-      }
-    },
-    {
-      "audit_id": "fnv2-aud-20261118-TCS-4bd10a52",
-      "signature": "4bd10a52e16caf6a",
-      "symbol": "TCS",
-      "name": "Tata Consultancy Services Limited",
-      "currency": "INR",
-      "created_at": "2026-11-19T09:23:54.543147+00:00",
-      "last_seen_at": "2026-11-19T09:23:54.543147+00:00",
-      "market_date": "2026-11-18",
-      "market_timestamp": "2026-11-19T09:22:26+00:00",
-      "retrieval_timestamp": "2026-11-19T09:23:14.763079+00:00",
-      "versions": {
-        "platform_version": "Finsistant-V2.3-Audit",
-        "scoring_model": "StockSight-V2.1",
-        "quant_model": "PolyReg2-RSI14-MACD-v2",
-        "moreshwar_model": "Moreshwar-Dynamic-V2",
-        "orchestrator_model": "AgentRunner-3Bot-v2",
-        "critic_model": "gemini-2.5-flash"
-      },
-      "scores": {
-        "fundamental_total": 55,
-        "business": 30,
-        "moat": 15,
-        "management": 10,
-        "risk": 0,
-        "porters_total": 70,
-        "technical_score": 52.0,
-        "composite_score": 62.5
-      },
-      "agent_assessments": {
-        "TechBot_1": {
-          "role": "TechnicalAnalyst",
-          "signal": "NEUTRAL",
-          "confidence_pct": 52.0,
-          "summary": "Spot 2,340.10 vs 20D SMA 2,472.89 (Downward Curve, 30D Reg Target 2,610.31). RSI(14)=36.3, MACD=+29.26 vs Sig=+52.95."
-        },
-        "FundBot_1": {
-          "role": "FundamentalAnalyst",
-          "signal": "NEUTRAL",
-          "confidence_pct": 62.5,
-          "summary": "Fundamental 55/100 (Bus 30/40, Moat 15/20, Mgmt 10/20, Risk 0/20) \u00b7 Porter's 5 Forces 70/100 [IT]. Attractive valuation at P/E 16.4x with value margin of safety. High capital efficiency (ROE 45.6%, ROCE 39.0%) underscores durable moat."
-        },
-        "ExecBot_1": {
-          "role": "ExecutionAgent",
-          "signal": "RECALIBRATED",
-          "confidence_pct": 47.8,
-          "summary": "CRO Recalibrated: CAUTIOUS ACCUMULATE (47.8% conviction). Sized 7 shares (INR 16,135.00) | Entry 2,305.00 \u00b7 TP 2,436.62 / SL 2,226.03 (R:R 1:1.67)."
-        }
-      },
-      "market_snapshot": {
-        "spot_price": 2340.1,
-        "change_pct": -1.7,
-        "rsi_14": 36.3,
-        "sma_20": 2472.89,
-        "projected_30d_target": 2610.31,
-        "regression_curve": "Downward Curve",
-        "data_source": "Official NSE MCP (cm-market + bhavcopy) + Yahoo Fundamentals"
-      },
-      "original_decision": {
-        "action": "SIP ONLY",
-        "entry": 2340.1,
-        "target": 2486.35,
-        "stop_loss": 2252.35,
-        "rr_ratio": 1.67,
-        "qty": 9,
-        "conviction": 57.8
-      },
-      "critical_review": {
-        "status": "live",
-        "stance": "CAUTIOUS ACCUMULATE",
-        "risk_rating": "MEDIUM",
-        "bull_case": "TCS exhibits strong profitability with ROE 45.57% and ROCE 39.04%, coupled with robust sales (11.2%) and profit growth (15.0%), indicating a solid underlying business despite current price action.",
-        "objections_raised": "The Degree-2 Polynomial Regression shows a downward curve, conflicting with the 'SIP ONLY (Strong)' verdict and 30D Quant Target of \u20b92610.31. The 'Micro Cap Risk' explanation for a large-cap like TCS is a red flag, and the overall Fundamental Score of 55/100, particularly 0/20 for Risk/Stability, suggests underlying weaknesses.",
-        "rationale": "Given the downward regression curve and 'Micro Cap Risk' misclassification, the suggested entry at \u20b92283.06 is too aggressive. We will recalibrate for a deeper pullback entry, tighten the stop-loss due to the conflicting technical signals, and apply a target haircut to reflect the downward curve, resulting in a cautious accumulation strategy with reduced sizing.",
-        "model": "gemini-2.5-flash",
-        "generated_at": "2026-11-19T09:23:33.445762+00:00"
-      },
-      "final_decision": {
-        "action": "CAUTIOUS ACCUMULATE",
-        "entry": 2305.0,
-        "target": 2436.62,
-        "stop_loss": 2226.03,
-        "rr_ratio": 1.67,
-        "qty": 7,
-        "conviction": 47.8,
-        "status": "PENDING",
-        "spot_vs_entry_pct": -1.5
-      },
-      "recalibration_deltas": {
-        "applied": true,
-        "entry_delta_pct": -1.5,
-        "target_delta_pct": -2.0,
-        "stop_delta_pct": -1.17,
-        "qty_delta": -2,
-        "conviction_delta": -10.0,
-        "reasons": [
-          "Applied 1.5% pullback discount to avoid chasing extended spot.",
-          "Tightened stop-loss distance by 10.0% to constrain downside MAE.",
-          "Trimmed target upside by 10.0% for conservative R:R alignment.",
-          "Adjusted position size multiplier to 0.75x based on conviction & risk.",
-          "Objection: The Degree-2 Polynomial Regression shows a downward curve, conflicting with the 'SIP ONLY (Strong)' verdict and 30D Quant Target of \u20b92610.31. The 'Micro Cap Risk' explanation for a large-cap like TCS is a red flag, and the overall Fundamental Score of 55/100, particularly 0/20 for Risk/Stability, suggests underlying weaknesses."
-        ],
-        "summary": "Applied CRO Calibration (TCS): SIP ONLY -> CAUTIOUS ACCUMULATE | Entry \u20b92340.1 -> \u20b92305.0 | TP \u20b92486.35 -> \u20b92436.62 | SL \u20b92252.35 -> \u20b92226.03 (R:R 1:1.67 -> 1:1.67) | Qty 9 -> 7 sh (0.75x) | Conviction 57.8% -> 47.8%."
-      },
-      "outcome": {
-        "status": "TARGET_HIT",
-        "broker_executed": false,
-        "order_id": null,
-        "broker_fill_price": null,
-        "broker_timestamp": null,
-        "latest_mark_price": 2460.0,
-        "mark_date": "2026-11-23",
-        "realized_return_pct": 5.36,
-        "unrealized_return_pct": 3.09,
-        "counterfactual_return_pct": null,
-        "mfe_pct": 8.54,
-        "mae_pct": 0.0,
-        "holding_days": 3,
-        "marked_at": "2026-11-25T09:48:01.553663+00:00",
-        "original_counterfactual_pct": 5.9,
-        "original_counterfactual_status": "TARGET_HIT",
-        "cro_verdict": "UNNECESSARY_DOWNGRADE"
-      }
-    },
-    {
-      "audit_id": "fnv2-aud-20261118-RELIANCE-a1b3f112",
-      "signature": "a1b3f112fcfdbcaa",
-      "symbol": "RELIANCE",
-      "name": "Reliance Industries Limited",
-      "currency": "INR",
-      "created_at": "2026-11-19T09:23:54.543083+00:00",
-      "last_seen_at": "2026-11-19T09:23:54.543083+00:00",
-      "market_date": "2026-11-18",
-      "market_timestamp": "2026-11-19T09:21:25+00:00",
-      "retrieval_timestamp": "2026-11-19T09:23:11.794597+00:00",
-      "versions": {
-        "platform_version": "Finsistant-V2.3-Audit",
-        "scoring_model": "StockSight-V2.1",
-        "quant_model": "PolyReg2-RSI14-MACD-v2",
-        "moreshwar_model": "Moreshwar-Dynamic-V2",
-        "orchestrator_model": "AgentRunner-3Bot-v2",
-        "critic_model": "gemini-2.5-flash"
-      },
-      "scores": {
-        "fundamental_total": 47,
-        "business": 32,
-        "moat": 5,
-        "management": 10,
-        "risk": 0,
-        "porters_total": 60,
-        "technical_score": 94.0,
-        "composite_score": 53.5
-      },
-      "agent_assessments": {
-        "TechBot_1": {
-          "role": "TechnicalAnalyst",
-          "signal": "BULLISH",
-          "confidence_pct": 94.0,
-          "summary": "Spot 1,375.00 vs 20D SMA 1,271.91 (Upward Curve, 30D Reg Target 1,642.64). RSI(14)=95.0, MACD=+40.17 vs Sig=+30.08."
-        },
-        "FundBot_1": {
-          "role": "FundamentalAnalyst",
-          "signal": "NEUTRAL",
-          "confidence_pct": 53.5,
-          "summary": "Fundamental 47/100 (Bus 32/40, Moat 5/20, Mgmt 10/20, Risk 0/20) \u00b7 Porter's 5 Forces 60/100 [POWER]. Balanced valuation at P/E 22.7x. Strong top-line expansion (29.8% YoY) & profit growth (40.7% YoY)."
-        },
-        "ExecBot_1": {
-          "role": "ExecutionAgent",
-          "signal": "RECALIBRATED",
-          "confidence_pct": 51.7,
-          "summary": "CRO Recalibrated: LIMIT PULLBACK (51.7% conviction). Sized 8 shares (INR 10,670.00) | Entry 1,333.75 \u00b7 TP 1,396.51 / SL 1,282.41 (R:R 1:1.22)."
-        }
-      },
-      "market_snapshot": {
-        "spot_price": 1375.0,
-        "change_pct": 0.88,
-        "rsi_14": 95.0,
-        "sma_20": 1271.91,
-        "projected_30d_target": 1642.64,
-        "regression_curve": "Upward Curve",
-        "data_source": "Official NSE MCP (cm-market + bhavcopy) + Yahoo Fundamentals"
-      },
-      "original_decision": {
-        "action": "SIP ONLY",
-        "entry": 1375.0,
-        "target": 1448.83,
-        "stop_loss": 1310.83,
-        "rr_ratio": 1.15,
-        "qty": 16,
-        "conviction": 71.7
-      },
-      "critical_review": {
-        "status": "live",
-        "stance": "WAIT FOR PULLBACK",
-        "risk_rating": "HIGH",
-        "bull_case": "The 30D Quant Target of \u20b91642.64 and a strong MACD crossover (40.171 vs Signal 30.084) suggest potential for continued upward momentum, supported by robust sales growth of 29.8% and profit growth of 40.7%.",
-        "objections_raised": "The RSI at 95.0 indicates extreme overextension, making the current spot price highly susceptible to a sharp pullback. A Total Fundamental Score of 47/100, especially with 0/20 for Risk/Stability and 'Low Margin & Micro Cap Risk' despite being a large-cap, raises significant red flags, compounded by a tight R:R of 1:1.15.",
-        "rationale": "Given the extreme overbought RSI and weak fundamental risk score, a direct BUY at the current spot price is imprudent. We will recalibrate to a 'LIMIT PULLBACK' strategy, seeking a discounted entry closer to support, while tightening the stop-loss and applying a haircut to the target to reflect the elevated risk and weak moat. The suggested quantity will be significantly reduced.",
-        "model": "gemini-2.5-flash",
-        "generated_at": "2026-11-19T09:23:30.802138+00:00"
-      },
-      "final_decision": {
-        "action": "LIMIT PULLBACK",
-        "entry": 1333.75,
-        "target": 1396.51,
-        "stop_loss": 1282.41,
-        "rr_ratio": 1.22,
-        "qty": 8,
-        "conviction": 51.7,
-        "status": "PENDING",
-        "spot_vs_entry_pct": -3.0
-      },
-      "recalibration_deltas": {
-        "applied": true,
-        "entry_delta_pct": -3.0,
-        "target_delta_pct": -3.61,
-        "stop_delta_pct": -2.17,
-        "qty_delta": -8,
-        "conviction_delta": -20.0,
-        "reasons": [
-          "Applied 3.0% pullback discount to avoid chasing extended spot.",
-          "Tightened stop-loss distance by 20.0% to constrain downside MAE.",
-          "Trimmed target upside by 15.0% for conservative R:R alignment.",
-          "Adjusted position size multiplier to 0.50x based on conviction & risk.",
-          "Objection: The RSI at 95.0 indicates extreme overextension, making the current spot price highly susceptible to a sharp pullback. A Total Fundamental Score of 47/100, especially with 0/20 for Risk/Stability and 'Low Margin & Micro Cap Risk' despite being a large-cap, raises significant red flags, compounded by a tight R:R of 1:1.15."
-        ],
-        "summary": "Applied CRO Calibration (RELIANCE): SIP ONLY -> LIMIT PULLBACK | Entry \u20b91375.0 -> \u20b91333.75 | TP \u20b91448.83 -> \u20b91396.51 | SL \u20b91310.83 -> \u20b91282.41 (R:R 1:1.15 -> 1:1.22) | Qty 16 -> 8 sh (0.50x) | Conviction 71.7% -> 51.7%."
-      },
-      "outcome": {
-        "status": "OPEN",
-        "broker_executed": false,
-        "order_id": null,
-        "broker_fill_price": null,
-        "broker_timestamp": null,
-        "latest_mark_price": 1373.9,
-        "mark_date": "2026-11-25",
-        "realized_return_pct": null,
-        "unrealized_return_pct": 3.01,
-        "counterfactual_return_pct": null,
-        "mfe_pct": 4.53,
-        "mae_pct": 0.0,
-        "holding_days": 4,
-        "marked_at": "2026-11-25T12:42:46.062549+00:00",
-        "original_counterfactual_pct": -0.08,
-        "original_counterfactual_status": "OPEN",
-        "cro_verdict": "PENDING_FORWARD_BARS"
-      }
-    },
-    {
-      "audit_id": "fnv2-aud-20261119-SBIN-821c6001",
-      "signature": "821c60014264f6bf",
-      "symbol": "SBIN",
-      "name": "State Bank of India",
-      "currency": "INR",
-      "created_at": "2026-11-19T09:04:11.606958+00:00",
-      "last_seen_at": "2026-11-19T09:04:11.606958+00:00",
-      "market_date": "2026-11-19",
-      "market_timestamp": "2026-11-19T10:00:00+00:00",
-      "retrieval_timestamp": "2026-11-19T07:50:26.709810+00:00",
-      "versions": {
-        "platform_version": "Finsistant-V2.3-Audit",
-        "scoring_model": "StockSight-V2.1",
-        "quant_model": "PolyReg2-RSI14-MACD-v2",
-        "moreshwar_model": "Moreshwar-Dynamic-V2",
-        "orchestrator_model": "AgentRunner-3Bot-v2",
-        "critic_model": "gemini-2.5-flash"
-      },
-      "scores": {
-        "fundamental_total": 90,
-        "business": 25,
-        "moat": 15,
-        "management": 20,
-        "risk": 20,
-        "porters_total": 70,
-        "technical_score": 94.0,
-        "composite_score": 80.0
-      },
-      "agent_assessments": {
-        "TechBot_1": {
-          "role": "TechnicalAnalyst",
-          "signal": "BULLISH",
-          "confidence_pct": 94.0,
-          "summary": "Spot 1,146.25 vs 20D SMA 1,021.81 (Upward Curve, 30D Reg Target 1,339.94). RSI(14)=86.18, MACD=+42.05 vs Sig=+27.16."
-        },
-        "FundBot_1": {
-          "role": "FundamentalAnalyst",
-          "signal": "BULLISH",
-          "confidence_pct": 80.0,
-          "summary": "Fundamental 90/100 (Bus 25/40, Moat 15/20, Mgmt 20/20, Risk 20/20) \u00b7 Porter's 5 Forces 70/100 [BANKING]. Attractive valuation at P/E 11.7x with value margin of safety."
-        },
-        "ExecBot_1": {
-          "role": "ExecutionAgent",
-          "signal": "RECALIBRATED",
-          "confidence_pct": 71.3,
-          "summary": "CRO Recalibrated: LIMIT PULLBACK (71.3% conviction). Sized 10 shares (INR 11,175.90) | Entry 1,117.59 \u00b7 TP 1,200.39 / SL 1,099.19 (R:R 1:4.5)."
-        }
-      },
-      "market_snapshot": {
-        "spot_price": 1146.25,
-        "change_pct": 0.99,
-        "rsi_14": 86.18,
-        "sma_20": 1021.81,
-        "projected_30d_target": 1339.94,
-        "regression_curve": "Upward Curve",
-        "data_source": "Yahoo Finance Live (yfinance)"
-      },
-      "original_decision": {
-        "action": "BUY NOW",
-        "entry": 1146.25,
-        "target": 1238.25,
-        "stop_loss": 1123.25,
-        "rr_ratio": 4.0,
-        "qty": 19,
-        "conviction": 86.3
-      },
-      "critical_review": {
-        "status": "live",
-        "stance": "WAIT FOR PULLBACK",
-        "risk_rating": "HIGH",
-        "bull_case": "SBIN exhibits strong fundamental scores (90/100), robust profit growth (20.4%), and a low P/E of 11.7x, suggesting deep value and strong underlying business health.",
-        "objections_raised": "The RSI(14) at 86.18 indicates extreme overbought conditions, significantly above the 20D SMA, signaling technical overextension and high probability of a near-term pullback. The suggested R:R of 1:4.0 is based on an aggressive entry that ignores current overbought signals.",
-        "rationale": "Despite strong fundamentals and a positive regression curve, the asset is technically overextended with an RSI of 86.18. A 'BUY NOW' at current levels is high risk. We must recalibrate to wait for a pullback to a more favorable entry, tightening the stop-loss and trimming the target to reflect increased volatility and potential mean reversion.",
-        "model": "gemini-2.5-flash",
-        "generated_at": "2026-11-19T07:50:50.023711+00:00"
-      },
-      "final_decision": {
-        "action": "LIMIT PULLBACK",
-        "entry": 1117.59,
-        "target": 1200.39,
-        "stop_loss": 1099.19,
-        "rr_ratio": 4.5,
-        "qty": 10,
-        "conviction": 71.3,
-        "status": "PENDING",
-        "spot_vs_entry_pct": -2.5
-      },
-      "recalibration_deltas": {
-        "applied": true,
-        "entry_delta_pct": -2.5,
-        "target_delta_pct": -3.06,
-        "stop_delta_pct": -2.14,
-        "qty_delta": -9,
-        "conviction_delta": -15.0,
-        "reasons": [
-          "Applied 2.5% pullback discount to avoid chasing extended spot.",
-          "Tightened stop-loss distance by 20.0% to constrain downside MAE.",
-          "Trimmed target upside by 10.0% for conservative R:R alignment.",
-          "Adjusted position size multiplier to 0.50x based on conviction & risk.",
-          "Objection: The RSI(14) at 86.18 indicates extreme overbought conditions, significantly above the 20D SMA, signaling technical overextension and high probability of a near-term pullback. The suggested R:R of 1:4.0 is based on an aggressive entry that ignores current overbought signals."
-        ],
-        "summary": "Applied CRO Calibration (SBIN): BUY NOW -> LIMIT PULLBACK | Entry \u20b91146.25 -> \u20b91117.59 | TP \u20b91238.25 -> \u20b91200.39 | SL \u20b91123.25 -> \u20b91099.19 (R:R 1:4.0 -> 1:4.5) | Qty 19 -> 10 sh (0.50x) | Conviction 86.3% -> 71.3%."
-      },
-      "outcome": {
-        "status": "OPEN",
-        "broker_executed": false,
-        "order_id": null,
-        "broker_fill_price": null,
-        "broker_timestamp": null,
-        "latest_mark_price": 1126.9,
-        "mark_date": "2026-12-04",
-        "realized_return_pct": null,
-        "unrealized_return_pct": 0.83,
-        "counterfactual_return_pct": null,
-        "mfe_pct": 5.73,
-        "mae_pct": -0.97,
-        "holding_days": 10,
-        "marked_at": "2026-12-04T16:00:52.876395+00:00",
-        "original_counterfactual_pct": -2.36,
-        "original_counterfactual_status": "STOP_HIT",
-        "cro_verdict": "PENDING_FORWARD_BARS"
-      }
-    },
-    {
-      "audit_id": "fnv2-aud-20261119-ITC-3cdab568",
-      "signature": "3cdab56823036c87",
-      "symbol": "ITC",
-      "name": "ITC Limited",
-      "currency": "INR",
-      "created_at": "2026-11-19T09:04:11.606928+00:00",
-      "last_seen_at": "2026-11-19T09:04:11.606928+00:00",
-      "market_date": "2026-11-19",
-      "market_timestamp": "2026-11-19T10:00:00+00:00",
-      "retrieval_timestamp": "2026-11-19T07:50:26.383300+00:00",
-      "versions": {
-        "platform_version": "Finsistant-V2.3-Audit",
-        "scoring_model": "StockSight-V2.1",
-        "quant_model": "PolyReg2-RSI14-MACD-v2",
-        "moreshwar_model": "Moreshwar-Dynamic-V2",
-        "orchestrator_model": "AgentRunner-3Bot-v2",
-        "critic_model": "gemini-2.5-flash"
-      },
-      "scores": {
-        "fundamental_total": 62,
-        "business": 17,
-        "moat": 15,
-        "management": 10,
-        "risk": 20,
-        "porters_total": 70,
-        "technical_score": 94.0,
-        "composite_score": 66.0
-      },
-      "agent_assessments": {
-        "TechBot_1": {
-          "role": "TechnicalAnalyst",
-          "signal": "BULLISH",
-          "confidence_pct": 94.0,
-          "summary": "Spot 299.70 vs 20D SMA 276.36 (Upward Curve, 30D Reg Target 338.66). RSI(14)=83.89, MACD=+8.73 vs Sig=+6.31."
-        },
-        "FundBot_1": {
-          "role": "FundamentalAnalyst",
-          "signal": "NEUTRAL",
-          "confidence_pct": 66.0,
-          "summary": "Fundamental 62/100 (Bus 17/40, Moat 15/20, Mgmt 10/20, Risk 20/20) \u00b7 Porter's 5 Forces 70/100 [FMCG]. Balanced valuation at P/E 19.9x. High capital efficiency (ROE 26.8%, ROCE 23.3%) underscores durable moat."
-        },
-        "ExecBot_1": {
-          "role": "ExecutionAgent",
-          "signal": "RECALIBRATED",
-          "confidence_pct": 63.6,
-          "summary": "CRO Recalibrated: LIMIT PULLBACK (63.6% conviction). Sized 22 shares (INR 5,801.84) | Entry 263.72 \u00b7 TP 338.61 / SL 254.20 (R:R 1:7.87)."
-        }
-      },
-      "market_snapshot": {
-        "spot_price": 299.7,
-        "change_pct": 1.05,
-        "rsi_14": 83.89,
-        "sma_20": 276.36,
-        "projected_30d_target": 338.66,
-        "regression_curve": "Upward Curve",
-        "data_source": "Yahoo Finance Live (yfinance)"
-      },
-      "original_decision": {
-        "action": "WAIT",
-        "entry": 277.6,
-        "target": 365.7,
-        "stop_loss": 265.7,
-        "rr_ratio": 1.94,
-        "qty": 44,
-        "conviction": 78.6
-      },
-      "critical_review": {
-        "status": "live",
-        "stance": "WAIT FOR PULLBACK",
-        "risk_rating": "MEDIUM",
-        "bull_case": "ITC exhibits strong profitability (ROE 26.79%, ROCE 23.33%) and robust risk/stability (20/20), with a positive 30D Quant Target of \u20b9338.66, suggesting potential for continued upside after consolidation.",
-        "objections_raised": "The asset is technically overextended with an RSI(14) at 83.89 and trading significantly above its 20D SMA, indicating an overbought condition. Furthermore, the fundamental profit growth is a concerning -18.8%, and the 'Substitutes' and 'Rivalry' components of Porter's 5 Forces Moat are weak at 5/20 each.",
-        "rationale": "Given the highly overbought technicals (RSI 83.89) and negative profit growth, initiating a 'WATCH' or 'WAIT' stance is appropriate. We will recalibrate to a 'LIMIT PULLBACK' strategy, reducing position size and seeking a lower entry point to mitigate immediate downside risk, while tightening the stop-loss and trimming the target to reflect fundamental weaknesses.",
-        "model": "gemini-2.5-flash",
-        "generated_at": "2026-11-19T07:50:49.456223+00:00"
-      },
-      "final_decision": {
-        "action": "LIMIT PULLBACK",
-        "entry": 263.72,
-        "target": 338.61,
-        "stop_loss": 254.2,
-        "rr_ratio": 7.87,
-        "qty": 22,
-        "conviction": 63.6,
-        "status": "PENDING",
-        "spot_vs_entry_pct": -12.01
-      },
-      "recalibration_deltas": {
-        "applied": true,
-        "entry_delta_pct": -5.0,
-        "target_delta_pct": -7.41,
-        "stop_delta_pct": -4.33,
-        "qty_delta": -22,
-        "conviction_delta": -15.0,
-        "reasons": [
-          "Applied 5.0% pullback discount to avoid chasing extended spot.",
-          "Tightened stop-loss distance by 20.0% to constrain downside MAE.",
-          "Trimmed target upside by 15.0% for conservative R:R alignment.",
-          "Adjusted position size multiplier to 0.50x based on conviction & risk.",
-          "Objection: The asset is technically overextended with an RSI(14) at 83.89 and trading significantly above its 20D SMA, indicating an overbought condition. Furthermore, the fundamental profit growth is a concerning -18.8%, and the 'Substitutes' and 'Rivalry' components of Porter's 5 Forces Moat are weak at 5/20 each."
-        ],
-        "summary": "Applied CRO Calibration (ITC): WAIT -> LIMIT PULLBACK | Entry \u20b9277.6 -> \u20b9263.72 | TP \u20b9365.7 -> \u20b9338.61 | SL \u20b9265.7 -> \u20b9254.2 (R:R 1:1.94 -> 1:7.87) | Qty 44 -> 22 sh (0.50x) | Conviction 78.6% -> 63.6%."
-      },
-      "outcome": {
-        "status": "OPEN",
-        "broker_executed": false,
-        "order_id": null,
-        "broker_fill_price": null,
-        "broker_timestamp": null,
-        "latest_mark_price": 309.25,
-        "mark_date": "2026-11-25",
-        "realized_return_pct": null,
-        "unrealized_return_pct": 17.26,
-        "counterfactual_return_pct": null,
-        "mfe_pct": 18.71,
-        "mae_pct": 0.0,
-        "holding_days": 3,
-        "marked_at": "2026-11-25T12:42:46.062576+00:00",
-        "original_counterfactual_pct": 11.4,
-        "original_counterfactual_status": "OPEN",
-        "cro_verdict": "PENDING_FORWARD_BARS"
-      }
-    },
-    {
-      "audit_id": "fnv2-aud-20261119-ZEEL-95823ee4",
-      "signature": "95823ee47fa7f9f2",
-      "symbol": "ZEEL",
-      "name": "Zee Entertainment Enterprises Limited",
-      "currency": "INR",
-      "created_at": "2026-11-19T09:04:11.606899+00:00",
-      "last_seen_at": "2026-11-19T09:04:11.606899+00:00",
-      "market_date": "2026-11-19",
-      "market_timestamp": "2026-11-19T10:00:00+00:00",
-      "retrieval_timestamp": "2026-11-19T07:50:25.914412+00:00",
-      "versions": {
-        "platform_version": "Finsistant-V2.3-Audit",
-        "scoring_model": "StockSight-V2.1",
-        "quant_model": "PolyReg2-RSI14-MACD-v2",
-        "moreshwar_model": "Moreshwar-Dynamic-V2",
-        "orchestrator_model": "AgentRunner-3Bot-v2",
-        "critic_model": "gemini-2.5-flash"
-      },
-      "scores": {
-        "fundamental_total": 38,
-        "business": 10,
-        "moat": 3,
-        "management": 5,
-        "risk": 20,
-        "porters_total": 40,
-        "technical_score": 79.0,
-        "composite_score": 39.0
-      },
-      "agent_assessments": {
-        "TechBot_1": {
-          "role": "TechnicalAnalyst",
-          "signal": "BULLISH",
-          "confidence_pct": 79.0,
-          "summary": "Spot 71.13 vs 20D SMA 68.12 (Upward Curve, 30D Reg Target 77.13). RSI(14)=50.98, MACD=-0.02 vs Sig=-0.78."
-        },
-        "FundBot_1": {
-          "role": "FundamentalAnalyst",
-          "signal": "BEARISH",
-          "confidence_pct": 39.0,
-          "summary": "Fundamental 38/100 (Bus 10/40, Moat 3/20, Mgmt 5/20, Risk 20/20) \u00b7 Porter's 5 Forces 40/100 [IT]. Balanced valuation at P/E 38.9x."
-        },
-        "ExecBot_1": {
-          "role": "ExecutionAgent",
-          "signal": "DEFERRED",
-          "confidence_pct": 22.0,
-          "summary": "CRO Recalibrated: DEFER / AVOID (22.0% conviction). Sized 0 shares (INR 0.00) | Entry 64.02 \u00b7 TP 110.13 / SL 60.46 (R:R 1:12.95)."
-        }
-      },
-      "market_snapshot": {
-        "spot_price": 71.13,
-        "change_pct": 0.51,
-        "rsi_14": 50.98,
-        "sma_20": 68.12,
-        "projected_30d_target": 77.13,
-        "regression_curve": "Upward Curve",
-        "data_source": "Yahoo Finance Live (yfinance)"
-      },
-      "original_decision": {
-        "action": "AVOID",
-        "entry": 64.02,
-        "target": 110.13,
-        "stop_loss": 60.46,
-        "rr_ratio": 3.66,
-        "qty": 140,
-        "conviction": 57.0
-      },
-      "critical_review": {
-        "status": "live",
-        "stance": "HIGH RISK / AVOID",
-        "risk_rating": "EXTREME",
-        "bull_case": "The 30-day Quant Target of \u20b977.13 and the upward Degree-2 Polynomial Regression curve suggest potential short-term upside, with the current spot price above the 20-day SMA.",
-        "objections_raised": "The fundamental score of 38/100, particularly the abysmal Moat (3/20) and Management/Valuation (5/20) scores, combined with negative profit growth (-36.7%) and OPM (-0.56%), indicate severe fundamental weaknesses. The Matrix Verdict of AVOID and Risk Breakdown Warning are critical red flags, despite the seemingly attractive R:R.",
-        "rationale": "Despite a favorable R:R on paper, the overwhelming fundamental weaknesses, negative profitability, and the 'AVOID' matrix verdict make this an extremely high-risk proposition. The suggested entry is too close to the current spot price for a fundamentally weak stock. We must defer this trade due to the significant risk of capital erosion, prioritizing capital preservation over speculative gains.",
-        "model": "gemini-2.5-flash",
-        "generated_at": "2026-11-19T07:50:47.494395+00:00"
-      },
-      "final_decision": {
-        "action": "DEFER / AVOID",
-        "entry": 64.02,
-        "target": 110.13,
-        "stop_loss": 60.46,
-        "rr_ratio": 12.95,
-        "qty": 0,
-        "conviction": 22.0,
-        "status": "DEFERRED",
-        "spot_vs_entry_pct": -10.0
-      },
-      "recalibration_deltas": {
-        "applied": true,
-        "entry_delta_pct": 0.0,
-        "target_delta_pct": 0.0,
-        "stop_delta_pct": 0.0,
-        "qty_delta": -140,
-        "conviction_delta": -35.0,
-        "reasons": [
-          "Zero-sized (DEFERRED) due to CRO critical objections / unfavorable risk.",
-          "Objection: The fundamental score of 38/100, particularly the abysmal Moat (3/20) and Management/Valuation (5/20) scores, combined with negative profit growth (-36.7%) and OPM (-0.56%), indicate severe fundamental weaknesses. The Matrix Verdict of AVOID and Risk Breakdown Warning are critical red flags, despite the seemingly attractive R:R."
-        ],
-        "summary": "Applied CRO Calibration (ZEEL): AVOID -> DEFER / AVOID | Entry \u20b964.02 -> \u20b964.02 | TP \u20b9110.13 -> \u20b9110.13 | SL \u20b960.46 -> \u20b960.46 (R:R 1:3.66 -> 1:12.95) | Qty 140 -> 0 sh (0.00x) | Conviction 57.0% -> 22.0%."
-      },
-      "outcome": {
-        "status": "DEFERRED_MONITORED",
-        "broker_executed": false,
-        "order_id": null,
-        "broker_fill_price": null,
-        "broker_timestamp": null,
-        "latest_mark_price": 67.21,
-        "mark_date": "2026-11-25",
-        "realized_return_pct": null,
-        "unrealized_return_pct": 0.0,
-        "counterfactual_return_pct": 4.98,
-        "mfe_pct": 0.0,
-        "mae_pct": 0.0,
-        "holding_days": 3,
-        "marked_at": "2026-11-25T12:42:46.062588+00:00",
-        "original_counterfactual_pct": 4.98,
-        "original_counterfactual_status": "OPEN",
-        "cro_verdict": "PENDING_FORWARD_BARS"
-      }
-    },
-    {
-      "audit_id": "fnv2-aud-20261118-NVDA-6920b4a1",
-      "signature": "6920b4a119220bb4",
-      "symbol": "NVDA",
-      "name": "NVIDIA Corporation",
-      "currency": "USD",
-      "created_at": "2026-11-19T09:04:11.606868+00:00",
-      "last_seen_at": "2026-11-19T09:04:11.606868+00:00",
-      "market_date": "2026-11-18",
-      "market_timestamp": "2026-11-18T10:00:00+00:00",
-      "retrieval_timestamp": "2026-11-19T07:50:25.494185+00:00",
-      "versions": {
-        "platform_version": "Finsistant-V2.3-Audit",
-        "scoring_model": "StockSight-V2.1",
-        "quant_model": "PolyReg2-RSI14-MACD-v2",
-        "moreshwar_model": "Moreshwar-Dynamic-V2",
-        "orchestrator_model": "AgentRunner-3Bot-v2",
-        "critic_model": "gemini-2.5-flash"
-      },
-      "scores": {
-        "fundamental_total": 80,
-        "business": 40,
-        "moat": 20,
-        "management": 10,
-        "risk": 10,
-        "porters_total": 99,
-        "technical_score": 18.0,
-        "composite_score": 89.5
-      },
-      "agent_assessments": {
-        "TechBot_1": {
-          "role": "TechnicalAnalyst",
-          "signal": "BEARISH",
-          "confidence_pct": 18.0,
-          "summary": "Spot 150.96 vs 20D SMA 189.04 (Downward Curve, 30D Reg Target 70.48). RSI(14)=15.82, MACD=-17.00 vs Sig=-13.20."
-        },
-        "FundBot_1": {
-          "role": "FundamentalAnalyst",
-          "signal": "BULLISH",
-          "confidence_pct": 89.5,
-          "summary": "Fundamental 80/100 (Bus 40/40, Moat 20/20, Mgmt 10/20, Risk 10/20) \u00b7 Porter's 5 Forces 99/100 [IT]. Attractive valuation at P/E 16.2x with value margin of safety. High capital efficiency (ROE 117.2%, ROCE 98.1%) underscores durable moat. Strong top-line expansion (105.9% YoY) & profit growth (127.8% YoY)."
-        },
-        "ExecBot_1": {
-          "role": "ExecutionAgent",
-          "signal": "DEFERRED",
-          "confidence_pct": 22.3,
-          "summary": "CRO Recalibrated: DEFER / AVOID (22.3% conviction). Sized 0 shares (USD 0.00) | Entry 150.96 \u00b7 TP 240.46 / SL 140.46 (R:R 1:8.52)."
-        }
-      },
-      "market_snapshot": {
-        "spot_price": 150.96,
-        "change_pct": -2.89,
-        "rsi_14": 15.82,
-        "sma_20": 189.04,
-        "projected_30d_target": 70.48,
-        "regression_curve": "Downward Curve",
-        "data_source": "Yahoo Finance Live (yfinance)"
-      },
-      "original_decision": {
-        "action": "SIP ONLY",
-        "entry": 150.96,
-        "target": 240.46,
-        "stop_loss": 140.46,
-        "rr_ratio": 8.52,
-        "qty": 142,
-        "conviction": 57.3
-      },
-      "critical_review": {
-        "status": "live",
-        "stance": "HIGH RISK / AVOID",
-        "risk_rating": "EXTREME",
-        "bull_case": "The fundamental analysis shows exceptional business strength with a Total Fundamental Score of 80/100, including perfect scores for Business (40/40) and Moat (20/20), alongside impressive growth metrics like 105.9% Sales Growth and 127.8% Profit Growth.",
-        "objections_raised": "Despite strong fundamentals, the technical telemetry is overwhelmingly bearish, with a Signal Confidence of only 18%, an extremely oversold RSI(14) at 15.82, and a significant downward curve indicated by the 20D SMA ($189.04) versus spot ($150.96), conflicting severely with the suggested BUY. The Degree-2 Polynomial Regression's 30D Quant Target of $70.48 suggests a potential further 50% downside, making the proposed R:R of 1:8.52 highly suspect given the immediate technical outlook.",
-        "rationale": "The suggested BUY is fundamentally flawed due to a severe divergence between strong fundamentals and extremely weak technicals. The asset is in a clear downward trend, with an oversold RSI indicating potential for a bounce, but the strong downward regression curve and low technical conviction (18%) suggest this is a falling knife. Entering a long position with a 30D Quant Target of $70.48 is an unacceptable risk, despite the attractive Moreshwar levels, as the technical environment points to significant further downside. This trade should be deferred.",
-        "model": "gemini-2.5-flash",
-        "generated_at": "2026-11-19T07:50:44.359161+00:00"
-      },
-      "final_decision": {
-        "action": "DEFER / AVOID",
-        "entry": 150.96,
-        "target": 240.46,
-        "stop_loss": 140.46,
-        "rr_ratio": 8.52,
-        "qty": 0,
-        "conviction": 22.3,
-        "status": "DEFERRED",
-        "spot_vs_entry_pct": 0.0
-      },
-      "recalibration_deltas": {
-        "applied": true,
-        "entry_delta_pct": 0.0,
-        "target_delta_pct": 0.0,
-        "stop_delta_pct": 0.0,
-        "qty_delta": -142,
-        "conviction_delta": -35.0,
-        "reasons": [
-          "Zero-sized (DEFERRED) due to CRO critical objections / unfavorable risk.",
-          "Objection: Despite strong fundamentals, the technical telemetry is overwhelmingly bearish, with a Signal Confidence of only 18%, an extremely oversold RSI(14) at 15.82, and a significant downward curve indicated by the 20D SMA ($189.04) versus spot ($150.96), conflicting severely with the suggested BUY. The Degree-2 Polynomial Regression's 30D Quant Target of $70.48 suggests a potential further 50% downside, making the proposed R:R of 1:8.52 highly suspect given the immediate technical outlook."
-        ],
-        "summary": "Applied CRO Calibration (NVDA): SIP ONLY -> DEFER / AVOID | Entry $150.96 -> $150.96 | TP $240.46 -> $240.46 | SL $140.46 -> $140.46 (R:R 1:8.52 -> 1:8.52) | Qty 142 -> 0 sh (0.00x) | Conviction 57.3% -> 22.3%."
-      },
-      "outcome": {
-        "status": "DEFERRED_COUNTERFACTUAL",
-        "broker_executed": false,
-        "order_id": null,
-        "broker_fill_price": null,
-        "broker_timestamp": null,
-        "latest_mark_price": 155.38,
-        "mark_date": "2026-11-24",
-        "realized_return_pct": null,
-        "unrealized_return_pct": 0.0,
-        "counterfactual_return_pct": -7.31,
-        "mfe_pct": 0.0,
-        "mae_pct": 0.0,
-        "holding_days": 4,
-        "marked_at": "2026-11-25T12:42:46.062595+00:00",
-        "original_counterfactual_pct": -7.31,
-        "original_counterfactual_status": "STOP_HIT",
-        "cro_verdict": "PREVENTED_BAD_TRADE"
-      }
-    },
-    {
-      "audit_id": "fnv2-aud-20261119-TATAMOTORS-56b759ea",
-      "signature": "56b759eac06af4a1",
-      "symbol": "TATAMOTORS",
-      "name": "Tata Motors Limited",
-      "currency": "INR",
-      "created_at": "2026-11-19T09:04:11.606843+00:00",
-      "last_seen_at": "2026-11-19T09:04:11.606843+00:00",
-      "market_date": "2026-11-19",
-      "market_timestamp": "2026-11-19T10:00:00+00:00",
-      "retrieval_timestamp": "2026-11-19T07:50:25.191085+00:00",
-      "versions": {
-        "platform_version": "Finsistant-V2.3-Audit",
-        "scoring_model": "StockSight-V2.1",
-        "quant_model": "PolyReg2-RSI14-MACD-v2",
-        "moreshwar_model": "Moreshwar-Dynamic-V2",
-        "orchestrator_model": "AgentRunner-3Bot-v2",
-        "critic_model": "gemini-2.5-flash-lite"
-      },
-      "scores": {
-        "fundamental_total": 49,
-        "business": 19,
-        "moat": 5,
-        "management": 5,
-        "risk": 20,
-        "porters_total": 45,
-        "technical_score": 96.0,
-        "composite_score": 47.0
-      },
-      "agent_assessments": {
-        "TechBot_1": {
-          "role": "TechnicalAnalyst",
-          "signal": "BULLISH",
-          "confidence_pct": 96.0,
-          "summary": "Spot 446.00 vs 20D SMA 419.31 (Upward Curve, 30D Reg Target 498.47). RSI(14)=69.45, MACD=+7.44 vs Sig=+3.75."
-        },
-        "FundBot_1": {
-          "role": "FundamentalAnalyst",
-          "signal": "NEUTRAL",
-          "confidence_pct": 47.0,
-          "summary": "Fundamental 49/100 (Bus 19/40, Moat 5/20, Mgmt 5/20, Risk 20/20) \u00b7 Porter's 5 Forces 45/100 [FMCG]. Balanced valuation at P/E 26.0x. Strong top-line expansion (35.1% YoY) & profit growth (0.0% YoY)."
-        },
-        "ExecBot_1": {
-          "role": "ExecutionAgent",
-          "signal": "RECALIBRATED",
-          "confidence_pct": 59.1,
-          "summary": "CRO Recalibrated: LIMIT PULLBACK (59.1% conviction). Sized 14 shares (INR 6,119.12) | Entry 437.08 \u00b7 TP 479.38 / SL 392.03 (R:R 1:0.94)."
-        }
-      },
-      "market_snapshot": {
-        "spot_price": 446.0,
-        "change_pct": 0.5,
-        "rsi_14": 69.45,
-        "sma_20": 419.31,
-        "projected_30d_target": 498.47,
-        "regression_curve": "Upward Curve",
-        "data_source": "Yahoo Finance Live (yfinance)"
-      },
-      "original_decision": {
-        "action": "SIP ONLY",
-        "entry": 446.0,
-        "target": 493.0,
-        "stop_loss": 393.0,
-        "rr_ratio": 0.89,
-        "qty": 28,
-        "conviction": 69.1
-      },
-      "critical_review": {
-        "status": "live",
-        "stance": "WAIT FOR PULLBACK",
-        "risk_rating": "HIGH",
-        "bull_case": "The asset exhibits strong upward momentum with a 96% bullish technical signal and a 30D Quant Target of \u20b9498.47, exceeding the Moreshwar Target of \u20b9493.0.",
-        "objections_raised": "The RSI(14) at 69.45 is approaching overbought territory, the fundamental score is weak at 49/100 with 0.0% ROE/ROCE, and the Risk:Reward ratio of 1:0.89 is unfavorable.",
-        "rationale": "Given the elevated RSI and the unfavorable R:R, a direct buy is ill-advised. The trade should be initiated on a pullback to capture better value and improve the risk-reward profile, with a reduced position size to mitigate risk.",
-        "model": "gemini-2.5-flash-lite",
-        "generated_at": "2026-11-19T07:50:39.518906+00:00"
-      },
-      "final_decision": {
-        "action": "LIMIT PULLBACK",
-        "entry": 437.08,
-        "target": 479.38,
-        "stop_loss": 392.03,
-        "rr_ratio": 0.94,
-        "qty": 14,
-        "conviction": 59.1,
-        "status": "PENDING",
-        "spot_vs_entry_pct": -2.0
-      },
-      "recalibration_deltas": {
-        "applied": true,
-        "entry_delta_pct": -2.0,
-        "target_delta_pct": -2.76,
-        "stop_delta_pct": -0.25,
-        "qty_delta": -14,
-        "conviction_delta": -10.0,
-        "reasons": [
-          "Applied 2.0% pullback discount to avoid chasing extended spot.",
-          "Tightened stop-loss distance by 15.0% to constrain downside MAE.",
-          "Trimmed target upside by 10.0% for conservative R:R alignment.",
-          "Adjusted position size multiplier to 0.50x based on conviction & risk.",
-          "Objection: The RSI(14) at 69.45 is approaching overbought territory, the fundamental score is weak at 49/100 with 0.0% ROE/ROCE, and the Risk:Reward ratio of 1:0.89 is unfavorable."
-        ],
-        "summary": "Applied CRO Calibration (TATAMOTORS): SIP ONLY -> LIMIT PULLBACK | Entry \u20b9446.0 -> \u20b9437.08 | TP \u20b9493.0 -> \u20b9479.38 | SL \u20b9393.0 -> \u20b9392.03 (R:R 1:0.89 -> 1:0.94) | Qty 28 -> 14 sh (0.50x) | Conviction 69.1% -> 59.1%."
-      },
-      "outcome": {
-        "status": "OPEN",
-        "broker_executed": false,
-        "order_id": null,
-        "broker_fill_price": null,
-        "broker_timestamp": null,
-        "latest_mark_price": 456.75,
-        "mark_date": "2026-11-20",
-        "realized_return_pct": null,
-        "unrealized_return_pct": 4.5,
-        "counterfactual_return_pct": null,
-        "mfe_pct": 4.96,
-        "mae_pct": 0.0,
-        "holding_days": 1,
-        "marked_at": "2026-11-20T14:04:02.955328+00:00",
-        "original_counterfactual_pct": 2.41,
-        "original_counterfactual_status": "OPEN",
-        "cro_verdict": "PENDING_FORWARD_BARS"
-      }
-    },
-    {
-      "audit_id": "fnv2-aud-20261119-INFY-d8fa3dd3",
-      "signature": "d8fa3dd3c0f0cd48",
-      "symbol": "INFY",
-      "name": "Infosys Limited",
-      "currency": "INR",
-      "created_at": "2026-11-19T09:04:11.606812+00:00",
-      "last_seen_at": "2026-11-19T09:04:11.606812+00:00",
-      "market_date": "2026-11-19",
-      "market_timestamp": "2026-11-19T10:00:00+00:00",
-      "retrieval_timestamp": "2026-11-19T07:50:24.847719+00:00",
-      "versions": {
-        "platform_version": "Finsistant-V2.3-Audit",
-        "scoring_model": "StockSight-V2.1",
-        "quant_model": "PolyReg2-RSI14-MACD-v2",
-        "moreshwar_model": "Moreshwar-Dynamic-V2",
-        "orchestrator_model": "AgentRunner-3Bot-v2",
-        "critic_model": "gemini-2.5-flash-lite"
-      },
-      "scores": {
-        "fundamental_total": 72,
-        "business": 17,
-        "moat": 15,
-        "management": 20,
-        "risk": 20,
-        "porters_total": 65,
-        "technical_score": 52.0,
-        "composite_score": 68.5
-      },
-      "agent_assessments": {
-        "TechBot_1": {
-          "role": "TechnicalAnalyst",
-          "signal": "NEUTRAL",
-          "confidence_pct": 52.0,
-          "summary": "Spot 1,074.30 vs 20D SMA 1,146.84 (Downward Curve, 30D Reg Target 1,180.31). RSI(14)=36.36, MACD=+5.57 vs Sig=+17.07."
-        },
-        "FundBot_1": {
-          "role": "FundamentalAnalyst",
-          "signal": "BULLISH",
-          "confidence_pct": 68.5,
-          "summary": "Fundamental 72/100 (Bus 17/40, Moat 15/20, Mgmt 20/20, Risk 20/20) \u00b7 Porter's 5 Forces 65/100 [IT]. Attractive valuation at P/E 14.3x with value margin of safety. High capital efficiency (ROE 29.9%, ROCE 25.8%) underscores durable moat."
-        },
-        "ExecBot_1": {
-          "role": "ExecutionAgent",
-          "signal": "RECALIBRATED",
-          "confidence_pct": 51.1,
-          "summary": "CRO Recalibrated: LIMIT PULLBACK (51.1% conviction). Sized 1 shares (INR 1,052.81) | Entry 1,052.81 \u00b7 TP 1,118.78 / SL 1,024.16 (R:R 1:2.3)."
-        }
-      },
-      "market_snapshot": {
-        "spot_price": 1074.3,
-        "change_pct": -3.11,
-        "rsi_14": 36.36,
-        "sma_20": 1146.84,
-        "projected_30d_target": 1180.31,
-        "regression_curve": "Downward Curve",
-        "data_source": "Yahoo Finance Live (yfinance)"
-      },
-      "original_decision": {
-        "action": "WAIT",
-        "entry": 1074.3,
-        "target": 1147.6,
-        "stop_loss": 1040.6,
-        "rr_ratio": 2.18,
-        "qty": 1,
-        "conviction": 61.1
-      },
-      "critical_review": {
-        "status": "live",
-        "stance": "WAIT FOR PULLBACK",
-        "risk_rating": "HIGH",
-        "bull_case": "Infosys exhibits a strong core moat (65/100) and high profitability ratios (ROE 29.95%, ROCE 25.81%), with a low beta of 0.02 suggesting stability.",
-        "objections_raised": "The trade setup conflicts with a downward-sloping Degree-2 Polynomial Regression curve and a neutral TechBot signal (52% conviction), while the current spot price is significantly below the 20D SMA, indicating technical weakness and potential overextension against immediate support.",
-        "rationale": "The suggested BUY is overridden due to technical weakness and conflicting regression trends. A pullback entry is preferred to align with potential support levels and mitigate the risk of buying into a downtrend. The position size will be reduced, and the target will be trimmed to reflect the prevailing bearish technical indicators and a more conservative outlook.",
-        "model": "gemini-2.5-flash-lite",
-        "generated_at": "2026-11-19T07:50:34.399916+00:00"
-      },
-      "final_decision": {
-        "action": "LIMIT PULLBACK",
-        "entry": 1052.81,
-        "target": 1118.78,
-        "stop_loss": 1024.16,
-        "rr_ratio": 2.3,
-        "qty": 1,
-        "conviction": 51.1,
-        "status": "PENDING",
-        "spot_vs_entry_pct": -2.0
-      },
-      "recalibration_deltas": {
-        "applied": true,
-        "entry_delta_pct": -2.0,
-        "target_delta_pct": -2.51,
-        "stop_delta_pct": -1.58,
-        "qty_delta": 0,
-        "conviction_delta": -10.0,
-        "reasons": [
-          "Applied 2.0% pullback discount to avoid chasing extended spot.",
-          "Tightened stop-loss distance by 15.0% to constrain downside MAE.",
-          "Trimmed target upside by 10.0% for conservative R:R alignment.",
-          "Adjusted position size multiplier to 0.50x based on conviction & risk.",
-          "Objection: The trade setup conflicts with a downward-sloping Degree-2 Polynomial Regression curve and a neutral TechBot signal (52% conviction), while the current spot price is significantly below the 20D SMA, indicating technical weakness and potential overextension against immediate support."
-        ],
-        "summary": "Applied CRO Calibration (INFY): WAIT -> LIMIT PULLBACK | Entry \u20b91074.3 -> \u20b91052.81 | TP \u20b91147.6 -> \u20b91118.78 | SL \u20b91040.6 -> \u20b91024.16 (R:R 1:2.18 -> 1:2.3) | Qty 1 -> 1 sh (0.50x) | Conviction 61.1% -> 51.1%."
-      },
-      "outcome": {
-        "status": "TARGET_HIT",
-        "broker_executed": false,
-        "order_id": null,
-        "broker_fill_price": null,
-        "broker_timestamp": null,
-        "latest_mark_price": 1098.0,
-        "mark_date": "2026-11-20",
-        "realized_return_pct": 5.92,
-        "unrealized_return_pct": 4.75,
-        "counterfactual_return_pct": null,
-        "mfe_pct": 6.27,
-        "mae_pct": 0.0,
-        "holding_days": 1,
-        "marked_at": "2026-11-20T11:31:52.652797+00:00",
-        "original_counterfactual_pct": 2.21,
-        "original_counterfactual_status": "OPEN",
-        "cro_verdict": "PENDING_FORWARD_BARS"
-      }
-    },
-    {
-      "audit_id": "fnv2-aud-20261119-ICICIBANK-c44c4106",
-      "signature": "c44c4106ea0ebd9f",
-      "symbol": "ICICIBANK",
-      "name": "ICICI Bank Limited",
-      "currency": "INR",
-      "created_at": "2026-11-19T09:04:11.606726+00:00",
-      "last_seen_at": "2026-11-19T09:04:11.606726+00:00",
-      "market_date": "2026-11-19",
-      "market_timestamp": "2026-11-19T10:00:00+00:00",
-      "retrieval_timestamp": "2026-11-19T07:50:24.523084+00:00",
-      "versions": {
-        "platform_version": "Finsistant-V2.3-Audit",
-        "scoring_model": "StockSight-V2.1",
-        "quant_model": "PolyReg2-RSI14-MACD-v2",
-        "moreshwar_model": "Moreshwar-Dynamic-V2",
-        "orchestrator_model": "AgentRunner-3Bot-v2",
-        "critic_model": "gemini-2.5-flash"
-      },
-      "scores": {
-        "fundamental_total": 85,
-        "business": 40,
-        "moat": 15,
-        "management": 10,
-        "risk": 20,
-        "porters_total": 85,
-        "technical_score": 94.0,
-        "composite_score": 85.0
-      },
-      "agent_assessments": {
-        "TechBot_1": {
-          "role": "TechnicalAnalyst",
-          "signal": "BULLISH",
-          "confidence_pct": 94.0,
-          "summary": "Spot 1,596.60 vs 20D SMA 1,488.39 (Upward Curve, 30D Reg Target 1,923.17). RSI(14)=86.33, MACD=+62.76 vs Sig=+52.99."
-        },
-        "FundBot_1": {
-          "role": "FundamentalAnalyst",
-          "signal": "BULLISH",
-          "confidence_pct": 85.0,
-          "summary": "Fundamental 85/100 (Bus 40/40, Moat 15/20, Mgmt 10/20, Risk 20/20) \u00b7 Porter's 5 Forces 85/100 [BANKING]. Balanced valuation at P/E 19.6x. High capital efficiency (ROE 16.5%, ROCE 12.2%) underscores durable moat. Strong top-line expansion (15.8% YoY) & profit growth (22.1% YoY)."
-        },
-        "ExecBot_1": {
-          "role": "ExecutionAgent",
-          "signal": "RECALIBRATED",
-          "confidence_pct": 74.1,
-          "summary": "CRO Recalibrated: LIMIT PULLBACK (74.1% conviction). Sized 6 shares (INR 9,340.08) | Entry 1,556.68 \u00b7 TP 1,685.88 / SL 1,537.48 (R:R 1:6.73)."
-        }
-      },
-      "market_snapshot": {
-        "spot_price": 1596.6,
-        "change_pct": -0.29,
-        "rsi_14": 86.33,
-        "sma_20": 1488.39,
-        "projected_30d_target": 1923.17,
-        "regression_curve": "Upward Curve",
-        "data_source": "Yahoo Finance Live (yfinance)"
-      },
-      "original_decision": {
-        "action": "BUY NOW",
-        "entry": 1596.6,
-        "target": 1732.6,
-        "stop_loss": 1572.6,
-        "rr_ratio": 5.67,
-        "qty": 13,
-        "conviction": 89.1
-      },
-      "critical_review": {
-        "status": "live",
-        "stance": "WAIT FOR PULLBACK",
-        "risk_rating": "MEDIUM",
-        "bull_case": "ICICIBANK exhibits strong fundamentals with a Total Fundamental Score of 85/100, robust profit growth of 22.1%, and an impressive Porter's 5 Forces Moat score of 85/100, indicating a durable competitive advantage.",
-        "objections_raised": "The RSI(14) at 86.33 indicates severe overbought conditions, suggesting an imminent technical correction. The current spot price is significantly above the 20D SMA (\u20b91596.6 vs \u20b91488.39), further supporting the likelihood of a pullback, despite the upward polynomial regression curve.",
-        "rationale": "While the fundamental strength and long-term regression curve are positive, the extreme overbought RSI and significant premium to the 20D SMA necessitate a more cautious approach. We will recalibrate to await a pullback, aiming for a lower entry point to improve the risk-reward profile and mitigate the risk of an immediate technical correction. The trade size will be reduced, and the stop-loss tightened to reflect increased short-term volatility.",
-        "model": "gemini-2.5-flash",
-        "generated_at": "2026-11-19T07:50:31.734749+00:00"
-      },
-      "final_decision": {
-        "action": "LIMIT PULLBACK",
-        "entry": 1556.68,
-        "target": 1685.88,
-        "stop_loss": 1537.48,
-        "rr_ratio": 6.73,
-        "qty": 6,
-        "conviction": 74.1,
-        "status": "PENDING",
-        "spot_vs_entry_pct": -2.5
-      },
-      "recalibration_deltas": {
-        "applied": true,
-        "entry_delta_pct": -2.5,
-        "target_delta_pct": -2.7,
-        "stop_delta_pct": -2.23,
-        "qty_delta": -7,
-        "conviction_delta": -15.0,
-        "reasons": [
-          "Applied 2.5% pullback discount to avoid chasing extended spot.",
-          "Tightened stop-loss distance by 20.0% to constrain downside MAE.",
-          "Trimmed target upside by 5.0% for conservative R:R alignment.",
-          "Adjusted position size multiplier to 0.50x based on conviction & risk.",
-          "Objection: The RSI(14) at 86.33 indicates severe overbought conditions, suggesting an imminent technical correction. The current spot price is significantly above the 20D SMA (\u20b91596.6 vs \u20b91488.39), further supporting the likelihood of a pullback, despite the upward polynomial regression curve."
-        ],
-        "summary": "Applied CRO Calibration (ICICIBANK): BUY NOW -> LIMIT PULLBACK | Entry \u20b91596.6 -> \u20b91556.68 | TP \u20b91732.6 -> \u20b91685.88 | SL \u20b91572.6 -> \u20b91537.48 (R:R 1:5.67 -> 1:6.73) | Qty 13 -> 6 sh (0.50x) | Conviction 89.1% -> 74.1%."
-      },
-      "outcome": {
-        "status": "OPEN",
-        "broker_executed": false,
-        "order_id": null,
-        "broker_fill_price": null,
-        "broker_timestamp": null,
-        "latest_mark_price": 1640.0,
-        "mark_date": "2026-11-25",
-        "realized_return_pct": null,
-        "unrealized_return_pct": 5.35,
-        "counterfactual_return_pct": null,
-        "mfe_pct": 5.99,
-        "mae_pct": 0.0,
-        "holding_days": 3,
-        "marked_at": "2026-11-25T12:42:46.062603+00:00",
-        "original_counterfactual_pct": 2.72,
-        "original_counterfactual_status": "OPEN",
-        "cro_verdict": "PENDING_FORWARD_BARS"
-      }
-    },
-    {
-      "audit_id": "fnv2-aud-20261119-HDFCBANK-b06f5aa4",
-      "signature": "b06f5aa4a1104201",
-      "symbol": "HDFCBANK",
-      "name": "HDFC Bank Limited",
-      "currency": "INR",
-      "created_at": "2026-11-19T09:04:11.606694+00:00",
-      "last_seen_at": "2026-11-19T09:04:11.606694+00:00",
-      "market_date": "2026-11-19",
-      "market_timestamp": "2026-11-19T10:00:00+00:00",
-      "retrieval_timestamp": "2026-11-19T07:50:24.199310+00:00",
-      "versions": {
-        "platform_version": "Finsistant-V2.3-Audit",
-        "scoring_model": "StockSight-V2.1",
-        "quant_model": "PolyReg2-RSI14-MACD-v2",
-        "moreshwar_model": "Moreshwar-Dynamic-V2",
-        "orchestrator_model": "AgentRunner-3Bot-v2",
-        "critic_model": "gemini-2.5-flash-lite"
-      },
-      "scores": {
-        "fundamental_total": 70,
-        "business": 35,
-        "moat": 5,
-        "management": 10,
-        "risk": 20,
-        "porters_total": 75,
-        "technical_score": 94.0,
-        "composite_score": 72.5
-      },
-      "agent_assessments": {
-        "TechBot_1": {
-          "role": "TechnicalAnalyst",
-          "signal": "BULLISH",
-          "confidence_pct": 94.0,
-          "summary": "Spot 815.00 vs 20D SMA 750.13 (Upward Curve, 30D Reg Target 982.94). RSI(14)=89.91, MACD=+28.59 vs Sig=+21.35."
-        },
-        "FundBot_1": {
-          "role": "FundamentalAnalyst",
-          "signal": "BULLISH",
-          "confidence_pct": 72.5,
-          "summary": "Fundamental 70/100 (Bus 35/40, Moat 5/20, Mgmt 10/20, Risk 20/20) \u00b7 Porter's 5 Forces 75/100 [BANKING]. Attractive valuation at P/E 17.8x with value margin of safety. Strong top-line expansion (80.8% YoY) & profit growth (21.3% YoY)."
-        },
-        "ExecBot_1": {
-          "role": "ExecutionAgent",
-          "signal": "RECALIBRATED",
-          "confidence_pct": 77.2,
-          "summary": "CRO Recalibrated: LIMIT PULLBACK (77.2% conviction). Sized 20 shares (INR 15,974.00) | Entry 798.70 \u00b7 TP 863.95 / SL 775.33 (R:R 1:2.79)."
-        }
-      },
-      "market_snapshot": {
-        "spot_price": 815.0,
-        "change_pct": 0.85,
-        "rsi_14": 89.91,
-        "sma_20": 750.13,
-        "projected_30d_target": 982.94,
-        "regression_curve": "Upward Curve",
-        "data_source": "Yahoo Finance Live (yfinance)"
-      },
-      "original_decision": {
-        "action": "BUY NOW",
-        "entry": 815.0,
-        "target": 887.5,
-        "stop_loss": 787.5,
-        "rr_ratio": 2.64,
-        "qty": 26,
-        "conviction": 82.2
-      },
-      "critical_review": {
-        "status": "live",
-        "stance": "CAUTIOUS ACCUMULATE",
-        "risk_rating": "MEDIUM",
-        "bull_case": "HDFCBANK exhibits strong technical momentum with an RSI of 89.91 and a MACD crossover, supported by a robust fundamental score of 70/100 and a low Beta of 0.39.",
-        "objections_raised": "The current RSI of 89.91 indicates significant technical overextension, potentially leading to a short-term reversion, and the Degree-2 Polynomial Regression's 30D Quant Target of \u20b9982.94 appears overly optimistic given the current R:R.",
-        "rationale": "While the setup shows bullish signals, the extreme RSI necessitates a more conservative approach. The trade will be initiated on a slight pullback to capture better value, with a tightened stop-loss and a moderated target to reflect the overbought conditions and improve risk management.",
-        "model": "gemini-2.5-flash-lite",
-        "generated_at": "2026-11-19T07:50:29.387642+00:00"
-      },
-      "final_decision": {
-        "action": "LIMIT PULLBACK",
-        "entry": 798.7,
-        "target": 863.95,
-        "stop_loss": 775.33,
-        "rr_ratio": 2.79,
-        "qty": 20,
-        "conviction": 77.2,
-        "status": "PENDING",
-        "spot_vs_entry_pct": -2.0
-      },
-      "recalibration_deltas": {
-        "applied": true,
-        "entry_delta_pct": -2.0,
-        "target_delta_pct": -2.65,
-        "stop_delta_pct": -1.55,
-        "qty_delta": -6,
-        "conviction_delta": -5.0,
-        "reasons": [
-          "Applied 2.0% pullback discount to avoid chasing extended spot.",
-          "Tightened stop-loss distance by 15.0% to constrain downside MAE.",
-          "Trimmed target upside by 10.0% for conservative R:R alignment.",
-          "Adjusted position size multiplier to 0.75x based on conviction & risk.",
-          "Objection: The current RSI of 89.91 indicates significant technical overextension, potentially leading to a short-term reversion, and the Degree-2 Polynomial Regression's 30D Quant Target of \u20b9982.94 appears overly optimistic given the current R:R."
-        ],
-        "summary": "Applied CRO Calibration (HDFCBANK): BUY NOW -> LIMIT PULLBACK | Entry \u20b9815.0 -> \u20b9798.7 | TP \u20b9887.5 -> \u20b9863.95 | SL \u20b9787.5 -> \u20b9775.33 (R:R 1:2.64 -> 1:2.79) | Qty 26 -> 20 sh (0.75x) | Conviction 82.2% -> 77.2%."
-      },
-      "outcome": {
-        "status": "TARGET_HIT",
-        "broker_executed": false,
-        "order_id": null,
-        "broker_fill_price": null,
-        "broker_timestamp": null,
-        "latest_mark_price": 862.0,
-        "mark_date": "2026-11-26",
-        "realized_return_pct": 7.82,
-        "unrealized_return_pct": 5.95,
-        "counterfactual_return_pct": null,
-        "mfe_pct": 9.13,
-        "mae_pct": 0.0,
-        "holding_days": 4,
-        "marked_at": "2026-12-03T09:21:30.526889+00:00",
-        "original_counterfactual_pct": 5.74,
         "original_counterfactual_status": "OPEN",
         "cro_verdict": "PENDING_FORWARD_BARS"
       }
