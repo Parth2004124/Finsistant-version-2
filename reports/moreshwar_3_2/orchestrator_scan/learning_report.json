@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T00:40:45.301391+00:00",
+  "generated_at_utc": "2026-12-08T02:27:17.192860+00:00",
   "mission": {
     "mission_name": "80-Session +20% Survival Target Mock Test",
     "target_sessions": 80,
@@ -327,7 +327,7 @@
       "ic_tech": -0.1009,
       "ic_fund": -0.0125,
       "note": "rupee_attr_delta=-0.007 (closed=2, open_mtm=5); ic_blend(5D n=6, 1D n=10)=-0.036; net_rupee_loss (\u20b9-876) -> tightening min_conviction; mfe_giveback=5.2% sl_fail=0% -> tightening stop_mult; \u20b9669 rupee drawdown under TAIL_CRASH_DRAWDOWN_RISK -> HIGH-STAKES x1.24; \u20b9344 rupee drawdown under CAPITAL_DESTRUCTION_ROCE -> HIGH-STAKES x1.14",
-      "recorded_at_utc": "2026-12-08T00:40:45.298664+00:00",
+      "recorded_at_utc": "2026-12-08T02:27:17.189617+00:00",
       "attack_multipliers_json": "{\"CAPITAL_DESTRUCTION_ROCE\": 1.1408, \"TAIL_CRASH_DRAWDOWN_RISK\": 1.242}",
       "min_survival_score": 61.2,
       "total_rupees_invested_inr": 20475.77,
@@ -440,7 +440,7 @@
           "survival_score": 89.9,
           "attack_ids_json": "[\"LEVERAGE_SOLVENCY_BOMB\"]",
           "take_profit": null,
-          "recorded_at_utc": "2026-12-08T00:40:45.210670+00:00"
+          "recorded_at_utc": "2026-12-08T02:27:17.030967+00:00"
         },
         {
           "position_id": "POS-20261201-INE050M01012-005",
@@ -464,7 +464,7 @@
           "survival_score": 75.82,
           "attack_ids_json": "[\"TAIL_CRASH_DRAWDOWN_RISK\"]",
           "take_profit": 435.7,
-          "recorded_at_utc": "2026-12-08T00:40:45.210720+00:00"
+          "recorded_at_utc": "2026-12-08T02:27:17.031030+00:00"
         },
         {
           "position_id": "POS-20261201-INE511C01022-003",
@@ -488,7 +488,7 @@
           "survival_score": 93.85,
           "attack_ids_json": "[]",
           "take_profit": 574.9,
-          "recorded_at_utc": "2026-12-08T00:40:45.210736+00:00"
+          "recorded_at_utc": "2026-12-08T02:27:17.031053+00:00"
         },
         {
           "position_id": "POS-20261201-INE545U01014-002",
@@ -512,7 +512,7 @@
           "survival_score": 100.0,
           "attack_ids_json": "[]",
           "take_profit": 245.36,
-          "recorded_at_utc": "2026-12-08T00:40:45.210748+00:00"
+          "recorded_at_utc": "2026-12-08T02:27:17.031069+00:00"
         },
         {
           "position_id": "POS-20261207-INE571B01036-001",
@@ -536,7 +536,7 @@
           "survival_score": 79.45,
           "attack_ids_json": "[\"LEVERAGE_SOLVENCY_BOMB\", \"TAIL_CRASH_DRAWDOWN_RISK\"]",
           "take_profit": 207.67,
-          "recorded_at_utc": "2026-12-08T00:40:45.210763+00:00"
+          "recorded_at_utc": "2026-12-08T02:27:17.031089+00:00"
         }
       ]
     },
