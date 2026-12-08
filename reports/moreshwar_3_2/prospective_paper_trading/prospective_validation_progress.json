@@ -1,21 +1,21 @@
 {
   "prospective_start_date": "2026-11-19",
-  "completed_unseen_sessions": 10,
+  "completed_unseen_sessions": 11,
   "minimum_required_sessions": 60,
   "target_sessions": 120,
-  "progress_to_min_pct": 16.67,
-  "progress_to_target_pct": 8.33,
+  "progress_to_min_pct": 18.33,
+  "progress_to_target_pct": 9.17,
   "validation_complete": false,
   "status_label": "IN_PROGRESS_INCOMPLETE_SAMPLE",
-  "prospective_paper_trades": 10,
+  "prospective_paper_trades": 11,
   "prospective_rejected_orders": 1,
-  "generated_at_utc": "2026-12-04T19:50:58.442661+00:00",
+  "generated_at_utc": "2026-12-08T00:40:44.639159+00:00",
   "configuration_verified": true,
   "configuration_sha256_prefix": "47a30f4bbd004c5f",
   "data_quality_status": "PARTIAL_DIAGNOSTIC_ONLY",
   "live_trading_enabled": false,
-  "benchmark_relative_return_pp": -0.95,
+  "benchmark_relative_return_pp": -0.77,
   "prospective_max_drawdown_pct": 1.33,
   "prospective_rolling_sharpe": null,
-  "sample_adequacy_note": "10 unseen prospective sessions completed (minimum 60, target 120)."
+  "sample_adequacy_note": "11 unseen prospective sessions completed (minimum 60, target 120)."
 }

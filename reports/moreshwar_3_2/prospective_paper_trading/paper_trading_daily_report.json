@@ -1,9 +1,9 @@
 {
   "schema_version": "m3_1_paper_daily_report_v1",
   "release_version": "3.2.0",
-  "generated_at_utc": "2026-12-04T19:50:58.439972+00:00",
-  "trading_date": "2026-12-04",
-  "data_availability_timestamp": "2026-12-04T19:50:56.291720+00:00",
+  "generated_at_utc": "2026-12-08T00:40:44.604603+00:00",
+  "trading_date": "2026-12-07",
+  "data_availability_timestamp": "2026-12-08T00:40:18.160207+00:00",
   "configuration_sha256": "47a30f4bbd004c5f238cf97c549b4d41a10232c4cdf2a4966efecf75bf2d255a",
   "configuration_raw_sha256": "658d17894618de9dc974b8748e1b2d25ba2e8020d5fc4dc99f9855b1a835f068",
   "strategy_identifier": "G_SIMPLE_TREND_BASELINE + EXP_E_COMBINED_EXEC_INTEL",
@@ -24,7 +24,7 @@
   "regime_determination": {
     "raw_regime": "BULL_TREND",
     "confirmed_regime": "BULL_TREND",
-    "confirmation_streak_days": 13,
+    "confirmation_streak_days": 14,
     "confirmation_required_days": 3,
     "allow_new_family_e_entries": true
   },
@@ -34,116 +34,91 @@
     "target_liquid_liquidbees_pct": 10.0,
     "target_gold_pct": 0.0,
     "actual_core_pct": 0.0,
-    "actual_tactical_pct": 45.98,
-    "actual_liquid_pct": 33.96,
-    "actual_cash_pct": 20.06
+    "actual_tactical_pct": 59.89,
+    "actual_liquid_pct": 33.77,
+    "actual_cash_pct": 6.34
   },
   "signals_generated": [
     {
-      "sec_id": "INE048G01026",
-      "symbol": "NAVINFLUOR",
-      "decision": "REJECTED",
-      "reason": "BELOW_EV_HURDLE",
-      "ev_net_bps": 160.03,
-      "hurdle_bps": 161.09
+      "sec_id": "INE545U01014",
+      "symbol": "BANDHANBNK",
+      "decision": "QUEUED_EXIT_NEXT_OPEN",
+      "reason": "CONVICTION_FADE_EXIT"
     },
     {
-      "sec_id": "INE12NJ01018",
-      "symbol": "SAMBHV",
-      "decision": "REJECTED",
-      "reason": "BELOW_EV_HURDLE",
-      "ev_net_bps": 160.21,
-      "hurdle_bps": 241.41
-    },
-    {
-      "sec_id": "INE571B01036",
-      "symbol": "JAYBARMARU",
+      "sec_id": "INE263A01024",
+      "symbol": "BEL",
       "decision": "QUEUED_FOR_NEXT_OPEN",
-      "req_qty": 102,
-      "ref_close": 132.67,
-      "ev_net_bps": 170.64,
-      "hurdle_bps": 121.65
-    },
-    {
-      "sec_id": "INE227C01017",
-      "symbol": "MMFL",
-      "decision": "REJECTED",
-      "reason": "BELOW_EV_HURDLE",
-      "ev_net_bps": 122.33,
-      "hurdle_bps": 260.0
-    },
-    {
-      "sec_id": "INE989A01032",
-      "symbol": "SANGHVIMOV",
-      "decision": "REJECTED",
-      "reason": "BELOW_EV_HURDLE",
-      "ev_net_bps": 121.74,
-      "hurdle_bps": 246.91
-    },
-    {
-      "sec_id": "INE0JYY01029",
-      "symbol": "MWL",
-      "decision": "REJECTED",
-      "reason": "BELOW_EV_HURDLE",
-      "ev_net_bps": 132.37,
-      "hurdle_bps": 172.02
+      "req_qty": 42,
+      "ref_close": 420.9,
+      "ev_net_bps": 164.15,
+      "hurdle_bps": 99.78
     }
   ],
   "simulated_orders_latest_session": [
     {
-      "order_id": "M31P-20261204-SELL-001",
-      "trading_date": "2026-12-04",
-      "signal_timestamp": "2026-12-03T15:30:00+05:30",
-      "execution_timestamp": "2026-12-04T09:15:00+05:30",
+      "order_id": "M31P-20261207-BUY-001",
+      "trading_date": "2026-12-07",
+      "signal_timestamp": "2026-12-04T15:30:00+05:30",
+      "execution_timestamp": "2026-12-07T09:15:00+05:30",
       "strategy_id": "STRAT_ORCH_AGENT_CONSENSUS",
       "instrument_class": "DELIVERY",
-      "sec_id": "INE0W2G01015",
-      "symbol": "SAGILITY",
-      "side": "SELL",
-      "requested_qty": 213.0,
-      "filled_qty": 213.0,
-      "expected_price": 43.99,
-      "actual_exec_price": 43.9644,
-      "gross_value_inr": 9369.87,
-      "slippage_bps": 5.809,
-      "slippage_inr": 5.44,
+      "sec_id": "INE571B01036",
+      "symbol": "JAYBARMARU",
+      "side": "BUY",
+      "requested_qty": 102.0,
+      "filled_qty": 102.0,
+      "expected_price": 132.5,
+      "actual_exec_price": 132.5905,
+      "gross_value_inr": 13515.0,
+      "slippage_bps": 6.831,
+      "slippage_inr": 9.23,
       "brokerage_inr": 0.0,
-      "stt_inr": 9.36,
-      "exchange_fee_inr": 0.28,
+      "stt_inr": 13.52,
+      "exchange_fee_inr": 0.4,
       "sebi_fee_inr": 0.01,
-      "gst_inr": 0.05,
-      "stamp_duty_inr": 0.0,
-      "dp_charge_inr": 15.34,
-      "total_cost_inr": 30.48,
-      "net_value_inr": 9339.39,
+      "gst_inr": 0.07,
+      "stamp_duty_inr": 2.03,
+      "dp_charge_inr": 0.0,
+      "total_cost_inr": 25.27,
+      "net_value_inr": 13540.27,
       "execution_status": "FILLED",
       "rejection_reason": "",
-      "ev_expected_net_bps": 0.0,
-      "ev_hurdle_bps": 200.0,
+      "ev_expected_net_bps": 170.64,
+      "ev_hurdle_bps": 121.65,
       "observation_mode": "PROSPECTIVE_PAPER"
     }
   ],
   "pending_next_session_orders": [
     {
+      "kind": "TACTICAL_SELL",
+      "sec_id": "INE545U01014",
+      "symbol": "BANDHANBNK",
+      "strategy_id": "STRAT_ORCH_AGENT_CONSENSUS",
+      "req_qty": 57,
+      "reason": "CONVICTION_FADE_EXIT",
+      "signal_timestamp": "2026-12-07T15:30:00+05:30"
+    },
+    {
       "kind": "CORE_REBALANCE",
       "target_core_inr": 0.0,
-      "signal_timestamp": "2026-12-04T15:30:00+05:30"
+      "signal_timestamp": "2026-12-07T15:30:00+05:30"
     },
     {
       "kind": "TACTICAL_BUY",
-      "sec_id": "INE571B01036",
-      "symbol": "JAYBARMARU",
+      "sec_id": "INE263A01024",
+      "symbol": "BEL",
       "strategy_id": "STRAT_ORCH_AGENT_CONSENSUS",
-      "req_qty": 102,
-      "expected_price": 132.67,
-      "stop_ratio": 0.14,
+      "req_qty": 42,
+      "expected_price": 420.9,
+      "stop_ratio": 0.08,
       "hold_max_days": 20,
-      "score": 0.844,
-      "ev_net_bps": 170.64,
-      "ev_hurdle_bps": 121.65,
-      "signal_timestamp": "2026-12-04T15:30:00+05:30",
-      "execution_mode": "SPREAD_AWARE",
-      "pre_trade_cost_bps": 54.52,
+      "score": 0.923,
+      "ev_net_bps": 164.15,
+      "ev_hurdle_bps": 99.78,
+      "signal_timestamp": "2026-12-07T15:30:00+05:30",
+      "execution_mode": "NEXT_SESSION_OPEN",
+      "pre_trade_cost_bps": 40.79,
       "matched_rules": [
         "RBLD_01_DATA_INTEGRITY",
         "RBLD_02_DESK_KILL_SWITCH",
@@ -152,139 +127,146 @@
         "RBLD_05_SPREAD_VOL_LIMIT",
         "RBLD_06_CONCENTRATION_CAPS"
       ]
-    },
-    {
-      "kind": "LIQUID_SWEEP",
-      "signal_timestamp": "2026-12-04T15:30:00+05:30"
     }
   ],
   "execution_summary": {
-    "total_orders_all_sessions": 11,
-    "filled_orders": 10,
+    "total_orders_all_sessions": 12,
+    "filled_orders": 11,
     "rejected_orders": 0,
     "failed_orders": 1
   },
   "transaction_costs": {
-    "cumulative_costs_inr": 196.63,
-    "cost_pct_of_gross_traded": 0.1011
+    "cumulative_costs_inr": 221.9,
+    "cost_pct_of_gross_traded": 0.1067
   },
   "portfolio_nav": {
     "initial_capital_inr": 100000.0,
-    "current_nav_inr": 98950.61,
-    "daily_pnl_inr": -379.97,
-    "daily_return_pct": -0.3825,
-    "cumulative_return_pct": -1.0494,
-    "benchmark_niftybees_nav": 99904.83,
-    "benchmark_45_55_nav": 100078.79
+    "current_nav_inr": 99531.06,
+    "daily_pnl_inr": 580.44,
+    "daily_return_pct": 0.5866,
+    "cumulative_return_pct": -0.4689,
+    "benchmark_niftybees_nav": 100299.1,
+    "benchmark_45_55_nav": 100269.13
   },
   "risk_metrics": {
-    "as_of_date": "2026-12-04",
-    "sample_sessions": 10,
+    "as_of_date": "2026-12-07",
+    "sample_sessions": 11,
     "initial_capital_inr": 100000.0,
-    "current_nav_inr": 98950.61,
-    "daily_pnl_inr": -379.97,
-    "daily_return_pct": -0.3825,
-    "cumulative_pnl_inr": -1049.39,
-    "cumulative_return_pct": -1.0494,
+    "current_nav_inr": 99531.06,
+    "daily_pnl_inr": 580.44,
+    "daily_return_pct": 0.5866,
+    "cumulative_pnl_inr": -468.94,
+    "cumulative_return_pct": -0.4689,
     "cagr_pct": null,
-    "cagr_sample_status": "INSUFFICIENT_SAMPLE (10/60 sessions)",
+    "cagr_sample_status": "INSUFFICIENT_SAMPLE (11/60 sessions)",
     "max_drawdown_pct": 1.33,
-    "current_drawdown_pct": 1.33,
+    "current_drawdown_pct": 0.76,
     "rolling_volatility_pct": null,
     "rolling_sharpe": null,
     "rolling_sortino": null,
-    "rolling_ratios_sample_status": "INSUFFICIENT_SAMPLE (10/20 sessions)",
+    "rolling_ratios_sample_status": "INSUFFICIENT_SAMPLE (11/20 sessions)",
     "exposure_by_instrument": [
       {
         "symbol": "LIQUIDBEES",
         "instrument_type": "LIQUID_ETF",
         "sector": "Liquid Cash ETF",
-        "market_value_inr": 33605.7,
-        "weight_pct": 33.96
+        "market_value_inr": 33613.57,
+        "weight_pct": 33.77
       },
       {
         "symbol": "NTPC",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Power",
-        "market_value_inr": 12880.0,
-        "weight_pct": 13.02
+        "market_value_inr": 13150.0,
+        "weight_pct": 13.21
       },
       {
         "symbol": "BANDHANBNK",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Financial Services",
-        "market_value_inr": 8957.55,
-        "weight_pct": 9.05
+        "market_value_inr": 9057.3,
+        "weight_pct": 9.1
       },
       {
         "symbol": "POONAWALLA",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Financial Services",
-        "market_value_inr": 9424.0,
-        "weight_pct": 9.52
+        "market_value_inr": 9633.0,
+        "weight_pct": 9.68
       },
       {
         "symbol": "VSSL",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Metals & Mining",
-        "market_value_inr": 14232.05,
-        "weight_pct": 14.38
+        "market_value_inr": 14274.6,
+        "weight_pct": 14.34
+      },
+      {
+        "symbol": "JAYBARMARU",
+        "instrument_type": "TACTICAL_EQUITY",
+        "sector": "UNKNOWN_SECTOR",
+        "market_value_inr": 13491.54,
+        "weight_pct": 13.56
       }
     ],
     "exposure_by_sector": [
       {
         "sector": "Financial Services",
-        "weight_pct": 18.58
+        "weight_pct": 18.78
       },
       {
         "sector": "Metals & Mining",
-        "weight_pct": 14.38
+        "weight_pct": 14.34
+      },
+      {
+        "sector": "UNKNOWN_SECTOR",
+        "weight_pct": 13.56
       },
       {
         "sector": "Power",
-        "weight_pct": 13.02
+        "weight_pct": 13.21
       }
     ],
     "core_etf_exposure_pct": 0.0,
-    "tactical_equity_exposure_pct": 45.98,
-    "equity_exposure_pct": 45.98,
+    "tactical_equity_exposure_pct": 59.89,
+    "equity_exposure_pct": 59.89,
     "gold_exposure_pct": 0.0,
     "gold_exposure_note": "0.0% \u2014 Frozen config G_SIMPLE_TREND_BASELINE has no Gold ETF (maps 60/30/10 & 45/10/45 to NIFTYBEES / Family E / LIQUIDBEES).",
-    "liquid_allocation_pct": 33.96,
-    "cash_pct": 20.06,
-    "cash_utilisation_pct": 79.94,
-    "max_single_stock_pct": 14.38,
-    "max_sector_exposure_pct": 18.58,
-    "turnover_inr": 194491.28,
-    "turnover_x": 1.945,
-    "total_transaction_costs_inr": 196.63,
-    "cost_pct_of_gross_traded_value": 0.1011,
+    "liquid_allocation_pct": 33.77,
+    "cash_pct": 6.34,
+    "cash_utilisation_pct": 93.66,
+    "max_single_stock_pct": 14.34,
+    "max_sector_exposure_pct": 18.78,
+    "turnover_inr": 208015.51,
+    "turnover_x": 2.08,
+    "total_transaction_costs_inr": 221.9,
+    "cost_pct_of_gross_traded_value": 0.1067,
     "realized_pnl_inr": -821.52,
-    "unrealized_pnl_inr": -339.34,
+    "unrealized_pnl_inr": 232.89,
     "cum_dividends_inr": 0.0,
-    "cum_liquid_yield_inr": 111.47
+    "cum_liquid_yield_inr": 119.68
   },
   "data_quality_state": "PARTIAL_DIAGNOSTIC_ONLY",
   "reconciliation_result": {
     "passed": true,
-    "as_of_date": "2026-12-04",
-    "nav_from_assets_inr": 98950.61,
-    "nav_from_equity_inr": 98950.61,
+    "as_of_date": "2026-12-07",
+    "nav_from_assets_inr": 99531.06,
+    "nav_from_equity_inr": 99531.06,
     "reconciliation_diff_inr": 0.0,
     "nav_diff_inr": 0.0,
     "settlement_diff_inr": 0.0,
     "cost_ledger_diff_inr": 0.0,
     "dividend_ledger_diff_inr": 0.0,
-    "settled_cash_inr": 10511.92,
-    "unsettled_cash_inr": 9339.39,
+    "settled_cash_inr": 6311.04,
+    "unsettled_cash_inr": 0.0,
     "core_value_inr": 0.0,
-    "tactical_value_inr": 45493.6,
-    "liquid_value_inr": 33605.7,
+    "tactical_value_inr": 59606.44,
+    "liquid_value_inr": 33613.57,
     "realized_pnl_inr": -821.52,
-    "unrealized_pnl_inr": -339.34,
+    "unrealized_pnl_inr": 232.89,
     "cum_dividends_inr": 0.0,
-    "cum_liquid_yield_inr": 111.47,
-    "cum_costs_inr": 196.63,
+    "cum_liquid_yield_inr": 119.68,
+    "cum_costs_inr": 221.9,
     "incomplete_checkpoints": [],
     "failure_reasons": []
   },
@@ -292,19 +274,19 @@
   "safe_mode_reason": "",
   "audit_chain": {
     "valid": true,
-    "entries": 11,
-    "head_chain_sha256": "1d04c8ef105575289bb2bbc4af49321ac0b9a23016cfe6779c89c02ac4dd9172"
+    "entries": 12,
+    "head_chain_sha256": "44e857017993598c1b4d8b0f13eba42998b6eb73c17dcc415281e3a58cef2de7"
   },
   "prospective_validation": {
     "prospective_start_date": "2026-11-19",
-    "completed_unseen_sessions": 10,
+    "completed_unseen_sessions": 11,
     "minimum_required_sessions": 60,
     "target_sessions": 120,
-    "progress_to_min_pct": 16.67,
-    "progress_to_target_pct": 8.33,
+    "progress_to_min_pct": 18.33,
+    "progress_to_target_pct": 9.17,
     "validation_complete": false,
     "status_label": "IN_PROGRESS_INCOMPLETE_SAMPLE",
-    "prospective_paper_trades": 10,
+    "prospective_paper_trades": 11,
     "prospective_rejected_orders": 1
   },
   "mission_target_sessions": 80,
@@ -312,30 +294,30 @@
   "allocation_policy": "0% NIFTYBEES / 90% Tactical AI Picks / 10% Liquid (BULL_TREND)",
   "exit_signals": [
     {
-      "sec_id": "INE0W2G01015",
-      "symbol": "SAGILITY",
+      "sec_id": "INE545U01014",
+      "symbol": "BANDHANBNK",
       "action": "SELL",
-      "decision_badge": "ADD",
-      "conviction": 0.784,
-      "survival_score": 45.2,
-      "unrealized_pct": -0.68,
-      "bars_held": 3,
-      "reason": "BEAR_PROSECUTION_DOWNGRADE",
-      "summary": "BEAR_PROSECUTION_DOWNGRADE (ret=-0.68%, MFE=+0.86%, held=3d, surv=45.2)"
+      "decision_badge": "HOLD",
+      "conviction": 0.558,
+      "survival_score": 62.3,
+      "unrealized_pct": -5.96,
+      "bars_held": 4,
+      "reason": "CONVICTION_FADE_EXIT",
+      "summary": "CONVICTION_FADE_EXIT (ret=-5.96%, MFE=+0.76%, held=4d, surv=62.3)"
     }
   ],
   "ems_blotter": {
-    "generated_at_utc": "2026-12-04T19:50:58.409821+00:00",
+    "generated_at_utc": "2026-12-08T00:40:44.575821+00:00",
     "desk_status": "ACTIVE",
     "kill_switch_reasons": [],
     "counts": {
-      "routed": 8,
+      "routed": 11,
       "compliance_blocked": 0,
-      "exceptions": 1
+      "exceptions": 2
     },
     "routed_orders": [
       {
-        "symbol": "SAGILITY",
+        "symbol": "BANDHANBNK",
         "side": "SELL",
         "qty": 0,
         "lifecycle_state": "ROUTED",
@@ -347,26 +329,92 @@
         "blocked_rules": [],
         "pre_trade_tca": {
           "side": "SELL",
-          "arrival_price": 45.1,
-          "order_notional_inr": 45.1,
-          "adv_20d_inr": 1146385169.11,
+          "arrival_price": 158.9,
+          "order_notional_inr": 158.9,
+          "adv_20d_inr": 1555253830.16,
           "adv_participation_pct": 0.0,
-          "hl_range_pct": 2.71,
-          "daily_vol_frac": 0.01672,
+          "hl_range_pct": 2.99,
+          "daily_vol_frac": 0.01854,
           "est_impact_bps": 2.01,
-          "est_spread_bps": 13.55,
+          "est_spread_bps": 14.94,
           "est_statutory_bps": 28.0,
-          "est_total_cost_bps": 43.56,
-          "difficulty_score": 22.7,
+          "est_total_cost_bps": 44.95,
+          "difficulty_score": 25.1,
           "difficulty_tier": "MODERATE",
           "selected_algo": "NEXT_SESSION_OPEN"
         },
-        "evaluated_at_utc": "2026-12-04T19:50:58.409646+00:00"
+        "evaluated_at_utc": "2026-12-08T00:40:44.575535+00:00"
       },
       {
-        "symbol": "NAVINFLUOR",
+        "symbol": "BEL",
         "side": "BUY",
-        "qty": 1,
+        "qty": 35,
+        "lifecycle_state": "ROUTED",
+        "selected_algo": "NEXT_SESSION_OPEN",
+        "matched_rules": [
+          "RBLD_01_DATA_INTEGRITY",
+          "RBLD_02_DESK_KILL_SWITCH",
+          "RBLD_03_PRICE_BAND_DRIFT",
+          "RBLD_04_MIN_LIQUIDITY_ADV",
+          "RBLD_05_SPREAD_VOL_LIMIT",
+          "RBLD_06_CONCENTRATION_CAPS"
+        ],
+        "blocked_rules": [],
+        "pre_trade_tca": {
+          "side": "BUY",
+          "arrival_price": 420.9,
+          "order_notional_inr": 14842.59,
+          "adv_20d_inr": 4321057454.46,
+          "adv_participation_pct": 0.0003,
+          "hl_range_pct": 2.15,
+          "daily_vol_frac": 0.01183,
+          "est_impact_bps": 2.05,
+          "est_spread_bps": 10.74,
+          "est_statutory_bps": 28.0,
+          "est_total_cost_bps": 40.79,
+          "difficulty_score": 17.1,
+          "difficulty_tier": "LOW",
+          "selected_algo": "NEXT_SESSION_OPEN"
+        },
+        "evaluated_at_utc": "2026-12-08T00:40:44.575589+00:00"
+      },
+      {
+        "symbol": "TIMETECHNO",
+        "side": "BUY",
+        "qty": 73,
+        "lifecycle_state": "ROUTED",
+        "selected_algo": "VOLATILITY_ADJUSTED",
+        "matched_rules": [
+          "RBLD_01_DATA_INTEGRITY",
+          "RBLD_02_DESK_KILL_SWITCH",
+          "RBLD_03_PRICE_BAND_DRIFT",
+          "RBLD_04_MIN_LIQUIDITY_ADV",
+          "RBLD_05_SPREAD_VOL_LIMIT",
+          "RBLD_06_CONCENTRATION_CAPS"
+        ],
+        "blocked_rules": [],
+        "pre_trade_tca": {
+          "side": "BUY",
+          "arrival_price": 201.92,
+          "order_notional_inr": 14842.59,
+          "adv_20d_inr": 807316045.88,
+          "adv_participation_pct": 0.0018,
+          "hl_range_pct": 3.62,
+          "daily_vol_frac": 0.03,
+          "est_impact_bps": 2.27,
+          "est_spread_bps": 18.08,
+          "est_statutory_bps": 28.0,
+          "est_total_cost_bps": 48.35,
+          "difficulty_score": 34.9,
+          "difficulty_tier": "MODERATE",
+          "selected_algo": "VOLATILITY_ADJUSTED"
+        },
+        "evaluated_at_utc": "2026-12-08T00:40:44.575612+00:00"
+      },
+      {
+        "symbol": "ENRIN",
+        "side": "BUY",
+        "qty": 4,
         "lifecycle_state": "ROUTED",
         "selected_algo": "LIMIT_ORDER_SIM",
         "matched_rules": [
@@ -380,92 +428,26 @@
         "blocked_rules": [],
         "pre_trade_tca": {
           "side": "BUY",
-          "arrival_price": 10699.0,
-          "order_notional_inr": 14899.59,
-          "adv_20d_inr": 2456289685.88,
-          "adv_participation_pct": 0.0006,
-          "hl_range_pct": 3.03,
-          "daily_vol_frac": 0.02169,
-          "est_impact_bps": 2.11,
-          "est_spread_bps": 15.13,
+          "arrival_price": 3285.0,
+          "order_notional_inr": 14842.59,
+          "adv_20d_inr": 2838314008.77,
+          "adv_participation_pct": 0.0005,
+          "hl_range_pct": 3.74,
+          "daily_vol_frac": 0.02626,
+          "est_impact_bps": 2.13,
+          "est_spread_bps": 18.72,
           "est_statutory_bps": 28.0,
-          "est_total_cost_bps": 45.24,
-          "difficulty_score": 27.1,
+          "est_total_cost_bps": 48.85,
+          "difficulty_score": 33.2,
           "difficulty_tier": "MODERATE",
           "selected_algo": "LIMIT_ORDER_SIM"
         },
-        "evaluated_at_utc": "2026-12-04T19:50:58.409676+00:00"
-      },
-      {
-        "symbol": "SAMBHV",
-        "side": "BUY",
-        "qty": 83,
-        "lifecycle_state": "ROUTED",
-        "selected_algo": "VOLATILITY_ADJUSTED",
-        "matched_rules": [
-          "RBLD_01_DATA_INTEGRITY",
-          "RBLD_02_DESK_KILL_SWITCH",
-          "RBLD_03_PRICE_BAND_DRIFT",
-          "RBLD_04_MIN_LIQUIDITY_ADV",
-          "RBLD_05_SPREAD_VOL_LIMIT",
-          "RBLD_06_CONCENTRATION_CAPS"
-        ],
-        "blocked_rules": [],
-        "pre_trade_tca": {
-          "side": "BUY",
-          "arrival_price": 178.64,
-          "order_notional_inr": 14899.59,
-          "adv_20d_inr": 462358757.14,
-          "adv_participation_pct": 0.0032,
-          "hl_range_pct": 4.44,
-          "daily_vol_frac": 0.03162,
-          "est_impact_bps": 2.38,
-          "est_spread_bps": 22.21,
-          "est_statutory_bps": 28.0,
-          "est_total_cost_bps": 52.59,
-          "difficulty_score": 39.8,
-          "difficulty_tier": "HIGH",
-          "selected_algo": "VOLATILITY_ADJUSTED"
-        },
-        "evaluated_at_utc": "2026-12-04T19:50:58.409693+00:00"
-      },
-      {
-        "symbol": "JAYBARMARU",
-        "side": "BUY",
-        "qty": 112,
-        "lifecycle_state": "ROUTED",
-        "selected_algo": "SPREAD_AWARE",
-        "matched_rules": [
-          "RBLD_01_DATA_INTEGRITY",
-          "RBLD_02_DESK_KILL_SWITCH",
-          "RBLD_03_PRICE_BAND_DRIFT",
-          "RBLD_04_MIN_LIQUIDITY_ADV",
-          "RBLD_05_SPREAD_VOL_LIMIT",
-          "RBLD_06_CONCENTRATION_CAPS"
-        ],
-        "blocked_rules": [],
-        "pre_trade_tca": {
-          "side": "BUY",
-          "arrival_price": 132.67,
-          "order_notional_inr": 14899.59,
-          "adv_20d_inr": 168252272.69,
-          "adv_participation_pct": 0.0089,
-          "hl_range_pct": 4.85,
-          "daily_vol_frac": 0.01471,
-          "est_impact_bps": 2.29,
-          "est_spread_bps": 24.23,
-          "est_statutory_bps": 28.0,
-          "est_total_cost_bps": 54.52,
-          "difficulty_score": 31.6,
-          "difficulty_tier": "HIGH",
-          "selected_algo": "SPREAD_AWARE"
-        },
-        "evaluated_at_utc": "2026-12-04T19:50:58.409709+00:00"
+        "evaluated_at_utc": "2026-12-08T00:40:44.575631+00:00"
       },
       {
         "symbol": "MMFL",
         "side": "BUY",
-        "qty": 22,
+        "qty": 21,
         "lifecycle_state": "ROUTED",
         "selected_algo": "SPREAD_AWARE",
         "matched_rules": [
@@ -479,28 +461,28 @@
         "blocked_rules": [],
         "pre_trade_tca": {
           "side": "BUY",
-          "arrival_price": 673.85,
-          "order_notional_inr": 14899.59,
-          "adv_20d_inr": 282793731.22,
-          "adv_participation_pct": 0.0053,
-          "hl_range_pct": 5.07,
-          "daily_vol_frac": 0.05466,
-          "est_impact_bps": 2.84,
-          "est_spread_bps": 25.36,
+          "arrival_price": 682.05,
+          "order_notional_inr": 14842.59,
+          "adv_20d_inr": 286882903.02,
+          "adv_participation_pct": 0.0052,
+          "hl_range_pct": 5.2,
+          "daily_vol_frac": 0.05461,
+          "est_impact_bps": 2.83,
+          "est_spread_bps": 25.98,
           "est_statutory_bps": 28.0,
-          "est_total_cost_bps": 56.2,
-          "difficulty_score": 56.6,
+          "est_total_cost_bps": 56.81,
+          "difficulty_score": 57.1,
           "difficulty_tier": "HIGH",
           "selected_algo": "SPREAD_AWARE"
         },
-        "evaluated_at_utc": "2026-12-04T19:50:58.409725+00:00"
+        "evaluated_at_utc": "2026-12-08T00:40:44.575649+00:00"
       },
       {
         "symbol": "SANGHVIMOV",
         "side": "BUY",
-        "qty": 37,
+        "qty": 38,
         "lifecycle_state": "ROUTED",
-        "selected_algo": "VOLATILITY_ADJUSTED",
+        "selected_algo": "LIMIT_ORDER_SIM",
         "matched_rules": [
           "RBLD_01_DATA_INTEGRITY",
           "RBLD_02_DESK_KILL_SWITCH",
@@ -512,21 +494,54 @@
         "blocked_rules": [],
         "pre_trade_tca": {
           "side": "BUY",
-          "arrival_price": 394.25,
-          "order_notional_inr": 14899.59,
-          "adv_20d_inr": 119565597.42,
-          "adv_participation_pct": 0.0125,
-          "hl_range_pct": 4.3,
-          "daily_vol_frac": 0.03272,
-          "est_impact_bps": 2.77,
-          "est_spread_bps": 21.49,
+          "arrival_price": 387.0,
+          "order_notional_inr": 14842.59,
+          "adv_20d_inr": 102746829.35,
+          "adv_participation_pct": 0.0144,
+          "hl_range_pct": 4.25,
+          "daily_vol_frac": 0.02507,
+          "est_impact_bps": 2.64,
+          "est_spread_bps": 21.27,
           "est_statutory_bps": 28.0,
-          "est_total_cost_bps": 52.26,
-          "difficulty_score": 40.0,
-          "difficulty_tier": "HIGH",
-          "selected_algo": "VOLATILITY_ADJUSTED"
+          "est_total_cost_bps": 51.91,
+          "difficulty_score": 35.2,
+          "difficulty_tier": "MODERATE",
+          "selected_algo": "LIMIT_ORDER_SIM"
         },
-        "evaluated_at_utc": "2026-12-04T19:50:58.409739+00:00"
+        "evaluated_at_utc": "2026-12-08T00:40:44.575668+00:00"
+      },
+      {
+        "symbol": "VGUARD",
+        "side": "BUY",
+        "qty": 49,
+        "lifecycle_state": "ROUTED",
+        "selected_algo": "NEXT_SESSION_OPEN",
+        "matched_rules": [
+          "RBLD_01_DATA_INTEGRITY",
+          "RBLD_02_DESK_KILL_SWITCH",
+          "RBLD_03_PRICE_BAND_DRIFT",
+          "RBLD_04_MIN_LIQUIDITY_ADV",
+          "RBLD_05_SPREAD_VOL_LIMIT",
+          "RBLD_06_CONCENTRATION_CAPS"
+        ],
+        "blocked_rules": [],
+        "pre_trade_tca": {
+          "side": "BUY",
+          "arrival_price": 300.7,
+          "order_notional_inr": 14842.59,
+          "adv_20d_inr": 181174093.7,
+          "adv_participation_pct": 0.0082,
+          "hl_range_pct": 2.34,
+          "daily_vol_frac": 0.01477,
+          "est_impact_bps": 2.28,
+          "est_spread_bps": 11.69,
+          "est_statutory_bps": 28.0,
+          "est_total_cost_bps": 41.97,
+          "difficulty_score": 20.0,
+          "difficulty_tier": "LOW",
+          "selected_algo": "NEXT_SESSION_OPEN"
+        },
+        "evaluated_at_utc": "2026-12-08T00:40:44.575685+00:00"
       },
       {
         "symbol": "VSSL",
@@ -545,26 +560,92 @@
         "blocked_rules": [],
         "pre_trade_tca": {
           "side": "BUY",
-          "arrival_price": 384.65,
-          "order_notional_inr": 14899.59,
-          "adv_20d_inr": 26737168.01,
-          "adv_participation_pct": 0.0557,
-          "hl_range_pct": 3.39,
-          "daily_vol_frac": 0.01115,
-          "est_impact_bps": 2.56,
-          "est_spread_bps": 16.96,
+          "arrival_price": 385.8,
+          "order_notional_inr": 14842.59,
+          "adv_20d_inr": 26301954.81,
+          "adv_participation_pct": 0.0564,
+          "hl_range_pct": 3.49,
+          "daily_vol_frac": 0.01101,
+          "est_impact_bps": 2.55,
+          "est_spread_bps": 17.45,
           "est_statutory_bps": 28.0,
-          "est_total_cost_bps": 47.52,
-          "difficulty_score": 23.8,
+          "est_total_cost_bps": 48.0,
+          "difficulty_score": 24.2,
           "difficulty_tier": "MODERATE",
           "selected_algo": "LIMIT_ORDER_SIM"
         },
-        "evaluated_at_utc": "2026-12-04T19:50:58.409754+00:00"
+        "evaluated_at_utc": "2026-12-08T00:40:44.575711+00:00"
       },
       {
-        "symbol": "MWL",
+        "symbol": "MILKYMIST",
         "side": "BUY",
-        "qty": 356,
+        "qty": 45,
+        "lifecycle_state": "ROUTED",
+        "selected_algo": "LIMIT_ORDER_SIM",
+        "matched_rules": [
+          "RBLD_01_DATA_INTEGRITY",
+          "RBLD_02_DESK_KILL_SWITCH",
+          "RBLD_03_PRICE_BAND_DRIFT",
+          "RBLD_04_MIN_LIQUIDITY_ADV",
+          "RBLD_05_SPREAD_VOL_LIMIT",
+          "RBLD_06_CONCENTRATION_CAPS"
+        ],
+        "blocked_rules": [],
+        "pre_trade_tca": {
+          "side": "BUY",
+          "arrival_price": 329.4,
+          "order_notional_inr": 14842.59,
+          "adv_20d_inr": 368383312.79,
+          "adv_participation_pct": 0.004,
+          "hl_range_pct": 3.97,
+          "daily_vol_frac": 0.0259,
+          "est_impact_bps": 2.35,
+          "est_spread_bps": 19.86,
+          "est_statutory_bps": 28.0,
+          "est_total_cost_bps": 50.21,
+          "difficulty_score": 34.2,
+          "difficulty_tier": "MODERATE",
+          "selected_algo": "LIMIT_ORDER_SIM"
+        },
+        "evaluated_at_utc": "2026-12-08T00:40:44.575731+00:00"
+      },
+      {
+        "symbol": "POWERMECH",
+        "side": "BUY",
+        "qty": 6,
+        "lifecycle_state": "ROUTED",
+        "selected_algo": "LIMIT_ORDER_SIM",
+        "matched_rules": [
+          "RBLD_01_DATA_INTEGRITY",
+          "RBLD_02_DESK_KILL_SWITCH",
+          "RBLD_03_PRICE_BAND_DRIFT",
+          "RBLD_04_MIN_LIQUIDITY_ADV",
+          "RBLD_05_SPREAD_VOL_LIMIT",
+          "RBLD_06_CONCENTRATION_CAPS"
+        ],
+        "blocked_rules": [],
+        "pre_trade_tca": {
+          "side": "BUY",
+          "arrival_price": 2459.0,
+          "order_notional_inr": 14842.59,
+          "adv_20d_inr": 153770296.44,
+          "adv_participation_pct": 0.0097,
+          "hl_range_pct": 2.74,
+          "daily_vol_frac": 0.01846,
+          "est_impact_bps": 2.38,
+          "est_spread_bps": 13.7,
+          "est_statutory_bps": 28.0,
+          "est_total_cost_bps": 44.08,
+          "difficulty_score": 24.1,
+          "difficulty_tier": "MODERATE",
+          "selected_algo": "LIMIT_ORDER_SIM"
+        },
+        "evaluated_at_utc": "2026-12-08T00:40:44.575749+00:00"
+      },
+      {
+        "symbol": "FILATEX",
+        "side": "BUY",
+        "qty": 127,
         "lifecycle_state": "ROUTED",
         "selected_algo": "SPREAD_AWARE",
         "matched_rules": [
@@ -578,21 +659,21 @@
         "blocked_rules": [],
         "pre_trade_tca": {
           "side": "BUY",
-          "arrival_price": 41.74,
-          "order_notional_inr": 14899.59,
-          "adv_20d_inr": 80496054.27,
-          "adv_participation_pct": 0.0185,
-          "hl_range_pct": 4.51,
-          "daily_vol_frac": 0.02132,
-          "est_impact_bps": 2.61,
-          "est_spread_bps": 22.53,
+          "arrival_price": 116.76,
+          "order_notional_inr": 14842.59,
+          "adv_20d_inr": 413530156.03,
+          "adv_participation_pct": 0.0036,
+          "hl_range_pct": 5.75,
+          "daily_vol_frac": 0.0305,
+          "est_impact_bps": 2.39,
+          "est_spread_bps": 28.75,
           "est_statutory_bps": 28.0,
-          "est_total_cost_bps": 53.14,
-          "difficulty_score": 34.3,
+          "est_total_cost_bps": 59.14,
+          "difficulty_score": 45.2,
           "difficulty_tier": "HIGH",
           "selected_algo": "SPREAD_AWARE"
         },
-        "evaluated_at_utc": "2026-12-04T19:50:58.409768+00:00"
+        "evaluated_at_utc": "2026-12-08T00:40:44.575764+00:00"
       }
     ],
     "compliance_blocked_orders": [],
@@ -604,7 +685,16 @@
         "reasons": [
           "Missing required fundamental field 'roce' (refusing fake default)."
         ],
-        "timestamp_utc": "2026-12-04T19:50:58.406128+00:00"
+        "timestamp_utc": "2026-12-08T00:40:25.596310+00:00"
+      },
+      {
+        "exception_type": "FAILED_DATA_UNAVAILABLE",
+        "symbol": "MEESHO",
+        "source": "ORCHESTRATOR_SHORTLIST",
+        "reasons": [
+          "Missing required fundamental field 'profit_growth' (refusing fake default)."
+        ],
+        "timestamp_utc": "2026-12-08T00:40:25.596322+00:00"
       }
     ],
     "rbld_rules": [
@@ -690,19 +780,19 @@
   "orchestrator_scan_summary": {
     "universe_histories": 1182,
     "valid_eod_bars": 1182,
-    "tech_scored_eligible": 1177,
-    "tech_bullish": 601,
+    "tech_scored_eligible": 1178,
+    "tech_bullish": 611,
     "shortlisted": 30,
-    "agents_ok": 29,
-    "agents_excluded": 1,
-    "agents_failed_data": 1,
-    "adversarial_killed": 11,
-    "exec_buy_approved": 7,
-    "paper_candidates": 7,
+    "agents_ok": 28,
+    "agents_excluded": 2,
+    "agents_failed_data": 2,
+    "adversarial_killed": 6,
+    "exec_buy_approved": 10,
+    "paper_candidates": 10,
     "skipped": {
       "no_bar": 0,
-      "illiquid": 3,
-      "short_history": 2,
+      "illiquid": 4,
+      "short_history": 0,
       "indicator_error": 0,
       "stale_last_bar": 0
     }

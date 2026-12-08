@@ -1,9 +1,9 @@
 {
-  "status": "COMPLETED",
-  "last_checked_date": "2026-12-04",
-  "last_completed_date": "2026-12-04",
-  "last_reason": "Completed session 2026-12-04 cleanly (recon_diff=0.0000 INR)",
+  "status": "WAITING_FOR_DATA",
+  "last_checked_date": "2026-12-08",
+  "last_completed_date": "2026-12-07",
+  "last_reason": "Daily market data for 2026-12-08 not yet available; waiting.",
   "missed_sessions": [],
-  "updated_at_utc": "2026-12-04T19:50:58.442995+00:00",
+  "updated_at_utc": "2026-12-08T00:40:45.205297+00:00",
   "live_trading_enabled": false
 }
