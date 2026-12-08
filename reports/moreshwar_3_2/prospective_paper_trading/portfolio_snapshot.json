@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-08T00:40:44.632599+00:00",
-  "as_of_date": "2026-12-07",
+  "generated_at_utc": "2026-12-08T22:31:50.560322+00:00",
+  "as_of_date": "2026-12-08",
   "engine_state": {
     "engine_state": "RUNNING",
     "safe_mode_reason": "",
@@ -30,124 +30,128 @@
   },
   "reconciliation": {
     "passed": true,
-    "as_of_date": "2026-12-07",
-    "nav_from_assets_inr": 99531.06,
-    "nav_from_equity_inr": 99531.06,
+    "as_of_date": "2026-12-08",
+    "nav_from_assets_inr": 98938.39,
+    "nav_from_equity_inr": 98938.39,
     "reconciliation_diff_inr": 0.0,
     "nav_diff_inr": 0.0,
     "settlement_diff_inr": 0.0,
     "cost_ledger_diff_inr": 0.0,
     "dividend_ledger_diff_inr": 0.0,
-    "settled_cash_inr": 6311.04,
-    "unsettled_cash_inr": 0.0,
+    "settled_cash_inr": 424.51,
+    "unsettled_cash_inr": 9032.7,
     "core_value_inr": 0.0,
-    "tactical_value_inr": 59606.44,
-    "liquid_value_inr": 33613.57,
-    "realized_pnl_inr": -821.52,
-    "unrealized_pnl_inr": 232.89,
+    "tactical_value_inr": 67008.63,
+    "liquid_value_inr": 22472.56,
+    "realized_pnl_inr": -1423.8,
+    "unrealized_pnl_inr": 234.3,
     "cum_dividends_inr": 0.0,
-    "cum_liquid_yield_inr": 119.68,
-    "cum_costs_inr": 221.9,
+    "cum_liquid_yield_inr": 127.9,
+    "cum_costs_inr": 297.57,
     "incomplete_checkpoints": [],
     "failure_reasons": []
   },
   "risk_metrics": {
-    "as_of_date": "2026-12-07",
-    "sample_sessions": 11,
+    "as_of_date": "2026-12-08",
+    "sample_sessions": 12,
     "initial_capital_inr": 100000.0,
-    "current_nav_inr": 99531.06,
-    "daily_pnl_inr": 580.44,
-    "daily_return_pct": 0.5866,
-    "cumulative_pnl_inr": -468.94,
-    "cumulative_return_pct": -0.4689,
+    "current_nav_inr": 98938.39,
+    "daily_pnl_inr": -592.66,
+    "daily_return_pct": -0.5955,
+    "cumulative_pnl_inr": -1061.61,
+    "cumulative_return_pct": -1.0616,
     "cagr_pct": null,
-    "cagr_sample_status": "INSUFFICIENT_SAMPLE (11/60 sessions)",
-    "max_drawdown_pct": 1.33,
-    "current_drawdown_pct": 0.76,
+    "cagr_sample_status": "INSUFFICIENT_SAMPLE (12/60 sessions)",
+    "max_drawdown_pct": 1.35,
+    "current_drawdown_pct": 1.35,
     "rolling_volatility_pct": null,
     "rolling_sharpe": null,
     "rolling_sortino": null,
-    "rolling_ratios_sample_status": "INSUFFICIENT_SAMPLE (11/20 sessions)",
+    "rolling_ratios_sample_status": "INSUFFICIENT_SAMPLE (12/20 sessions)",
     "exposure_by_instrument": [
       {
         "symbol": "LIQUIDBEES",
         "instrument_type": "LIQUID_ETF",
         "sector": "Liquid Cash ETF",
-        "market_value_inr": 33613.57,
-        "weight_pct": 33.77
+        "market_value_inr": 22472.56,
+        "weight_pct": 22.71
       },
       {
         "symbol": "NTPC",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Power",
-        "market_value_inr": 13150.0,
-        "weight_pct": 13.21
-      },
-      {
-        "symbol": "BANDHANBNK",
-        "instrument_type": "TACTICAL_EQUITY",
-        "sector": "Financial Services",
-        "market_value_inr": 9057.3,
-        "weight_pct": 9.1
+        "market_value_inr": 12900.0,
+        "weight_pct": 13.04
       },
       {
         "symbol": "POONAWALLA",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Financial Services",
-        "market_value_inr": 9633.0,
-        "weight_pct": 9.68
+        "market_value_inr": 9594.05,
+        "weight_pct": 9.7
       },
       {
         "symbol": "VSSL",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Metals & Mining",
-        "market_value_inr": 14274.6,
-        "weight_pct": 14.34
+        "market_value_inr": 14246.85,
+        "weight_pct": 14.4
       },
       {
         "symbol": "JAYBARMARU",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "UNKNOWN_SECTOR",
-        "market_value_inr": 13491.54,
-        "weight_pct": 13.56
+        "market_value_inr": 13488.48,
+        "weight_pct": 13.63
+      },
+      {
+        "symbol": "BEL",
+        "instrument_type": "TACTICAL_EQUITY",
+        "sector": "Capital Goods",
+        "market_value_inr": 16779.25,
+        "weight_pct": 16.96
       }
     ],
     "exposure_by_sector": [
       {
-        "sector": "Financial Services",
-        "weight_pct": 18.78
+        "sector": "Capital Goods",
+        "weight_pct": 16.96
       },
       {
         "sector": "Metals & Mining",
-        "weight_pct": 14.34
+        "weight_pct": 14.4
       },
       {
         "sector": "UNKNOWN_SECTOR",
-        "weight_pct": 13.56
+        "weight_pct": 13.63
       },
       {
         "sector": "Power",
-        "weight_pct": 13.21
+        "weight_pct": 13.04
+      },
+      {
+        "sector": "Financial Services",
+        "weight_pct": 9.7
       }
     ],
     "core_etf_exposure_pct": 0.0,
-    "tactical_equity_exposure_pct": 59.89,
-    "equity_exposure_pct": 59.89,
+    "tactical_equity_exposure_pct": 67.73,
+    "equity_exposure_pct": 67.73,
     "gold_exposure_pct": 0.0,
     "gold_exposure_note": "0.0% \u2014 Frozen config G_SIMPLE_TREND_BASELINE has no Gold ETF (maps 60/30/10 & 45/10/45 to NIFTYBEES / Family E / LIQUIDBEES).",
-    "liquid_allocation_pct": 33.77,
-    "cash_pct": 6.34,
-    "cash_utilisation_pct": 93.66,
-    "max_single_stock_pct": 14.34,
-    "max_sector_exposure_pct": 18.78,
-    "turnover_inr": 208015.51,
-    "turnover_x": 2.08,
-    "total_transaction_costs_inr": 221.9,
-    "cost_pct_of_gross_traded_value": 0.1067,
-    "realized_pnl_inr": -821.52,
-    "unrealized_pnl_inr": 232.89,
+    "liquid_allocation_pct": 22.71,
+    "cash_pct": 9.56,
+    "cash_utilisation_pct": 90.44,
+    "max_single_stock_pct": 16.96,
+    "max_sector_exposure_pct": 16.96,
+    "turnover_inr": 245219.22,
+    "turnover_x": 2.452,
+    "total_transaction_costs_inr": 297.57,
+    "cost_pct_of_gross_traded_value": 0.1213,
+    "realized_pnl_inr": -1423.8,
+    "unrealized_pnl_inr": 234.3,
     "cum_dividends_inr": 0.0,
-    "cum_liquid_yield_inr": 119.68
+    "cum_liquid_yield_inr": 127.9
   },
   "open_holdings": [
     {
@@ -158,14 +162,14 @@
       "sector": "Liquid Cash ETF",
       "industry": "Overnight TREPS ETF",
       "strategy_id": "G_SIMPLE_TREND_BASELINE",
-      "qty": 33.6139,
-      "avg_entry_price": 998.0057,
+      "qty": 22.4728,
+      "avg_entry_price": 997.762,
       "last_price": 999.99,
-      "market_value_inr": 33613.57,
-      "cost_basis_inr": 33546.88,
-      "unrealized_pnl_inr": -52.99,
+      "market_value_inr": 22472.56,
+      "cost_basis_inr": 22422.49,
+      "unrealized_pnl_inr": -77.83,
       "sl_price": 0.0,
-      "entry_date": "2026-12-07"
+      "entry_date": "2026-12-08"
     },
     {
       "position_id": "POS-20261123-INE733E01010-002",
@@ -180,14 +184,14 @@
       "exit_date": "",
       "qty": 40.0,
       "avg_entry_price": 323.0313875,
-      "last_price": 328.75,
+      "last_price": 322.5,
       "cost_basis_inr": 12936.5818,
       "buy_exec_notional_inr": 12921.2555,
       "buy_total_cost_inr": 20.5818,
       "sl_price": 297.1888765,
       "atr_entry": 9.939427307692307,
       "max_price": 335.35,
-      "bars_held": 10,
+      "bars_held": 11,
       "hold_max_days": 120,
       "be_locked": 0,
       "mae_pct": -2.950607237818337,
@@ -197,41 +201,8 @@
       "exit_reason": "",
       "entry_regime": "BULL_TREND",
       "exit_regime": "",
-      "market_value_inr": 13150.0,
-      "unrealized_pnl_inr": 213.42
-    },
-    {
-      "position_id": "POS-20261201-INE545U01014-002",
-      "instrument_type": "TACTICAL_EQUITY",
-      "sec_id": "INE545U01014",
-      "symbol": "BANDHANBNK",
-      "sector": "Financial Services",
-      "industry": "Financial Services",
-      "strategy_id": "STRAT_ORCH_AGENT_CONSENSUS",
-      "status": "OPEN",
-      "entry_date": "2026-12-01",
-      "exit_date": "",
-      "qty": 57.0,
-      "avg_entry_price": 168.9693561403509,
-      "last_price": 158.9,
-      "cost_basis_inr": 9642.6769,
-      "buy_exec_notional_inr": 9631.2533,
-      "buy_total_cost_inr": 13.2907,
-      "sl_price": 145.31364628070176,
-      "atr_entry": 9.098349946018896,
-      "max_price": 170.25,
-      "bars_held": 5,
-      "hold_max_days": 20,
-      "be_locked": 0,
-      "mae_pct": -8.40350964500124,
-      "mfe_pct": 0.7579148603640062,
-      "dividends_received_inr": 0.0,
-      "realized_pnl_inr": 0.0,
-      "exit_reason": "",
-      "entry_regime": "BULL_TREND",
-      "exit_regime": "",
-      "market_value_inr": 9057.3,
-      "unrealized_pnl_inr": -585.38
+      "market_value_inr": 12900.0,
+      "unrealized_pnl_inr": -36.58
     },
     {
       "position_id": "POS-20261201-INE511C01022-003",
@@ -246,14 +217,14 @@
       "exit_date": "",
       "qty": 19.0,
       "avg_entry_price": 502.76319473684214,
-      "last_price": 507.0,
+      "last_price": 504.95,
       "cost_basis_inr": 9563.829600000001,
       "buy_exec_notional_inr": 9552.5007,
       "buy_total_cost_inr": 13.6649,
       "sl_price": 462.5421391578948,
       "atr_entry": 15.469636761133604,
       "max_price": 522.0,
-      "bars_held": 5,
+      "bars_held": 6,
       "hold_max_days": 20,
       "be_locked": 0,
       "mae_pct": -2.528664562149685,
@@ -263,8 +234,8 @@
       "exit_reason": "",
       "entry_regime": "BULL_TREND",
       "exit_regime": "",
-      "market_value_inr": 9633.0,
-      "unrealized_pnl_inr": 69.17
+      "market_value_inr": 9594.05,
+      "unrealized_pnl_inr": 30.22
     },
     {
       "position_id": "POS-20261201-INE050M01012-005",
@@ -279,14 +250,14 @@
       "exit_date": "",
       "qty": 37.0,
       "avg_entry_price": 368.13641891891893,
-      "last_price": 385.8,
+      "last_price": 385.05,
       "cost_basis_inr": 13637.2041,
       "buy_exec_notional_inr": 13621.0475,
       "buy_total_cost_inr": 19.3541,
       "sl_price": 334.28038501662166,
       "atr_entry": 13.021551500883575,
       "max_price": 395.0,
-      "bars_held": 5,
+      "bars_held": 6,
       "hold_max_days": 20,
       "be_locked": 0,
       "mae_pct": -0.797644234042949,
@@ -296,8 +267,8 @@
       "exit_reason": "",
       "entry_regime": "BULL_TREND",
       "exit_regime": "",
-      "market_value_inr": 14274.6,
-      "unrealized_pnl_inr": 637.4
+      "market_value_inr": 14246.85,
+      "unrealized_pnl_inr": 609.65
     },
     {
       "position_id": "POS-20261207-INE571B01036-001",
@@ -312,65 +283,74 @@
       "exit_date": "",
       "qty": 102.0,
       "avg_entry_price": 132.59051078431372,
-      "last_price": 132.27,
+      "last_price": 132.24,
       "cost_basis_inr": 13540.2707,
       "buy_exec_notional_inr": 13524.2321,
       "buy_total_cost_inr": 25.2707,
       "sl_price": 114.0278392745098,
       "atr_entry": 7.139489042232278,
       "max_price": 133.5,
-      "bars_held": 1,
+      "bars_held": 2,
       "hold_max_days": 20,
       "be_locked": 0,
-      "mae_pct": -1.3881165201239054,
+      "mae_pct": -3.8241882879250455,
       "mfe_pct": 0.6859383905427174,
       "dividends_received_inr": 0.0,
       "realized_pnl_inr": 0.0,
       "exit_reason": "",
       "entry_regime": "BULL_TREND",
       "exit_regime": "",
-      "market_value_inr": 13491.54,
-      "unrealized_pnl_inr": -48.73
+      "market_value_inr": 13488.48,
+      "unrealized_pnl_inr": -51.79
+    },
+    {
+      "position_id": "POS-20261208-INE263A01024-003",
+      "instrument_type": "TACTICAL_EQUITY",
+      "sec_id": "INE263A01024",
+      "symbol": "BEL",
+      "sector": "Capital Goods",
+      "industry": "Capital Goods",
+      "strategy_id": "STRAT_ORCH_AGENT_CONSENSUS",
+      "status": "OPEN",
+      "entry_date": "2026-12-08",
+      "exit_date": "",
+      "qty": 41.0,
+      "avg_entry_price": 414.59642439024384,
+      "last_price": 409.25,
+      "cost_basis_inr": 17018.619,
+      "buy_exec_notional_inr": 16998.4534,
+      "buy_total_cost_inr": 28.219,
+      "sl_price": 381.42871043902437,
+      "atr_entry": 12.75681305816135,
+      "max_price": 414.59642439024384,
+      "bars_held": 1,
+      "hold_max_days": 20,
+      "be_locked": 0,
+      "mae_pct": -2.989997901809105,
+      "mfe_pct": 0.0,
+      "dividends_received_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "exit_reason": "",
+      "entry_regime": "BULL_TREND",
+      "exit_regime": "",
+      "market_value_inr": 16779.25,
+      "unrealized_pnl_inr": -239.37
     }
   ],
   "pending_next_session_orders": [
     {
       "kind": "TACTICAL_SELL",
-      "sec_id": "INE545U01014",
-      "symbol": "BANDHANBNK",
+      "sec_id": "INE733E01010",
+      "symbol": "NTPC",
       "strategy_id": "STRAT_ORCH_AGENT_CONSENSUS",
-      "req_qty": 57,
-      "reason": "CONVICTION_FADE_EXIT",
-      "signal_timestamp": "2026-12-07T15:30:00+05:30"
+      "req_qty": 40,
+      "reason": "TIME_DECAY_STAGNANT",
+      "signal_timestamp": "2026-12-08T15:30:00+05:30"
     },
     {
       "kind": "CORE_REBALANCE",
       "target_core_inr": 0.0,
-      "signal_timestamp": "2026-12-07T15:30:00+05:30"
-    },
-    {
-      "kind": "TACTICAL_BUY",
-      "sec_id": "INE263A01024",
-      "symbol": "BEL",
-      "strategy_id": "STRAT_ORCH_AGENT_CONSENSUS",
-      "req_qty": 42,
-      "expected_price": 420.9,
-      "stop_ratio": 0.08,
-      "hold_max_days": 20,
-      "score": 0.923,
-      "ev_net_bps": 164.15,
-      "ev_hurdle_bps": 99.78,
-      "signal_timestamp": "2026-12-07T15:30:00+05:30",
-      "execution_mode": "NEXT_SESSION_OPEN",
-      "pre_trade_cost_bps": 40.79,
-      "matched_rules": [
-        "RBLD_01_DATA_INTEGRITY",
-        "RBLD_02_DESK_KILL_SWITCH",
-        "RBLD_03_PRICE_BAND_DRIFT",
-        "RBLD_04_MIN_LIQUIDITY_ADV",
-        "RBLD_05_SPREAD_VOL_LIMIT",
-        "RBLD_06_CONCENTRATION_CAPS"
-      ]
+      "signal_timestamp": "2026-12-08T15:30:00+05:30"
     }
   ]
 }

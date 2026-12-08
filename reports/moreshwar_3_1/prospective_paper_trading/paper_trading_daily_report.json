@@ -1,9 +1,9 @@
 {
   "schema_version": "m3_1_paper_daily_report_v1",
   "release_version": "3.1.0-rc1",
-  "generated_at_utc": "2026-12-08T00:39:42.407161+00:00",
-  "trading_date": "2026-12-04",
-  "data_availability_timestamp": "2026-12-08T00:39:42.380577+00:00",
+  "generated_at_utc": "2026-12-08T22:31:17.474869+00:00",
+  "trading_date": "2026-12-07",
+  "data_availability_timestamp": "2026-12-08T22:31:17.438577+00:00",
   "configuration_sha256": "47a30f4bbd004c5f238cf97c549b4d41a10232c4cdf2a4966efecf75bf2d255a",
   "configuration_raw_sha256": "658d17894618de9dc974b8748e1b2d25ba2e8020d5fc4dc99f9855b1a835f068",
   "strategy_identifier": "G_SIMPLE_TREND_BASELINE + EXP_E_COMBINED_EXEC_INTEL",
@@ -24,7 +24,7 @@
   "regime_determination": {
     "raw_regime": "BULL_TREND",
     "confirmed_regime": "BULL_TREND",
-    "confirmation_streak_days": 13,
+    "confirmation_streak_days": 14,
     "confirmation_required_days": 3,
     "allow_new_family_e_entries": true
   },
@@ -33,18 +33,18 @@
     "target_tactical_family_e_pct": 30.0,
     "target_liquid_liquidbees_pct": 10.0,
     "target_gold_pct": 0.0,
-    "actual_core_pct": 61.38,
-    "actual_tactical_pct": 26.47,
-    "actual_liquid_pct": 7.08,
-    "actual_cash_pct": 5.06
+    "actual_core_pct": 61.23,
+    "actual_tactical_pct": 26.7,
+    "actual_liquid_pct": 7.04,
+    "actual_cash_pct": 5.03
   },
   "signals_generated": [],
   "simulated_orders_latest_session": [],
   "pending_next_session_orders": [
     {
       "kind": "CORE_REBALANCE",
-      "target_core_inr": 61049.87,
-      "signal_timestamp": "2026-12-04T15:30:00+05:30"
+      "target_core_inr": 61342.29,
+      "signal_timestamp": "2026-12-07T15:30:00+05:30"
     }
   ],
   "execution_summary": {
@@ -59,109 +59,109 @@
   },
   "portfolio_nav": {
     "initial_capital_inr": 100000.0,
-    "current_nav_inr": 99126.0,
-    "daily_pnl_inr": 429.71,
-    "daily_return_pct": 0.4354,
-    "cumulative_return_pct": -0.874,
-    "benchmark_niftybees_nav": 99904.83,
-    "benchmark_45_55_nav": 100078.79
+    "current_nav_inr": 99770.3,
+    "daily_pnl_inr": 644.3,
+    "daily_return_pct": 0.65,
+    "cumulative_return_pct": -0.2297,
+    "benchmark_niftybees_nav": 100299.1,
+    "benchmark_45_55_nav": 100269.13
   },
   "risk_metrics": {
-    "as_of_date": "2026-12-04",
-    "sample_sessions": 10,
+    "as_of_date": "2026-12-07",
+    "sample_sessions": 11,
     "initial_capital_inr": 100000.0,
-    "current_nav_inr": 99126.0,
-    "daily_pnl_inr": 429.71,
-    "daily_return_pct": 0.4354,
-    "cumulative_pnl_inr": -874.0,
-    "cumulative_return_pct": -0.874,
+    "current_nav_inr": 99770.3,
+    "daily_pnl_inr": 644.3,
+    "daily_return_pct": 0.65,
+    "cumulative_pnl_inr": -229.7,
+    "cumulative_return_pct": -0.2297,
     "cagr_pct": null,
-    "cagr_sample_status": "INSUFFICIENT_SAMPLE (10/60 sessions)",
+    "cagr_sample_status": "INSUFFICIENT_SAMPLE (11/60 sessions)",
     "max_drawdown_pct": 1.97,
-    "current_drawdown_pct": 0.88,
+    "current_drawdown_pct": 0.24,
     "rolling_volatility_pct": null,
     "rolling_sharpe": null,
     "rolling_sortino": null,
-    "rolling_ratios_sample_status": "INSUFFICIENT_SAMPLE (10/20 sessions)",
+    "rolling_ratios_sample_status": "INSUFFICIENT_SAMPLE (11/20 sessions)",
     "exposure_by_instrument": [
       {
         "symbol": "NIFTYBEES",
         "instrument_type": "CORE_ETF",
         "sector": "Index Core ETF",
-        "market_value_inr": 60845.58,
-        "weight_pct": 61.38
+        "market_value_inr": 61085.7,
+        "weight_pct": 61.23
       },
       {
         "symbol": "LIQUIDBEES",
         "instrument_type": "LIQUID_ETF",
         "sector": "Liquid Cash ETF",
-        "market_value_inr": 7021.39,
-        "weight_pct": 7.08
+        "market_value_inr": 7023.03,
+        "weight_pct": 7.04
       },
       {
         "symbol": "CASTROLIND",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Oil Gas & Consumable Fuels",
-        "market_value_inr": 6637.75,
-        "weight_pct": 6.7
+        "market_value_inr": 6698.3,
+        "weight_pct": 6.71
       },
       {
         "symbol": "GAIL",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Oil Gas & Consumable Fuels",
-        "market_value_inr": 6729.8,
-        "weight_pct": 6.79
+        "market_value_inr": 6874.35,
+        "weight_pct": 6.89
       },
       {
         "symbol": "INDIANB",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Financial Services",
-        "market_value_inr": 6393.8,
-        "weight_pct": 6.45
+        "market_value_inr": 6491.1,
+        "weight_pct": 6.51
       },
       {
         "symbol": "UNIONBANK",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Financial Services",
-        "market_value_inr": 6478.07,
-        "weight_pct": 6.54
+        "market_value_inr": 6578.2,
+        "weight_pct": 6.59
       }
     ],
     "exposure_by_sector": [
       {
         "sector": "Oil Gas & Consumable Fuels",
-        "weight_pct": 13.49
+        "weight_pct": 13.6
       },
       {
         "sector": "Financial Services",
-        "weight_pct": 12.99
+        "weight_pct": 13.1
       }
     ],
-    "core_etf_exposure_pct": 61.38,
-    "tactical_equity_exposure_pct": 26.47,
-    "equity_exposure_pct": 87.85,
+    "core_etf_exposure_pct": 61.23,
+    "tactical_equity_exposure_pct": 26.7,
+    "equity_exposure_pct": 87.93,
     "gold_exposure_pct": 0.0,
     "gold_exposure_note": "0.0% \u2014 Frozen config G_SIMPLE_TREND_BASELINE has no Gold ETF (maps 60/30/10 & 45/10/45 to NIFTYBEES / Family E / LIQUIDBEES).",
-    "liquid_allocation_pct": 7.08,
-    "cash_pct": 5.06,
-    "cash_utilisation_pct": 94.94,
-    "max_single_stock_pct": 6.79,
-    "max_sector_exposure_pct": 13.49,
+    "liquid_allocation_pct": 7.04,
+    "cash_pct": 5.03,
+    "cash_utilisation_pct": 94.97,
+    "max_single_stock_pct": 6.89,
+    "max_sector_exposure_pct": 13.6,
     "turnover_inr": 118230.99,
     "turnover_x": 1.182,
     "total_transaction_costs_inr": 97.84,
     "cost_pct_of_gross_traded_value": 0.0828,
     "realized_pnl_inr": -133.62,
-    "unrealized_pnl_inr": -748.94,
+    "unrealized_pnl_inr": -106.36,
     "cum_dividends_inr": 0.0,
-    "cum_liquid_yield_inr": 8.57
+    "cum_liquid_yield_inr": 10.29
   },
   "data_quality_state": "PARTIAL_DIAGNOSTIC_ONLY",
   "reconciliation_result": {
     "passed": true,
-    "as_of_date": "2026-12-04",
-    "nav_from_assets_inr": 99126.0,
-    "nav_from_equity_inr": 99126.0,
+    "as_of_date": "2026-12-07",
+    "nav_from_assets_inr": 99770.3,
+    "nav_from_equity_inr": 99770.3,
     "reconciliation_diff_inr": 0.0,
     "nav_diff_inr": 0.0,
     "settlement_diff_inr": 0.0,
@@ -169,13 +169,13 @@
     "dividend_ledger_diff_inr": 0.0,
     "settled_cash_inr": 5019.62,
     "unsettled_cash_inr": 0.0,
-    "core_value_inr": 60845.58,
-    "tactical_value_inr": 26239.42,
-    "liquid_value_inr": 7021.39,
+    "core_value_inr": 61085.7,
+    "tactical_value_inr": 26641.95,
+    "liquid_value_inr": 7023.03,
     "realized_pnl_inr": -133.62,
-    "unrealized_pnl_inr": -748.94,
+    "unrealized_pnl_inr": -106.36,
     "cum_dividends_inr": 0.0,
-    "cum_liquid_yield_inr": 8.57,
+    "cum_liquid_yield_inr": 10.29,
     "cum_costs_inr": 97.84,
     "incomplete_checkpoints": [],
     "failure_reasons": []
@@ -184,16 +184,16 @@
   "safe_mode_reason": "",
   "audit_chain": {
     "valid": true,
-    "entries": 13,
-    "head_chain_sha256": "14400230bd10c8d9083a6f84d3cff6a9c14caa0a2f09d58c5cada37bd5bbfad1"
+    "entries": 14,
+    "head_chain_sha256": "a880a7d19f1e45dc4ca7558ac23742a3b8696941c18f041c52f8ac0d5bedc1e2"
   },
   "prospective_validation": {
     "prospective_start_date": "2026-11-19",
-    "completed_unseen_sessions": 10,
+    "completed_unseen_sessions": 11,
     "minimum_required_sessions": 60,
     "target_sessions": 120,
-    "progress_to_min_pct": 16.67,
-    "progress_to_target_pct": 8.33,
+    "progress_to_min_pct": 18.33,
+    "progress_to_target_pct": 9.17,
     "validation_complete": false,
     "status_label": "IN_PROGRESS_INCOMPLETE_SAMPLE",
     "prospective_paper_trades": 7,

@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-08T00:39:42.409159+00:00",
-  "as_of_date": "2026-12-04",
+  "generated_at_utc": "2026-12-08T22:31:17.478665+00:00",
+  "as_of_date": "2026-12-07",
   "overall_health": "HEALTHY",
   "should_enter_safe_mode": false,
   "safe_mode_triggers": [],
@@ -11,11 +11,11 @@
   },
   "alerts": [
     {
-      "alert_id": "ALT-C07D8F8AE2",
+      "alert_id": "ALT-A6BCFB349B",
       "code": "DIAGNOSTIC_INDEX_DATA_BOUNDARY",
       "severity": "INFO",
-      "timestamp": "2026-12-08T00:39:42.405530+00:00",
-      "as_of_date": "2026-12-04",
+      "timestamp": "2026-12-08T22:31:17.472238+00:00",
+      "as_of_date": "2026-12-07",
       "affected_component": "market_data_validation",
       "observed_value": "PARTIAL_DIAGNOSTIC_ONLY",
       "threshold": "OK",
@@ -25,7 +25,7 @@
     }
   ],
   "prompt4_advisory_health": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "advisory_status": "NORMAL_OPERATING",
     "live_execution_enabled": false,
     "alerts": []
