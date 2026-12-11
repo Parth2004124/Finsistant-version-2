@@ -1,9 +1,9 @@
 {
   "status": "WAITING_FOR_DATA",
-  "last_checked_date": "2026-12-09",
-  "last_completed_date": "2026-12-08",
-  "last_reason": "Daily market data for 2026-12-09 not yet available; waiting.",
+  "last_checked_date": "2026-12-10",
+  "last_completed_date": "2026-12-09",
+  "last_reason": "Daily market data for 2026-12-10 not yet available; waiting.",
   "missed_sessions": [],
-  "updated_at_utc": "2026-12-10T04:28:03.439089+00:00",
+  "updated_at_utc": "2026-12-11T04:33:27.202334+00:00",
   "live_trading_enabled": false
 }

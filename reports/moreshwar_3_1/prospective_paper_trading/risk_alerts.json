@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-10T01:37:58.075134+00:00",
-  "as_of_date": "2026-12-08",
+  "generated_at_utc": "2026-12-11T04:33:27.117085+00:00",
+  "as_of_date": "2026-12-09",
   "overall_health": "HEALTHY",
   "should_enter_safe_mode": false,
   "safe_mode_triggers": [],
@@ -11,11 +11,11 @@
   },
   "alerts": [
     {
-      "alert_id": "ALT-EFD1BE3035",
+      "alert_id": "ALT-F80AAB2A91",
       "code": "DIAGNOSTIC_INDEX_DATA_BOUNDARY",
       "severity": "INFO",
-      "timestamp": "2026-12-10T01:37:58.070493+00:00",
-      "as_of_date": "2026-12-08",
+      "timestamp": "2026-12-11T04:33:27.111074+00:00",
+      "as_of_date": "2026-12-09",
       "affected_component": "market_data_validation",
       "observed_value": "PARTIAL_DIAGNOSTIC_ONLY",
       "threshold": "OK",
@@ -25,14 +25,14 @@
     }
   ],
   "prompt4_advisory_health": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "advisory_status": "EDGE_DETERIORATION_WARNING",
     "live_execution_enabled": false,
     "alerts": [
       {
         "code": "RISING_TXN_COST_DRAG",
         "level": "WARNING",
-        "detail": "cost_pct_gross=39.7%"
+        "detail": "cost_pct_gross=80.8%"
       }
     ]
   }
