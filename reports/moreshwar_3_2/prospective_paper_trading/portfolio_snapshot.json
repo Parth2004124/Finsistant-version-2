@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-11T04:33:38.522549+00:00",
-  "as_of_date": "2026-12-10",
+  "generated_at_utc": "2026-12-12T04:23:43.552648+00:00",
+  "as_of_date": "2026-12-11",
   "engine_state": {
     "engine_state": "RUNNING",
     "safe_mode_reason": "",
@@ -30,117 +30,139 @@
   },
   "reconciliation": {
     "passed": true,
-    "as_of_date": "2026-12-10",
-    "nav_from_assets_inr": 99217.87,
-    "nav_from_equity_inr": 99217.87,
+    "as_of_date": "2026-12-11",
+    "nav_from_assets_inr": 98002.65,
+    "nav_from_equity_inr": 98002.65,
     "reconciliation_diff_inr": 0.0,
     "nav_diff_inr": 0.0,
     "settlement_diff_inr": 0.0,
     "cost_ledger_diff_inr": 0.0,
     "dividend_ledger_diff_inr": 0.0,
-    "settled_cash_inr": 651.47,
-    "unsettled_cash_inr": 22266.61,
+    "settled_cash_inr": 1712.99,
+    "unsettled_cash_inr": 0.0,
     "core_value_inr": 0.0,
-    "tactical_value_inr": 53816.25,
-    "liquid_value_inr": 22483.54,
+    "tactical_value_inr": 73800.4,
+    "liquid_value_inr": 22489.26,
     "realized_pnl_inr": -2333.04,
-    "unrealized_pnl_inr": 1412.03,
+    "unrealized_pnl_inr": 191.32,
     "cum_dividends_inr": 0.0,
-    "cum_liquid_yield_inr": 138.88,
-    "cum_costs_inr": 435.1,
+    "cum_liquid_yield_inr": 144.37,
+    "cum_costs_inr": 464.08,
     "incomplete_checkpoints": [],
     "failure_reasons": []
   },
   "risk_metrics": {
-    "as_of_date": "2026-12-10",
-    "sample_sessions": 14,
+    "as_of_date": "2026-12-11",
+    "sample_sessions": 15,
     "initial_capital_inr": 100000.0,
-    "current_nav_inr": 99217.87,
-    "daily_pnl_inr": 887.9,
-    "daily_return_pct": 0.903,
-    "cumulative_pnl_inr": -782.13,
-    "cumulative_return_pct": -0.7821,
+    "current_nav_inr": 98002.65,
+    "daily_pnl_inr": -1215.22,
+    "daily_return_pct": -1.2248,
+    "cumulative_pnl_inr": -1997.35,
+    "cumulative_return_pct": -1.9974,
     "cagr_pct": null,
-    "cagr_sample_status": "INSUFFICIENT_SAMPLE (14/60 sessions)",
-    "max_drawdown_pct": 1.95,
-    "current_drawdown_pct": 1.07,
+    "cagr_sample_status": "INSUFFICIENT_SAMPLE (15/60 sessions)",
+    "max_drawdown_pct": 2.28,
+    "current_drawdown_pct": 2.28,
     "rolling_volatility_pct": null,
     "rolling_sharpe": null,
     "rolling_sortino": null,
-    "rolling_ratios_sample_status": "INSUFFICIENT_SAMPLE (14/20 sessions)",
+    "rolling_ratios_sample_status": "INSUFFICIENT_SAMPLE (15/20 sessions)",
     "exposure_by_instrument": [
       {
         "symbol": "LIQUIDBEES",
         "instrument_type": "LIQUID_ETF",
         "sector": "Liquid Cash ETF",
-        "market_value_inr": 22483.54,
-        "weight_pct": 22.66
+        "market_value_inr": 22489.26,
+        "weight_pct": 22.95
       },
       {
         "symbol": "VSSL",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Metals & Mining",
-        "market_value_inr": 14833.3,
-        "weight_pct": 14.95
+        "market_value_inr": 13788.05,
+        "weight_pct": 14.07
       },
       {
         "symbol": "BEL",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Capital Goods",
-        "market_value_inr": 17191.3,
-        "weight_pct": 17.33
+        "market_value_inr": 17261.0,
+        "weight_pct": 17.61
       },
       {
         "symbol": "HONASA",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Fast Moving Consumer Goods",
-        "market_value_inr": 9272.65,
-        "weight_pct": 9.35
+        "market_value_inr": 8947.95,
+        "weight_pct": 9.13
       },
       {
         "symbol": "POWERMECH",
         "instrument_type": "TACTICAL_EQUITY",
         "sector": "Construction",
-        "market_value_inr": 12519.0,
-        "weight_pct": 12.62
+        "market_value_inr": 12297.0,
+        "weight_pct": 12.55
+      },
+      {
+        "symbol": "GLAXO",
+        "instrument_type": "TACTICAL_EQUITY",
+        "sector": "Healthcare",
+        "market_value_inr": 8654.4,
+        "weight_pct": 8.83
+      },
+      {
+        "symbol": "DEEPAKNTR",
+        "instrument_type": "TACTICAL_EQUITY",
+        "sector": "Chemicals",
+        "market_value_inr": 12852.0,
+        "weight_pct": 13.11
       }
     ],
     "exposure_by_sector": [
       {
         "sector": "Capital Goods",
-        "weight_pct": 17.33
+        "weight_pct": 17.61
       },
       {
         "sector": "Metals & Mining",
-        "weight_pct": 14.95
+        "weight_pct": 14.07
+      },
+      {
+        "sector": "Chemicals",
+        "weight_pct": 13.11
       },
       {
         "sector": "Construction",
-        "weight_pct": 12.62
+        "weight_pct": 12.55
       },
       {
         "sector": "Fast Moving Consumer Goods",
-        "weight_pct": 9.35
+        "weight_pct": 9.13
+      },
+      {
+        "sector": "Healthcare",
+        "weight_pct": 8.83
       }
     ],
     "core_etf_exposure_pct": 0.0,
-    "tactical_equity_exposure_pct": 54.24,
-    "equity_exposure_pct": 54.24,
+    "tactical_equity_exposure_pct": 75.3,
+    "equity_exposure_pct": 75.3,
     "gold_exposure_pct": 0.0,
     "gold_exposure_note": "0.0% \u2014 Frozen config G_SIMPLE_TREND_BASELINE has no Gold ETF (maps 60/30/10 & 45/10/45 to NIFTYBEES / Family E / LIQUIDBEES).",
-    "liquid_allocation_pct": 22.66,
-    "cash_pct": 23.1,
-    "cash_utilisation_pct": 76.9,
-    "max_single_stock_pct": 17.33,
-    "max_sector_exposure_pct": 17.33,
-    "turnover_inr": 302078.05,
-    "turnover_x": 3.021,
-    "total_transaction_costs_inr": 435.1,
-    "cost_pct_of_gross_traded_value": 0.144,
+    "liquid_allocation_pct": 22.95,
+    "cash_pct": 1.75,
+    "cash_utilisation_pct": 98.25,
+    "max_single_stock_pct": 17.61,
+    "max_sector_exposure_pct": 17.61,
+    "turnover_inr": 323258.02,
+    "turnover_x": 3.233,
+    "total_transaction_costs_inr": 464.08,
+    "cost_pct_of_gross_traded_value": 0.1436,
     "realized_pnl_inr": -2333.04,
-    "unrealized_pnl_inr": 1412.03,
+    "unrealized_pnl_inr": 191.32,
     "cum_dividends_inr": 0.0,
-    "cum_liquid_yield_inr": 138.88
+    "cum_liquid_yield_inr": 144.37
   },
   "open_holdings": [
     {
@@ -151,14 +173,14 @@
       "sector": "Liquid Cash ETF",
       "industry": "Overnight TREPS ETF",
       "strategy_id": "G_SIMPLE_TREND_BASELINE",
-      "qty": 22.4838,
-      "avg_entry_price": 997.2746,
-      "last_price": 999.99,
-      "market_value_inr": 22483.54,
+      "qty": 22.4893,
+      "avg_entry_price": 997.0309,
+      "last_price": 1000.0,
+      "market_value_inr": 22489.26,
       "cost_basis_inr": 22422.49,
-      "unrealized_pnl_inr": -77.83,
+      "unrealized_pnl_inr": -77.6,
       "sl_price": 0.0,
-      "entry_date": "2026-12-10"
+      "entry_date": "2026-12-11"
     },
     {
       "position_id": "POS-20261201-INE050M01012-005",
@@ -173,14 +195,14 @@
       "exit_date": "",
       "qty": 37.0,
       "avg_entry_price": 368.13641891891893,
-      "last_price": 400.9,
+      "last_price": 372.65,
       "cost_basis_inr": 13637.2041,
       "buy_exec_notional_inr": 13621.0475,
       "buy_total_cost_inr": 19.3541,
       "sl_price": 369.2879321954054,
       "atr_entry": 13.021551500883575,
       "max_price": 437.0,
-      "bars_held": 8,
+      "bars_held": 9,
       "hold_max_days": 20,
       "be_locked": 0,
       "mae_pct": -0.797644234042949,
@@ -190,8 +212,8 @@
       "exit_reason": "",
       "entry_regime": "BULL_TREND",
       "exit_regime": "",
-      "market_value_inr": 14833.3,
-      "unrealized_pnl_inr": 1196.1
+      "market_value_inr": 13788.05,
+      "unrealized_pnl_inr": 150.85
     },
     {
       "position_id": "POS-20261208-INE263A01024-003",
@@ -206,14 +228,14 @@
       "exit_date": "",
       "qty": 41.0,
       "avg_entry_price": 414.59642439024384,
-      "last_price": 419.3,
+      "last_price": 421.0,
       "cost_basis_inr": 17018.619,
       "buy_exec_notional_inr": 16998.4534,
       "buy_total_cost_inr": 28.219,
       "sl_price": 381.42871043902437,
       "atr_entry": 12.75681305816135,
       "max_price": 422.0,
-      "bars_held": 3,
+      "bars_held": 4,
       "hold_max_days": 20,
       "be_locked": 0,
       "mae_pct": -2.989997901809105,
@@ -223,8 +245,8 @@
       "exit_reason": "",
       "entry_regime": "BULL_TREND",
       "exit_regime": "",
-      "market_value_inr": 17191.3,
-      "unrealized_pnl_inr": 172.68
+      "market_value_inr": 17261.0,
+      "unrealized_pnl_inr": 242.38
     },
     {
       "position_id": "POS-20261210-INE0J5401028-003",
@@ -239,25 +261,25 @@
       "exit_date": "",
       "qty": 17.0,
       "avg_entry_price": 551.0933705882353,
-      "last_price": 545.45,
+      "last_price": 526.35,
       "cost_basis_inr": 9379.702,
       "buy_exec_notional_inr": 9368.5873,
       "buy_total_cost_inr": 13.2268,
       "sl_price": 507.0059009411765,
       "atr_entry": 16.956719095022624,
       "max_price": 554.65,
-      "bars_held": 1,
+      "bars_held": 2,
       "hold_max_days": 20,
       "be_locked": 0,
-      "mae_pct": -2.457545546915074,
+      "mae_pct": -5.17033448575539,
       "mfe_pct": 0.6453769182467761,
       "dividends_received_inr": 0.0,
       "realized_pnl_inr": 0.0,
       "exit_reason": "",
       "entry_regime": "BULL_TREND",
       "exit_regime": "",
-      "market_value_inr": 9272.65,
-      "unrealized_pnl_inr": -107.05
+      "market_value_inr": 8947.95,
+      "unrealized_pnl_inr": -431.75
     },
     {
       "position_id": "POS-20261210-INE211R01019-004",
@@ -272,80 +294,107 @@
       "exit_date": "",
       "qty": 5.0,
       "avg_entry_price": 2455.26028,
-      "last_price": 2503.8,
+      "last_price": 2459.4,
       "cost_basis_inr": 12290.8676,
       "buy_exec_notional_inr": 12276.3014,
       "buy_total_cost_inr": 16.8675,
       "sl_price": 2258.8394576,
       "atr_entry": 75.54647015384614,
       "max_price": 2546.0,
-      "bars_held": 1,
+      "bars_held": 2,
       "hold_max_days": 20,
       "be_locked": 0,
-      "mae_pct": -0.01874668864026985,
+      "mae_pct": -0.18980798239444097,
       "mfe_pct": 3.6957271185928953,
       "dividends_received_inr": 0.0,
       "realized_pnl_inr": 0.0,
       "exit_reason": "",
       "entry_regime": "BULL_TREND",
       "exit_regime": "",
-      "market_value_inr": 12519.0,
-      "unrealized_pnl_inr": 228.13
+      "market_value_inr": 12297.0,
+      "unrealized_pnl_inr": 6.13
+    },
+    {
+      "position_id": "POS-20261211-INE159A01016-001",
+      "instrument_type": "TACTICAL_EQUITY",
+      "sec_id": "INE159A01016",
+      "symbol": "GLAXO",
+      "sector": "Healthcare",
+      "industry": "Healthcare",
+      "strategy_id": "STRAT_ORCH_AGENT_CONSENSUS",
+      "status": "OPEN",
+      "entry_date": "2026-12-11",
+      "exit_date": "",
+      "qty": 3.0,
+      "avg_entry_price": 2845.9421,
+      "last_price": 2884.8,
+      "cost_basis_inr": 8547.9563,
+      "buy_exec_notional_inr": 8537.8263,
+      "buy_total_cost_inr": 11.85,
+      "sl_price": 2618.2667320000005,
+      "atr_entry": 87.56744923076924,
+      "max_price": 2910.0,
+      "bars_held": 1,
+      "hold_max_days": 20,
+      "be_locked": 0,
+      "mae_pct": -0.03310327360490639,
+      "mfe_pct": 2.2508504301615995,
+      "dividends_received_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "exit_reason": "",
+      "entry_regime": "BULL_TREND",
+      "exit_regime": "",
+      "market_value_inr": 8654.4,
+      "unrealized_pnl_inr": 106.44
+    },
+    {
+      "position_id": "POS-20261211-INE288B01029-002",
+      "instrument_type": "TACTICAL_EQUITY",
+      "sec_id": "INE288B01029",
+      "symbol": "DEEPAKNTR",
+      "sector": "Chemicals",
+      "industry": "Chemicals",
+      "strategy_id": "STRAT_ORCH_AGENT_CONSENSUS",
+      "status": "OPEN",
+      "entry_date": "2026-12-11",
+      "exit_date": "",
+      "qty": 8.0,
+      "avg_entry_price": 1580.2673375,
+      "last_price": 1606.5,
+      "cost_basis_inr": 12657.133,
+      "buy_exec_notional_inr": 12642.1387,
+      "buy_total_cost_inr": 17.133,
+      "sl_price": 1453.8459505,
+      "atr_entry": 48.62361038461538,
+      "max_price": 1617.0,
+      "bars_held": 1,
+      "hold_max_days": 20,
+      "be_locked": 0,
+      "mae_pct": -0.4915204735097545,
+      "mfe_pct": 2.3244587563336916,
+      "dividends_received_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "exit_reason": "",
+      "entry_regime": "BULL_TREND",
+      "exit_regime": "",
+      "market_value_inr": 12852.0,
+      "unrealized_pnl_inr": 194.87
     }
   ],
   "pending_next_session_orders": [
     {
+      "kind": "TACTICAL_SELL",
+      "sec_id": "INE050M01012",
+      "symbol": "VSSL",
+      "strategy_id": "STRAT_ORCH_AGENT_CONSENSUS",
+      "req_qty": 37,
+      "reason": "TRAILING_PROFIT_PROTECT",
+      "signal_timestamp": "2026-12-11T15:30:00+05:30"
+    },
+    {
       "kind": "CORE_REBALANCE",
       "target_core_inr": 0.0,
-      "signal_timestamp": "2026-12-10T15:30:00+05:30"
-    },
-    {
-      "kind": "TACTICAL_BUY",
-      "sec_id": "INE159A01016",
-      "symbol": "GLAXO",
-      "strategy_id": "STRAT_ORCH_AGENT_CONSENSUS",
-      "req_qty": 3,
-      "expected_price": 2852.5,
-      "stop_ratio": 0.08,
-      "hold_max_days": 20,
-      "score": 0.941,
-      "ev_net_bps": 191.7,
-      "ev_hurdle_bps": 139.42,
-      "signal_timestamp": "2026-12-10T15:30:00+05:30",
-      "execution_mode": "LIMIT_ORDER_SIM",
-      "pre_trade_cost_bps": 45.67,
-      "matched_rules": [
-        "RBLD_01_DATA_INTEGRITY",
-        "RBLD_02_DESK_KILL_SWITCH",
-        "RBLD_03_PRICE_BAND_DRIFT",
-        "RBLD_04_MIN_LIQUIDITY_ADV",
-        "RBLD_05_SPREAD_VOL_LIMIT",
-        "RBLD_06_CONCENTRATION_CAPS"
-      ]
-    },
-    {
-      "kind": "TACTICAL_BUY",
-      "sec_id": "INE288B01029",
-      "symbol": "DEEPAKNTR",
-      "strategy_id": "STRAT_ORCH_AGENT_CONSENSUS",
-      "req_qty": 8,
-      "expected_price": 1588.0,
-      "stop_ratio": 0.08,
-      "hold_max_days": 20,
-      "score": 0.86,
-      "ev_net_bps": 157.08,
-      "ev_hurdle_bps": 114.48,
-      "signal_timestamp": "2026-12-10T15:30:00+05:30",
-      "execution_mode": "LIMIT_ORDER_SIM",
-      "pre_trade_cost_bps": 42.93,
-      "matched_rules": [
-        "RBLD_01_DATA_INTEGRITY",
-        "RBLD_02_DESK_KILL_SWITCH",
-        "RBLD_03_PRICE_BAND_DRIFT",
-        "RBLD_04_MIN_LIQUIDITY_ADV",
-        "RBLD_05_SPREAD_VOL_LIMIT",
-        "RBLD_06_CONCENTRATION_CAPS"
-      ]
+      "signal_timestamp": "2026-12-11T15:30:00+05:30"
     }
   ]
 }
